@@ -49,14 +49,6 @@ if (!layout) {
 
 buildStudioFrontendDemo('/api/studio', 'imdb')
   .then(() => {
-    execSync(
-      `
-      mkdir -p ./public/demo-embed
-      cp -r ./node_modules/@mongoosejs/studio/frontend/public/app.js ./node_modules/@mongoosejs/studio/frontend/public/style.css ./node_modules/@mongoosejs/studio/frontend/public/tw.css ./node_modules/@mongoosejs/studio/frontend/public/dark-theme.css ./public/demo-embed/
-      cp -rn ./node_modules/@mongoosejs/studio/frontend/public/theme-variables.css ./public/demo-embed/ 2>/dev/null || true
-      cp -r ./node_modules/@mongoosejs/studio/frontend/public/vanillatoasts ./node_modules/@mongoosejs/studio/frontend/public/images ./public/demo-embed/
-      `
-    );
     return buildStudioFrontendDemo('/api/stratz', 'stratz');
   })
   .then(() => {

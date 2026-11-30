@@ -1,358 +1,382 @@
-<!DOCTYPE html>
-<html lang="en" class="h-full bg-slate-50 dark:bg-gray-950">
-  <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18030382842"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Get Mongoose Studio running inside your Express or Next.js app. Install, integrate, and explore your MongoDB data with the Mongoose models you already use.">
+  <title>Get Started | Mongoose Studio</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18030382842"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18030382842');
+</script>
+<link rel="apple-touch-icon" href="/mongoose-studio-logo.png">
+<meta property="og:image" content="https://res.cloudinary.com/drfhhq8wu/image/upload/v1762288188/68af798b31f5a1432aaec547_lvw406.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://res.cloudinary.com/drfhhq8wu/image/upload/v1762288188/68af798b31f5a1432aaec547_lvw406.png">
+<style>[hidden]{display:none !important}</style>
+<script>
+  window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments) }
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/tracking.js"></script>
+<script defer src="/site.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-      gtag('config', 'AW-18030382842');
-    </script>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta property="og:image" content="https://res.cloudinary.com/drfhhq8wu/image/upload/v1762288188/68af798b31f5a1432aaec547_lvw406.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://res.cloudinary.com/drfhhq8wu/image/upload/v1762288188/68af798b31f5a1432aaec547_lvw406.png" />
-    <meta name="twitter:title" content="Get Started with Mongoose Studio" />
-    <meta name="twitter:description" content="Install Mongoose Studio and integrate it with your Express or Vercel app in minutes." />
-    <title>Get Started - Mongoose Studio</title>
-    <link rel="stylesheet" href="/tw.css" />
-    <link rel="stylesheet" href="/prism-theme.css" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/logo.svg">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
-    <style>
-      body {
-        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      }
-      main :is(h2, h3, h4) {
-        margin-top: 2rem;
-        font-weight: 600;
-      }
-      main p {
-        margin-top: 1rem;
-        line-height: 1.65;
-      }
-      main ul {
-        margin-top: 1rem;
-        padding-left: 1.5rem;
-        list-style: disc;
-      }
-      main li + li {
-        margin-top: 0.5rem;
-      }
-      main pre {
-        margin-top: 1.5rem;
-        overflow-x: auto;
-        border-radius: 0.75rem;
-      }
-      code {
-        color: #1d4ed8;
-        background-color: #f7f7f7;
-      }
-      a:not([class*="bg-"]) {
-        color: rgb(190 0 0);
-      }
-      .tab-btn {
-        cursor: pointer;
-        padding: 0.5rem 1.25rem;
-        font-size: 0.875rem;
-        font-weight: 600;
-        border-radius: 0.5rem;
-        border: 1px solid transparent;
-        transition: all 0.15s;
-        color: #6b7280;
-        background: transparent;
-      }
-      .tab-btn:hover {
-        color: #374151;
-        background: #f9fafb;
-      }
-      .tab-btn.active {
-        color: #111827;
-        background: #fff;
-        border-color: #e5e7eb;
-        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
-      }
-      .tab-panel { display: none; }
-      .tab-panel.active { display: block; }
-    </style>
-    <script>
-      window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments) }
-    </script>
-    <script defer src="/_vercel/insights/script.js"></script>
-    <script defer src="/tracking.js"></script>
-  </head>
-  <body class="min-h-screen bg-slate-50 text-slate-900 antialiased dark:bg-gray-950 dark:text-white" data-page-type="content">
-    <header>
-      <nav class="relative bg-white shadow dark:bg-gray-800/50 dark:shadow-none dark:after:pointer-events-none dark:after:absolute dark:after:inset-x-0 dark:after:bottom-0 dark:after:h-px dark:after:bg-white/10">
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div class="flex h-16 justify-between">
-            <div class="flex">
-              <div class="-ml-2 mr-2 flex items-center md:hidden">
-                <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-600 dark:hover:bg-white/5 dark:hover:text-white dark:focus:ring-white">
-                  <span class="absolute -inset-0.5"></span>
-                  <span class="sr-only">Open main menu</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 [[aria-expanded='true']_&]:hidden">
-                    <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 [&:not([aria-expanded='true']_*)]:hidden">
-                    <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </button>
-              </div>
-              <div class="flex shrink-0 items-center">
-                <a href="/"><img src="/logo.svg" alt="Mongoose Studio" class="h-8 w-auto dark:hidden" /></a>
-              </div>
-            </div>
-            <div class="hidden md:ml-6 md:flex md:space-x-8 items-center">
-              <a id="nav-home" href="/" class="h-full inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Home</a>
-              <a id="nav-docs" href="/docs" class="h-full inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Docs</a>
-              <a id="nav-changelog" href="/changelog" class="h-full inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Changelog</a>
-            </div>
-          </div>
+  <link rel="icon" type="image/png" href="/mongoose-studio-logo.png">
+  <style>
+    :root {
+      --maroon:#7f1d2b; --maroon-hi:#a92c46; --maroon-soft:#faecee;
+      --navy:#202a3b; --ink:#1a2433; --slate:#526c86; --teal:#287f77;
+      --teal-soft:#eaf5f2; --muted:#617080; --line:#e3e8ed;
+      --bg:#ffffff; --surface:#f6f8fb; --surface-2:#eef2f6;
+      --code:#192434; --code-line:#243348; --shadow:0 20px 55px rgba(26,36,51,.085);
+      --font:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:110px}
+    body{margin:0;color:var(--ink);font-family:var(--font);line-height:1.55;background:var(--bg);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+    button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #58a9a0;outline-offset:4px}
+    .container{max-width:1220px;width:calc(100% - 80px);margin:0 auto}
+    .announcement{border-bottom:1px solid #ece9e9;background:#f9f6f7;font-size:12px;color:#596172}
+    .announcement .container{min-height:34px;display:flex;align-items:center;justify-content:center;gap:9px}
+    .announcement b{font-weight:800;color:var(--maroon);letter-spacing:.045em;text-transform:uppercase;font-size:10px}
+    .announcement .sep{height:3px;width:3px;border-radius:50%;background:#bfc9d3}
+    .nav-shell{position:sticky;top:0;z-index:30;border-bottom:1px solid rgba(225,230,235,.95);background:rgba(255,255,255,.96);backdrop-filter:blur(14px)}
+    .navbar{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:10px;min-width:0;white-space:nowrap}
+    .brand img{width:46px;height:46px;object-fit:contain;display:block}
+    .brand-text{font-size:21px;font-weight:790;letter-spacing:-1.1px;color:#171d29;line-height:1}
+    .brand-text span{font-weight:440;color:#49596b}
+    .navlinks{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:650;color:#576477}
+    .navlinks a:hover,.navlinks a[aria-current="page"]{color:var(--maroon)}
+    .nav-cta{display:flex;align-items:center;gap:13px}
+    .btn{border-radius:11px;border:1px solid transparent;padding:13px 19px;font-size:13px;line-height:1.15;font-weight:760;display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;transition:.16s ease;transition-property:transform,box-shadow,background,border-color;color:inherit;background:transparent}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{color:white;background:var(--maroon);box-shadow:0 9px 19px rgba(127,29,43,.14)}
+    .btn-primary:hover{background:#681625;box-shadow:0 12px 25px rgba(127,29,43,.18)}
+    .btn-outline{border-color:#dbe3e9;background:white;color:var(--navy)}
+    .btn-outline:hover{border-color:#aabcca;background:#f9fbfc}
+    .btn-dark{background:var(--navy);color:#fff}
+    .btn-light{background:white;color:var(--navy)}
+    .btn-small{padding:10px 14px;font-size:12px}
+    .menu-toggle{display:none;width:40px;height:40px;border-radius:9px;background:#fff;border:1px solid var(--line);align-items:center;justify-content:center;font-size:23px;color:var(--navy)}
+    .hero{position:relative;overflow:hidden;padding:74px 0 60px;background:radial-gradient(circle at 84% 8%,rgba(238,243,248,.85),transparent 38%),linear-gradient(180deg,#fff 4%,#fff 70%,#fbfcfe 100%)}
+    .hero::before{content:"";position:absolute;right:-185px;top:-310px;width:660px;height:660px;border:1px solid rgba(82,108,134,.085);border-radius:50%;pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:76px;align-items:center;position:relative;z-index:1}
+    .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-weight:820;color:var(--maroon);font-size:11px;display:flex;align-items:center;gap:12px}
+    .eyebrow::before{content:"";width:25px;height:2px;border-radius:5px;background:var(--maroon)}
+    h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.1;letter-spacing:-.046em}
+    h1{font-size:clamp(43px,5vw,70px);font-weight:820;margin:17px 0 23px;max-width:720px}
+    h1 .slate{color:var(--slate)}
+    .hero-copy{max-width:580px;color:#5b6879;font-size:17px;line-height:1.73;margin-bottom:28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .assurance{margin-top:28px;display:flex;gap:17px;flex-wrap:wrap;color:#758193;font-size:12px}
+    .assurance span{display:flex;align-items:center;gap:7px}
+    .assurance svg{width:15px;height:15px;stroke:var(--teal);stroke-width:2.5;fill:none}
+    .hero-illustration{position:relative;padding:15px 0 0}
+    .hero-illustration::before{content:"";position:absolute;inset:15px -5% 0 4%;background:radial-gradient(ellipse at 60% 42%,#e7edf5 6%,#f9fbfd 67%,transparent 76%);border-radius:50%;z-index:0}
+    .terminal{position:relative;z-index:1;border:1px solid #26374b;background:var(--code);border-radius:17px;overflow:hidden;box-shadow:0 33px 75px rgba(31,47,69,.2)}
+    .terminal-top{height:45px;display:flex;align-items:center;gap:7px;padding:0 19px;border-bottom:1px solid #303f51;color:#a8b7c9;font-size:11px}
+    .dot{height:8px;width:8px;border-radius:50%;background:#e67d88}.dot:nth-child(2){background:#e7ba71}.dot:nth-child(3){background:#64b1a2}
+    .terminal-title{margin:0 auto;transform:translateX(-18px);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#a2b4c8}
+    .terminal-body{padding:26px 29px 30px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#e6eef6;font-size:13px;line-height:1.85}
+    .terminal-line{display:flex;align-items:baseline;gap:13px;white-space:nowrap}
+    .terminal-num{color:#697f97;font-size:12px}.terminal-purple{color:#a9c7f6}.terminal-green{color:#82dbc5}.terminal-comment{color:#8ba4bc}
+    .done{margin-top:23px;padding:13px 15px;border:1px solid #345a59;border-radius:9px;background:#233b43;color:#b9f0df;display:flex;align-items:center;gap:10px;font-size:12px}
+    .done svg{width:18px;height:18px;flex-shrink:0;fill:none;stroke:#75d2b5;stroke-width:2.3}
+    .terminal-foot{display:flex;gap:8px;align-items:center;justify-content:flex-end;color:#8f9bab;font-size:12px;margin-top:13px}
+    .terminal-foot span{display:inline-block;width:7px;height:7px;background:#58b6a5;border-radius:50%}
+    .trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fcfdff}
+    .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:24px 0}
+    .trust-item{display:flex;align-items:center;justify-content:center;gap:11px;font-size:13px;font-weight:680;color:#53657a}
+    .trust-item svg{width:19px;height:19px;stroke:var(--slate);fill:none;stroke-width:1.7}
+    .main{padding:76px 0 70px}
+    .section-intro{max-width:725px;margin-bottom:34px}
+    .kicker{font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--teal);margin:0 0 13px}
+    .section-intro h2,.extras-heading h2{font-weight:800;font-size:clamp(30px,3.1vw,43px);margin:0 0 13px}
+    .section-intro p{color:var(--muted);font-size:15px;line-height:1.7;margin:0}
+    .setup-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:46px;align-items:start}
+    .setup-sidebar{position:sticky;top:108px;border:1px solid var(--line);border-radius:15px;background:#fff;padding:18px;box-shadow:0 7px 26px rgba(27,43,66,.03)}
+    .sidebar-label{color:#8a96a3;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.13em;margin-bottom:12px;padding-left:9px}
+    .sidebar-link{display:flex;gap:10px;align-items:center;padding:13px 10px;border-radius:9px;font-size:13px;font-weight:680;color:#556476}
+    .sidebar-link:hover{background:#f7f9fc;color:var(--maroon)}
+    .sidebar-link.active{background:var(--maroon-soft);color:var(--maroon)}
+    .side-no{display:inline-flex;justify-content:center;align-items:center;width:25px;height:25px;border-radius:7px;background:#eef2f7;font-size:11px;font-weight:800;color:#74849a}
+    .sidebar-link.active .side-no{color:white;background:var(--maroon)}
+    .sidebar-extra{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+    .sidebar-extra a{display:flex;justify-content:space-between;font-size:12px;color:#6b7d92;padding:8px 10px;border-radius:7px}
+    .sidebar-extra a:hover{background:#f7f9fc;color:var(--maroon)}
+    .steps{display:flex;flex-direction:column;gap:22px;min-width:0}
+    .step{border:1px solid var(--line);background:#fff;border-radius:17px;padding:31px;box-shadow:0 9px 32px rgba(29,44,65,.035);scroll-margin-top:120px;min-width:0}
+    .step-head{display:flex;align-items:flex-start;gap:17px;margin-bottom:18px}
+    .step-count{width:36px;height:36px;border:1px solid #edcbd0;color:var(--maroon);background:#fff3f4;display:grid;place-items:center;border-radius:11px;font-size:13px;font-weight:850;flex:none}
+    .step h3{font-size:26px;margin:3px 0 7px;font-weight:790}
+    .step .step-description{font-size:14px;color:var(--muted);line-height:1.65;margin:0}
+    .code-box{border:1px solid #273b52;background:var(--code);border-radius:12px;overflow:hidden;margin:20px 0 0}
+    .code-head{display:flex;justify-content:space-between;align-items:center;padding:12px 17px;border-bottom:1px solid #2b3b4d;gap:20px}
+    .code-label{color:#9cb1c7;font-size:11px;font-weight:650;display:flex;align-items:center;gap:9px}
+    .code-label .code-dot{width:6px;height:6px;background:#5abda6;border-radius:50%}
+    .code-copy{border:1px solid #465870;border-radius:7px;background:#2c3c51;color:#e9f2fb;padding:6px 10px;display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:720}
+    .code-copy:hover{background:#3d5067}
+    .code-copy.copied{background:#1e625e;border-color:#398a84}
+    .code-box pre{margin:0;padding:20px 21px;color:#e5edf7;line-height:1.8;font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow:auto;tab-size:2}
+    .code-box code{font-family:inherit}
+    .code-box .code-comment{color:#8da5bd}
+    .help-note{display:flex;align-items:flex-start;gap:9px;font-size:12.5px;color:#758596;margin-top:15px;line-height:1.6}
+    .help-note svg{width:16px;height:16px;flex:none;stroke:var(--slate);fill:none;margin-top:1px}
+    .framework-tabs{display:flex;border:1px solid var(--line);padding:5px;border-radius:11px;width:fit-content;background:#f3f6f9;gap:5px;margin-top:6px}
+    .framework-tab{border:0;background:transparent;padding:10px 16px;display:flex;align-items:center;gap:8px;font-weight:760;color:#708092;border-radius:8px;font-size:13px}
+    .framework-tab[aria-selected="true"]{background:white;color:var(--maroon);box-shadow:0 2px 8px rgba(28,39,53,.08)}
+    .framework-tab svg{height:17px;width:17px;stroke:currentColor;fill:none}
+    .framework-panel[hidden]{display:none}
+    .section-mini{font-size:14px;font-weight:780;letter-spacing:-.015em;color:var(--navy);margin:25px 0 0}
+    .framework-help{margin:15px 0 0;color:#6e7c8c;font-size:13px;line-height:1.65}
+    .mini-pill{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.065em;border-radius:100px;padding:4px 8px;color:var(--teal);background:#eaf5f2;display:inline-flex;align-items:center;gap:4px}
+    .status-card{border:1px solid #cde8e0;border-radius:12px;background:linear-gradient(110deg,#f2faf8,#fafdff);padding:19px 21px;margin-top:14px;display:flex;align-items:flex-start;gap:14px}
+    .status-icon{height:37px;width:37px;background:#dff2ed;color:var(--teal);display:grid;place-items:center;border-radius:11px;flex:none}
+    .status-card b{display:block;color:var(--navy);font-size:15px;margin-bottom:5px}
+    .status-card p{margin:0;font-size:13px;color:#617b80;line-height:1.6}
+    .inline-code{background:#eef3f7;color:#344a61;padding:3px 6px;border:1px solid #e2e9ee;border-radius:5px;font-size:.93em;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    .warning{display:flex;align-items:flex-start;gap:13px;margin-top:22px;border:1px solid #f0d9c7;background:#fffbf6;border-radius:11px;padding:17px}
+    .warning svg{width:21px;height:21px;stroke:#b16a31;fill:none;flex-shrink:0}
+    .warning b{display:block;font-size:13px;color:#805327;margin:0 0 3px}.warning p{color:#856b58;font-size:12px;line-height:1.6;margin:0}
+    .extras{padding:72px 0;background:var(--surface);border-top:1px solid #edf0f4}
+    .extras-heading{max-width:700px;margin-bottom:33px}.extras-heading p{color:var(--muted);font-size:15px;line-height:1.7}
+    .extras-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:25px;align-items:start}
+    .advanced{border:1px solid var(--line);border-radius:16px;background:white;overflow:hidden}
+    .advanced details:not(:last-child){border-bottom:1px solid var(--line)}
+    .advanced summary{list-style:none;padding:21px 23px;cursor:pointer;font-size:14px;color:var(--ink);font-weight:755;display:flex;align-items:center;gap:12px}
+    .advanced summary::-webkit-details-marker{display:none}
+    .advanced summary .chevron{margin-left:auto;transition:transform .2s;font-weight:500;font-size:22px;color:#9cabb7}
+    .advanced details[open] summary .chevron{transform:rotate(45deg)}
+    .advanced-body{padding:0 23px 23px;color:#607285;font-size:13px;line-height:1.65}
+    .advanced-body .code-box{margin-top:14px}.advanced-body .code-box pre{font-size:11.5px}
+    .mcp-card{background:var(--navy);color:#fff;border:1px solid #293a50;border-radius:16px;padding:28px;position:relative;overflow:hidden;min-height:450px;box-shadow:0 15px 36px rgba(30,41,60,.09)}
+    .mcp-card::before{content:"";position:absolute;border-radius:50%;width:290px;height:290px;right:-120px;top:-120px;border:60px solid rgba(55,164,151,.08)}
+    .mcp-card .topline{font-weight:820;font-size:10px;color:#81d1bf;text-transform:uppercase;letter-spacing:.15em;display:flex;align-items:center;gap:8px}
+    .mcp-card h3{font-size:clamp(27px,2.7vw,35px);font-weight:790;letter-spacing:-.045em;margin:22px 0 15px;position:relative;z-index:1}
+    .mcp-card p{position:relative;z-index:1;color:#aabed0;font-size:14px;line-height:1.72;max-width:445px;margin:0 0 22px}
+    .mcp-flow{display:flex;align-items:center;gap:12px;margin:28px 0 29px}
+    .mcp-node{background:#304258;border:1px solid #445b70;border-radius:10px;flex:1;padding:12px 9px;text-align:center;color:#ebf6fc;font-size:11px;min-width:0;font-weight:710}
+    .mcp-node.accent{background:#1e554f;border-color:#347b72;color:#e3fff8}
+    .mcp-arrow{color:#7da9ad;font-size:22px}
+    .mcp-card .btn{position:relative;z-index:1}
+    .mcp-small{font-size:11px;color:#8fa8bb;margin-top:16px}
+    .footer-cta{padding:58px 0 0;background:white}
+    .footer-box{background:#f9fbfd;border:1px solid var(--line);border-radius:17px;padding:34px 41px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .footer-box h2{font-size:29px;margin:0 0 9px}.footer-box p{font-size:14px;color:#627184;margin:0;max-width:625px}
+    footer{margin-top:65px;border-top:1px solid var(--line)}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;padding:27px 0;gap:22px;color:#758292;font-size:12px}
+    .footer-links{display:flex;flex-wrap:wrap;gap:21px}.footer-links a:hover{color:var(--maroon)}
+    @media(max-width:1060px){.navlinks{gap:17px}.hero-grid{gap:35px}.setup-layout{grid-template-columns:195px minmax(0,1fr);gap:23px}.mcp-flow{gap:6px}.mcp-arrow{font-size:16px}.mcp-node{font-size:10px}.brand-text{font-size:19px}}
+    @media(max-width:800px){.container{width:calc(100% - 40px)}.navbar{min-height:69px}.menu-toggle{display:flex}.navlinks{display:none;position:absolute;top:100%;left:0;right:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:14px 21px;box-shadow:var(--shadow)}.navlinks.open{display:flex}.navlinks a{padding:13px 4px}.nav-cta .btn{display:none}.hero{padding:53px 0 48px}.hero-grid{grid-template-columns:1fr;gap:30px}.hero-copy{max-width:650px}h1{max-width:650px}.hero-illustration{max-width:650px;width:100%;margin:auto}.trust-grid{grid-template-columns:1fr 1fr;row-gap:10px}.trust-item{justify-content:start}.setup-layout{grid-template-columns:1fr}.setup-sidebar{position:static;display:flex;align-items:center;flex-wrap:wrap;padding:7px;gap:6px}.setup-sidebar .sidebar-label,.sidebar-extra{display:none}.sidebar-link{padding:8px 9px;font-size:12px}.side-no{width:22px;height:22px}.extras-grid{grid-template-columns:1fr}.mcp-card{min-height:auto}.main,.extras{padding:54px 0}.footer-box{padding:29px;align-items:flex-start;flex-direction:column}.footer-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.container{width:calc(100% - 32px)}.announcement .sep{display:none}.announcement .container{font-size:10px;gap:7px}.announcement b{font-size:9px}.brand img{width:37px;height:37px}.brand-text{font-size:18px}.hero{padding:41px 0 38px}h1{font-size:clamp(37px,10.1vw,52px);letter-spacing:-.055em}.hero-copy{font-size:15px;line-height:1.65}.hero-actions .btn{flex:1}.terminal-body{padding:18px 13px;font-size:10px}.terminal-line{gap:6px}.terminal-title{font-size:10px}.terminal-top{padding:0 11px}.trust-grid{grid-template-columns:1fr 1fr;padding:19px 0;gap:12px}.trust-item{font-size:11px;gap:7px}.trust-item svg{width:16px;height:16px}.main{padding-top:47px}.step{padding:20px 16px;border-radius:13px}.step-head{gap:11px}.step h3{font-size:23px}.step-count{width:31px;height:31px}.framework-tabs{width:100%}.framework-tab{justify-content:center;flex:1;padding:11px 8px;font-size:12px}.code-box pre{font-size:11px;padding:16px 13px}.code-head{padding:10px 12px}.status-card{padding:15px}.warning{padding:14px}.advanced summary{padding:18px 16px}.advanced-body{padding:0 16px 20px}.mcp-card{padding:24px 20px}.mcp-flow{flex-wrap:wrap}.mcp-node{flex:1 1 100%;padding:10px}.mcp-arrow{transform:rotate(90deg);flex:1 1 100%;text-align:center}.footer-box h2{font-size:26px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body data-page-type="content">
+  <div class="announcement"><div class="container"><b>Free for local development</b><span class="sep"></span><span>No sign-up required to get started</span></div></div>
+  <header class="nav-shell"><div class="container navbar">
+    <a class="brand" href="/" aria-label="Mongoose Studio home"><img src="/mongoose-studio-logo.png" alt="" width="46" height="46"><span class="brand-text">Mongoose <span>Studio</span></span></a>
+    <nav class="navlinks" id="mobile-menu" aria-label="Main navigation"><a href="/#features">Features</a><a href="/#mcp">MCP + AI</a><a href="/demo/">Demo</a><a href="/pricing.html">Pricing</a><a href="/docs/">Docs</a><a aria-current="page" href="#quickstart">Get Started</a></nav>
+    <div class="nav-cta"><a href="https://github.com/mongoosejs/studio" target="_blank" rel="noopener" class="btn btn-outline btn-small">GitHub ↗</a><button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-controls="mobile-menu" aria-expanded="false">☰</button></div>
+  </div></header>
+
+  <main>
+    <section class="hero"><div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Quick start guide</div>
+        <h1>Your MongoDB GUI.<br><span class="slate">Up and running in minutes.</span></h1>
+        <p class="hero-copy">Add Mongoose Studio to your existing application, then explore your MongoDB data using the Mongoose models and connections you already have. No separate desktop client required.</p>
+        <div class="hero-actions"><a href="#quickstart" class="btn btn-primary">Start installing <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="/demo/">Try the live demo <span aria-hidden="true">↗</span></a></div>
+        <div class="assurance">
+          <span><svg viewBox="0 0 20 20"><path d="m4 10 4 4 8-9"/></svg>Free for local development</span>
+          <span><svg viewBox="0 0 20 20"><path d="m4 10 4 4 8-9"/></svg>Express &amp; Next.js / Vercel</span>
+          <span><svg viewBox="0 0 20 20"><path d="m4 10 4 4 8-9"/></svg>Uses your Mongoose models</span>
         </div>
-
-        <el-disclosure id="mobile-menu" hidden class="md:hidden [&:not([hidden])]:block">
-          <div class="space-y-1 pb-3 pt-2">
-            <a href="/" class="block border-b-2 border-transparent px-1 pt-1 text-base font-medium text-gray-500 dark:text-white">Home</a>
-            <a href="/docs" class="block border-b-2 border-transparent px-1 pt-1 text-base font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Docs</a>
-            <a href="/changelog" class="block border-b-2 border-transparent px-1 pt-1 text-base font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Changelog</a>
-          </div>
-        </el-disclosure>
-      </nav>
-    </header>
-    <main class="flex-1 bg-slate-50 dark:bg-gray-950">
-      <section class="bg-white py-24 sm:py-32 dark:bg-gray-900">
-        <div class="mx-auto max-w-4xl px-6 lg:px-8">
-          <div class="flex flex-col gap-4 border-b border-gray-200 pb-10 dark:border-gray-700">
-            <span class="text-sm font-medium uppercase tracking-wide text-red-berry-600">Getting Started</span>
-            <h1 class="text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl dark:text-white">Install Mongoose Studio</h1>
-            <p class="text-base text-gray-600 dark:text-gray-300">Get up and running with Mongoose Studio in minutes. Choose your platform below.</p>
-          </div>
-
-          <!-- Install command with copy button -->
-          <div class="mt-10">
-            <h2 class="text-2xl font-semibold text-gray-900 dark:text-white">1. Install the Package</h2>
-            <div class="mt-4 inline-flex items-center gap-3 rounded-lg border border-gray-200 bg-slate-50 px-4 py-3 text-sm shadow-sm dark:border-gray-700 dark:bg-gray-800">
-              <code id="install-command" class="font-semibold text-gray-900 dark:text-white" style="background: transparent;">npm install @mongoosejs/studio</code>
-              <button
-                id="copy-install-command"
-                type="button"
-                class="rounded-md border border-gray-300 bg-white px-3 py-1 text-xs font-semibold text-gray-700 transition hover:bg-gray-100 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600"
-                aria-label="Copy install command"
-              >
-                Copy
-              </button>
-            </div>
-          </div>
-
-          <!-- Platform tabs -->
-          <div class="mt-12">
-            <h2 class="text-2xl font-semibold text-gray-900 dark:text-white">2. Integrate with Your App</h2>
-            <div class="mt-4 inline-flex gap-1 rounded-lg bg-gray-100 p-1 dark:bg-gray-800">
-              <button class="tab-btn active" data-tab="express">Express</button>
-              <button class="tab-btn" data-tab="vercel">Vercel (Next.js)</button>
-            </div>
-
-            <!-- Express tab -->
-            <div id="tab-express" class="tab-panel active">
-              <article class="mt-6 space-y-6 text-base leading-relaxed text-slate-700 dark:text-gray-300">
-                <p>Integrate Mongoose Studio as middleware in your Express app. The following will mount Mongoose Studio at <code>/studio</code>. Remember to use <code>await</code>!</p>
-
-                <pre class="language-javascript"><code class="language-javascript"><span class="token keyword">const</span> mongoose <span class="token operator">=</span> <span class="token function">require</span><span class="token punctuation">(</span><span class="token string">'mongoose'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-<span class="token keyword">const</span> studio <span class="token operator">=</span> <span class="token function">require</span><span class="token punctuation">(</span><span class="token string">'@mongoosejs/studio/express'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-<span class="token comment">// other code...</span>
-
-<span class="token comment">// Mount Mongoose Studio on '/studio'.</span>
-<span class="token comment">// If you want a different path, change '/studio' to your desired path.</span>
-<span class="token comment">// Make sure to use await!</span>
-app<span class="token punctuation">.</span><span class="token function">use</span><span class="token punctuation">(</span><span class="token string">'/studio'</span><span class="token punctuation">,</span> <span class="token keyword">await</span> <span class="token function">studio</span><span class="token punctuation">(</span><span class="token string">'/studio/api'</span><span class="token punctuation">,</span> mongoose<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-</code></pre>
-
-                <h3 class="text-xl">Mongoose Connections</h3>
-                <p>If you create a new Mongoose connection using <code>mongoose.createConnection()</code>, you can pass it to Mongoose Studio as follows:</p>
-
-                <pre class="language-javascript"><code class="language-javascript"><span class="token keyword">const</span> mongoose <span class="token operator">=</span> <span class="token function">require</span><span class="token punctuation">(</span><span class="token string">'mongoose'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-<span class="token keyword">const</span> studio <span class="token operator">=</span> <span class="token function">require</span><span class="token punctuation">(</span><span class="token string">'@mongoosejs/studio/express'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-<span class="token comment">// other code...</span>
-
-<span class="token comment">// Create a new Mongoose connection</span>
-<span class="token keyword">const</span> connection <span class="token operator">=</span> mongoose<span class="token punctuation">.</span><span class="token function">createConnection</span><span class="token punctuation">(</span><span class="token string">'mongodb://localhost:27017/mydb'</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-
-<span class="token comment">// Mount Mongoose Studio on '/studio'.</span>
-app<span class="token punctuation">.</span><span class="token function">use</span><span class="token punctuation">(</span><span class="token string">'/studio'</span><span class="token punctuation">,</span> <span class="token keyword">await</span> <span class="token function">studio</span><span class="token punctuation">(</span><span class="token string">'/studio/api'</span><span class="token punctuation">,</span> connection<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-</code></pre>
-
-                <p>Mongoose Studio currently only supports a single Mongoose connection.</p>
-
-                <h3 class="text-xl">Configuration</h3>
-                <p>If you have a Mongoose Studio Pro API key or wish to use advanced features, like providing your own OpenAI key, pass options as follows:</p>
-
-                <pre class="language-javascript"><code class="language-javascript"><span class="token keyword">const</span> opts <span class="token operator">=</span> <span class="token punctuation">{</span>
-  <span class="token literal-property property">apiKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">MONGOOSE_STUDIO_API_KEY</span><span class="token punctuation">,</span> <span class="token comment">// optional for Pro</span>
-  <span class="token literal-property property">model</span><span class="token operator">:</span> <span class="token string">'gpt-4o-mini'</span><span class="token punctuation">,</span> <span class="token comment">// optional ChatGPT model</span>
-  <span class="token literal-property property">openAIAPIKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">OPENAI_API_KEY</span><span class="token punctuation">,</span>          <span class="token comment">// optional for chat</span>
-  <span class="token literal-property property">anthropicAPIKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">ANTHROPIC_API_KEY</span><span class="token punctuation">,</span>    <span class="token comment">// optional for chat</span>
-  <span class="token literal-property property">googleGeminiAPIKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">GOOGLE_GEMINI_API_KEY</span> <span class="token comment">// optional for chat</span>
-<span class="token punctuation">}</span><span class="token punctuation">;</span>
-
-app<span class="token punctuation">.</span><span class="token function">use</span><span class="token punctuation">(</span><span class="token string">'/studio'</span><span class="token punctuation">,</span> <span class="token keyword">await</span> <span class="token function">studio</span><span class="token punctuation">(</span><span class="token string">'/studio/api'</span><span class="token punctuation">,</span> mongoose<span class="token punctuation">,</span> opts<span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-</code></pre>
-
-                <h3 class="text-xl">Accessing Mongoose Studio</h3>
-                <ul>
-                  <li>In <strong>local development</strong>, visit <code>http://localhost:3000/studio</code> (or the path you choose).</li>
-                  <li>In <strong>production</strong>, Studio will be at <code>your-app.com/studio</code>.</li>
-                </ul>
-              </article>
-            </div>
-
-            <!-- Vercel (Next.js) tab -->
-            <div id="tab-vercel" class="tab-panel">
-              <article class="mt-6 space-y-6 text-base leading-relaxed text-slate-700 dark:text-gray-300">
-                <p>Deploy Mongoose Studio alongside your Next.js app on Vercel in two steps.</p>
-
-                <h3 class="text-xl">Add <code>withMongooseStudio</code> to <code>next.config.js</code></h3>
-                <pre class="language-javascript"><code class="language-javascript"><span class="token keyword">import</span> withMongooseStudio <span class="token keyword">from</span> <span class="token string">'@mongoosejs/studio/next'</span><span class="token punctuation">;</span>
-
-<span class="token comment">// Mount Mongoose Studio frontend on /studio</span>
-<span class="token keyword">export</span> <span class="token keyword">default</span> <span class="token function">withMongooseStudio</span><span class="token punctuation">(</span><span class="token punctuation">{</span>
-  <span class="token comment">// Your Next.js config here</span>
-  <span class="token literal-property property">reactStrictMode</span><span class="token operator">:</span> <span class="token boolean">true</span><span class="token punctuation">,</span>
-<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-</code></pre>
-
-                <h3 class="text-xl">Create <code>pages/api/studio.js</code></h3>
-                <p>Add the Mongoose Studio API handler to your Next.js project. If your app uses the Mongoose global (i.e. <code>import mongoose from 'mongoose'</code>), you can pass <code>mongoose</code> directly:</p>
-                <pre class="language-javascript"><code class="language-javascript"><span class="token keyword">import</span> mongoose <span class="token keyword">from</span> <span class="token string">'mongoose'</span><span class="token punctuation">;</span>
-<span class="token keyword">import</span> studio <span class="token keyword">from</span> <span class="token string">'@mongoosejs/studio/backend/next'</span><span class="token punctuation">;</span>
-
-<span class="token keyword">const</span> handler <span class="token operator">=</span> <span class="token function">studio</span><span class="token punctuation">(</span>mongoose<span class="token punctuation">,</span> <span class="token punctuation">{</span>
-  <span class="token literal-property property">apiKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">MONGOOSE_STUDIO_API_KEY</span><span class="token punctuation">,</span> <span class="token comment">// required for auth</span>
-<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-
-<span class="token keyword">export</span> <span class="token keyword">default</span> handler<span class="token punctuation">;</span>
-</code></pre>
-
-                <h3 class="text-xl">Custom Connection</h3>
-                <p>If your app uses a separate connection via <code>mongoose.createConnection()</code>, pass the connection as <code>db</code> and optionally provide a <code>connectToDB</code> function to open the connection on demand:</p>
-                <pre class="language-javascript"><code class="language-javascript"><span class="token keyword">import</span> db <span class="token keyword">from</span> <span class="token string">'../../src/db'</span><span class="token punctuation">;</span>
-<span class="token keyword">import</span> studio <span class="token keyword">from</span> <span class="token string">'@mongoosejs/studio/backend/next'</span><span class="token punctuation">;</span>
-
-<span class="token keyword">const</span> handler <span class="token operator">=</span> <span class="token function">studio</span><span class="token punctuation">(</span>db<span class="token punctuation">,</span> <span class="token punctuation">{</span>
-  <span class="token literal-property property">apiKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">MONGOOSE_STUDIO_API_KEY</span><span class="token punctuation">,</span> <span class="token comment">// required for auth</span>
-  <span class="token literal-property property">connection</span><span class="token operator">:</span> db<span class="token punctuation">,</span>
-  <span class="token literal-property property">connectToDB</span><span class="token operator">:</span> <span class="token keyword">async</span> <span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">=></span> <span class="token punctuation">{</span>
-    <span class="token comment">// Your connection logic here, e.g.:</span>
-    <span class="token comment">// await db.openUri(process.env.MONGODB_URI);</span>
-  <span class="token punctuation">}</span><span class="token punctuation">,</span>
-<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-
-<span class="token keyword">export</span> <span class="token keyword">default</span> handler<span class="token punctuation">;</span>
-</code></pre>
-
-                <h3 class="text-xl">Configuration</h3>
-                <p>To enable AI chat features, pass your own API keys:</p>
-                <pre class="language-javascript"><code class="language-javascript"><span class="token keyword">const</span> handler <span class="token operator">=</span> <span class="token function">studio</span><span class="token punctuation">(</span>mongoose<span class="token punctuation">,</span> <span class="token punctuation">{</span>
-  <span class="token literal-property property">apiKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">MONGOOSE_STUDIO_API_KEY</span><span class="token punctuation">,</span> <span class="token comment">// required for auth</span>
-  <span class="token literal-property property">model</span><span class="token operator">:</span> <span class="token string">'gpt-4o-mini'</span><span class="token punctuation">,</span> <span class="token comment">// optional ChatGPT model</span>
-  <span class="token literal-property property">openAIAPIKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">OPENAI_API_KEY</span><span class="token punctuation">,</span>          <span class="token comment">// optional for chat</span>
-  <span class="token literal-property property">anthropicAPIKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">ANTHROPIC_API_KEY</span><span class="token punctuation">,</span>    <span class="token comment">// optional for chat</span>
-  <span class="token literal-property property">googleGeminiAPIKey</span><span class="token operator">:</span> process<span class="token punctuation">.</span>env<span class="token punctuation">.</span><span class="token constant">GOOGLE_GEMINI_API_KEY</span> <span class="token comment">// optional for chat</span>
-<span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
-</code></pre>
-
-                <h3 class="text-xl">Deploy</h3>
-                <p>Push to your Vercel-connected repo and you're live! Studio will be available at <code>your-app.vercel.app/studio</code>.</p>
-              </article>
-            </div>
-          </div>
-
-          <!-- Next steps -->
-          <div class="mt-12 border-t border-gray-200 pt-10 dark:border-gray-700">
-            <h2 class="text-2xl font-semibold text-gray-900 dark:text-white">3. Next Steps</h2>
-            <ul class="mt-4 text-base leading-relaxed text-slate-700 dark:text-gray-300">
-              <li><strong>Local Auth:</strong> By default, authentication is not enabled. For production security and role management, check out <a href="https://studio.mongoosejs.io/#pricing">Mongoose Studio Pro</a>.</li>
-              <li><strong>Demo:</strong> Test drive with the <a href="https://studio.mongoosejs.io/imdb/#/">IMDB demo</a> or the <a href="https://studio.mongoosejs.io/worldcup/#/">World Cup demo</a>.</li>
-              <li><strong>Source:</strong> Check out the <a href="https://github.com/mongoosejs/studio">GitHub repo</a> for examples and advanced setup.</li>
-              <li><strong>Request a Feature (or Report a Bug):</strong> Open an issue on <a href="https://github.com/mongoosejs/studio/issues">GitHub Issues</a>.</li>
-            </ul>
-          </div>
-
-          <!-- Support button -->
-          <div class="mt-12 border-t border-gray-200 pt-10 dark:border-gray-700">
-            <h2 class="text-2xl font-semibold text-gray-900 dark:text-white">Need Help?</h2>
-            <p class="mt-2 text-base text-gray-600 dark:text-gray-300">Join our <a href="https://discord.gg/P3YCfKYxpy" target="_blank" rel="noopener noreferrer">Discord community</a> for support, questions, and feature discussions.</p>
-            <a
-              href="https://discord.gg/P3YCfKYxpy"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="mt-4 inline-flex items-center gap-2 rounded-md bg-[#5865F2] px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#4752C4] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5865F2]"
-            >
-              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
-              Get Support on Discord
-            </a>
-          </div>
-
-        </div>
-      </section>
-    </main>
-    <footer class="bg-white border-t border-slate-200 dark:border-gray-800 dark:bg-gray-900">
-      <div class="mx-auto max-w-7xl px-6 py-8 text-sm text-slate-500 dark:text-gray-400">
-        &copy; 2025 MeanIT Software Inc. All rights reserved.
       </div>
-    </footer>
+      <div class="hero-illustration" aria-label="Illustration of the three installation steps">
+        <div class="terminal"><div class="terminal-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="terminal-title">~/my-mongoose-app</span></div>
+        <div class="terminal-body">
+          <div class="terminal-line"><span class="terminal-num">01</span><span class="terminal-comment"># Install</span></div>
+          <div class="terminal-line"><span class="terminal-num">$</span><span><span class="terminal-purple">npm install</span> @mongoosejs/studio</span></div>
+          <div style="height:20px"></div>
+          <div class="terminal-line"><span class="terminal-num">02</span><span class="terminal-comment"># Mount it inside your app</span></div>
+          <div class="terminal-line"><span class="terminal-num">›</span><span>app.use(<span class="terminal-green">'/studio'</span>, ...);</span></div>
+          <div style="height:20px"></div>
+          <div class="terminal-line"><span class="terminal-num">03</span><span class="terminal-comment"># Open Studio</span></div>
+          <div class="terminal-line"><span class="terminal-num">↗</span><span class="terminal-green">localhost:3000/studio</span></div>
+          <div class="done"><svg viewBox="0 0 20 20"><path d="m3 10 5 5 9-10"/></svg><span>Studio is ready in your application</span></div>
+        </div></div>
+        <div class="terminal-foot"><span></span>Quick-start flow</div>
+      </div>
+    </div></section>
 
-    <script>
-      // Copy button
-      (() => {
-        const copyButton = document.getElementById('copy-install-command');
-        const installCommand = document.getElementById('install-command');
-        let copyResetTimeoutId = null;
-        if (copyButton && installCommand) {
-          copyButton.addEventListener('click', async () => {
-            try {
-              await navigator.clipboard.writeText(installCommand.textContent || '');
-              copyButton.textContent = 'Copied!';
-            } catch (error) {
-              copyButton.textContent = 'Copy failed';
-            }
+    <div class="trust-strip"><div class="container trust-grid">
+      <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M4 3h16v18H4zM8 8h8M8 12h8M8 16h5"/></svg>One npm package</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24"><path d="m8 5-6 7 6 7m8-14 6 7-6 7M14 3l-4 18"/></svg>Runs within your application</div>
+      <div class="trust-item"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 6 4 9 8 10 4-1 8-4 8-10V7zM9 12l2 2 4-5"/></svg>Optional production access controls</div>
+    </div></div>
 
-            if (copyResetTimeoutId) clearTimeout(copyResetTimeoutId);
-            copyResetTimeoutId = setTimeout(() => {
-              copyButton.textContent = 'Copy';
-              copyResetTimeoutId = null;
-            }, 1500);
-          });
-        }
-      })();
+    <section id="quickstart" class="main"><div class="container">
+      <div class="section-intro"><div class="kicker">Three steps to get started</div><h2>From install to insight.</h2><p>Choose your framework, copy the code, and open Studio inside the app you already run. Advanced configuration can wait until you need it.</p></div>
+      <div class="setup-layout">
+        <aside class="setup-sidebar" aria-label="Installation steps"><div class="sidebar-label">On this page</div><a href="#install" class="sidebar-link active"><span class="side-no">01</span>Install</a><a href="#integrate" class="sidebar-link"><span class="side-no">02</span>Integrate</a><a href="#open-studio" class="sidebar-link"><span class="side-no">03</span>Open Studio</a><div class="sidebar-extra"><a href="#advanced">Advanced options <span>↓</span></a><a href="#mcp-next">AI agents / MCP <span>↓</span></a></div></aside>
+        <div class="steps">
+          <article class="step" id="install"><div class="step-head"><div class="step-count">01</div><div><h3>Install the package</h3><p class="step-description">Add Mongoose Studio to your existing Node.js project. Works with your installed Mongoose models.</p></div></div>
+            <div class="code-box"><div class="code-head"><div class="code-label"><span class="code-dot"></span>Terminal</div><button type="button" class="code-copy" data-copy="install-code" aria-label="Copy install command">Copy ↗</button></div><pre><code id="install-code">npm install @mongoosejs/studio</code></pre></div>
+            <div class="help-note"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v6M12 7h.01"/></svg>Free to use locally. You don't need to create a Studio account to complete this quick start.</div>
+          </article>
+          <article class="step" id="integrate"><div class="step-head"><div class="step-count">02</div><div><h3>Integrate with your app</h3><p class="step-description">Choose the framework you use. Using NestJS? See the <a href="/docs/nestjs-quick-start.html" style="color:var(--maroon);font-weight:700">NestJS quick start</a>.</p></div></div>
+            <div class="framework-tabs" role="tablist" aria-label="Choose your framework"><button type="button" class="framework-tab" id="tab-express" role="tab" aria-selected="true" aria-controls="panel-express" data-framework="express"><svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M4 17 9 7l4 10 6-10M6 13h5"/></svg>Express</button><button type="button" class="framework-tab" id="tab-nextjs" role="tab" aria-selected="false" aria-controls="panel-nextjs" data-framework="nextjs" tabindex="-1"><svg viewBox="0 0 24 24" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M7 16V8l10 9V8"/></svg>Next.js / Vercel</button></div>
+            <div class="framework-panel" id="panel-express" role="tabpanel" aria-labelledby="tab-express">
+              <p class="framework-help">Mount Mongoose Studio as middleware in your Express app. The example assumes you've connected Mongoose already; <b>remember to use <code>await</code></b>.</p>
+              <div class="code-box"><div class="code-head"><div class="code-label"><span class="code-dot"></span>Express app · JavaScript</div><button type="button" class="code-copy" data-copy="express-code">Copy ↗</button></div><pre><code id="express-code">const mongoose = require('mongoose');
+const studio = require('@mongoosejs/studio/express');
 
-      // Tab switching
-      (() => {
-        const buttons = document.querySelectorAll('.tab-btn');
-        const panels = document.querySelectorAll('.tab-panel');
+// After setting up your Express app and Mongoose connection:
+app.use('/studio', await studio('/studio/api', mongoose));</code></pre></div>
+              <div class="help-note"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v6M12 7h.01"/></svg>Use your own mount path instead of <code>/studio</code> if needed, and keep the API path consistent.</div>
+            </div>
+            <div class="framework-panel" id="panel-nextjs" role="tabpanel" aria-labelledby="tab-nextjs" hidden>
+              <p class="framework-help">Deploy Studio alongside a Next.js application on Vercel. There are two small configuration steps.</p>
+              <div class="section-mini">A. Wrap your <code>next.config.js</code></div>
+              <div class="code-box"><div class="code-head"><div class="code-label"><span class="code-dot"></span>next.config.js</div><button type="button" class="code-copy" data-copy="next-config-code">Copy ↗</button></div><pre><code id="next-config-code">import withMongooseStudio from '@mongoosejs/studio/next';
 
-        buttons.forEach(btn => {
-          btn.addEventListener('click', () => {
-            const tab = btn.dataset.tab;
+export default withMongooseStudio({
+  reactStrictMode: true,
+});</code></pre></div>
+              <div class="section-mini">B. Create <code>pages/api/studio.js</code></div>
+              <div class="code-box"><div class="code-head"><div class="code-label"><span class="code-dot"></span>pages/api/studio.js</div><button type="button" class="code-copy" data-copy="next-handler-code">Copy ↗</button></div><pre><code id="next-handler-code">// Import your existing database connection
+import db from '../../src/db';
+import { vercelAPIRouteHandler } from '@mongoosejs/studio/vercel';
 
-            buttons.forEach(b => b.classList.remove('active'));
-            panels.forEach(p => p.classList.remove('active'));
+export default vercelAPIRouteHandler(
+  db, // Mongoose connection or Mongoose global
+  {
+    apiKey: process.env.MONGOOSE_STUDIO_API_KEY // optional, for Mongoose Studio Pro
+  }
+);</code></pre></div>
+              <div class="help-note"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v6M12 7h.01"/></svg>Use <code>pages/api/studio.js</code> even if the rest of your app uses the App Router. Pages Router API routes work alongside the App Router in the same project.</div>
+            </div>
+          </article>
+          <article class="step" id="open-studio"><div class="step-head"><div class="step-count">03</div><div><h3>Open Mongoose Studio</h3><p class="step-description">Run your application, then visit the Studio route in your browser.</p></div></div>
+            <div class="status-card"><div class="status-icon">✓</div><div><b>You're ready to explore.</b><p>With the app running on port 3000 and Studio mounted at <code class="inline-code">/studio</code>, open <code class="inline-code">http://localhost:3000/studio</code>. Your port and route may differ.</p></div></div>
+            <div class="hero-actions" style="margin-top:19px"><button type="button" class="btn btn-outline btn-small" data-copy-text="http://localhost:3000/studio">Copy local URL ↗</button><a href="/imdb/" class="btn btn-outline btn-small">See the live demo ↗</a></div>
+            <div class="warning"><svg viewBox="0 0 24 24"><path d="m12 2 10 19H2zM12 9v5m0 3h.01"/></svg><div><b>Before you deploy to production</b><p>Authentication is not enabled by default in local development. Do not expose an unauthenticated Studio endpoint publicly. Configure an appropriate Solo or Pro production authentication setup before deploying.</p></div></div>
+          </article>
+        </div>
+      </div>
+    </div></section>
 
-            btn.classList.add('active');
-            document.getElementById('tab-' + tab).classList.add('active');
-          });
-        });
-      })();
-    </script>
+    <section class="extras" id="advanced"><div class="container"><div class="extras-heading"><div class="kicker">When you're ready</div><h2>Go further with Studio.</h2><p>The core installation is complete. Expand the options relevant to your app, or connect AI agents to your workflow.</p></div>
+      <div class="extras-grid">
+        <div class="advanced">
+          <details><summary>Use a custom Mongoose connection <span class="chevron">+</span></summary><div class="advanced-body"><p>If your Express app uses <code>mongoose.createConnection()</code>, pass the connection to the middleware rather than the Mongoose global.</p><div class="code-box"><div class="code-head"><div class="code-label"><span class="code-dot"></span>Express · custom connection</div><button type="button" class="code-copy" data-copy="connection-code">Copy ↗</button></div><pre><code id="connection-code">const mongoose = require('mongoose');
+const studio = require('@mongoosejs/studio/express');
 
-    <script>
-      window.addEventListener('DOMContentLoaded', function() {
-        window.mongooseStudioTrackingQueue = window.mongooseStudioTrackingQueue || [];
-        window.mongooseStudioTrackingQueue.push({ type: 'setPageType', pageType: 'content' });
+const connection = mongoose.createConnection(
+  'mongodb://localhost:27017/mydb'
+);
+app.use('/studio', await studio('/studio/api', connection));</code></pre></div></div></details>
+          <details><summary>Configure Studio and AI provider keys <span class="chevron">+</span></summary><div class="advanced-body"><p>Pass options to the middleware for your paid API key and optional AI providers. Store secrets in environment variables, not in frontend code.</p><div class="code-box"><div class="code-head"><div class="code-label"><span class="code-dot"></span>Express · options</div><button type="button" class="code-copy" data-copy="options-code">Copy ↗</button></div><pre><code id="options-code">const opts = {
+  apiKey: process.env.MONGOOSE_STUDIO_API_KEY,
+  model: 'gpt-4o-mini',
+  openAIAPIKey: process.env.OPENAI_API_KEY,
+  anthropicAPIKey: process.env.ANTHROPIC_API_KEY,
+  googleGeminiAPIKey: process.env.GOOGLE_GEMINI_API_KEY
+};
+app.use('/studio', await studio('/studio/api', mongoose, opts));</code></pre></div><p>Only include provider options you use.</p></div></details>
+          <details><summary>Next.js options and AI provider keys <span class="chevron">+</span></summary><div class="advanced-body"><p>Pass your Mongoose Studio Pro API key and optional AI provider keys to the Vercel API route handler. Pass <code>null</code> instead of a connection to use the Mongoose global.</p><div class="code-box"><div class="code-head"><div class="code-label"><span class="code-dot"></span>pages/api/studio.js · options</div><button type="button" class="code-copy" data-copy="next-custom-code">Copy ↗</button></div><pre><code id="next-custom-code">import db from '../../src/db';
+import { vercelAPIRouteHandler } from '@mongoosejs/studio/vercel';
+
+export default vercelAPIRouteHandler(db, {
+  apiKey: process.env.MONGOOSE_STUDIO_API_KEY,
+  model: 'gpt-4o-mini',
+  openAIAPIKey: process.env.OPENAI_API_KEY,
+  anthropicAPIKey: process.env.ANTHROPIC_API_KEY,
+  googleGeminiAPIKey: process.env.GOOGLE_GEMINI_API_KEY
+});</code></pre></div><p>See the <a href="/docs/vercel-quick-start.html" style="color:var(--maroon);font-weight:740">Next.js / Vercel quick start</a> for App Router and <code>src/</code> layouts.</p></div></details>
+          <details><summary>Production authentication and permissions <span class="chevron">+</span></summary><div class="advanced-body"><p>Mongoose Studio is free for local development. Solo adds production OAuth authentication for a single user, and Pro adds role-based access control for team use. Choose the appropriate plan and confirm that authentication is enforced before you publish a route to the internet.</p><a href="/pricing.html" style="color:var(--maroon);font-weight:740">Compare Free, Solo, and Pro ↗</a></div></details>
+        </div>
+        <aside class="mcp-card" id="mcp-next"><div class="topline">✧ &nbsp; Optional next step</div><h3>Bring AI agents into your workflow.</h3><p>Mongoose Studio includes an MCP server so Codex, Claude, and other compatible clients can work with MongoDB through the application, subject to configured permissions and guardrails.</p>
+          <div class="mcp-flow"><div class="mcp-node">Codex / Claude</div><span class="mcp-arrow">→</span><div class="mcp-node accent">Studio MCP</div><span class="mcp-arrow">→</span><div class="mcp-node">Your app + MongoDB</div></div>
+          <a class="btn btn-light" href="/changelog/v0.6.0.html">Explore MCP setup ↗</a>
+          <div class="mcp-small">For production use, configure authentication and role restrictions before enabling agent access.</div>
+        </aside>
+      </div>
+    </div></section>
+
+    <section class="footer-cta"><div class="container"><div class="footer-box"><div><h2>Need a hand getting set up?</h2><p>Browse the detailed docs, explore the open-source repository, or see Mongoose Studio working in the live demo.</p></div><div class="hero-actions"><a class="btn btn-primary" href="/docs/express-quick-start.html">Read the docs ↗</a><a class="btn btn-outline" href="https://github.com/mongoosejs/studio" target="_blank" rel="noopener">GitHub ↗</a></div></div></div></section>
+  </main>
+  <footer><div class="container footer-inner"><a class="brand" href="/" style="gap:7px"><img src="/mongoose-studio-logo.png" alt="" width="33" height="33" style="width:33px;height:33px"><span style="font-size:14px;font-weight:800;letter-spacing:-.4px;color:var(--navy)">Mongoose Studio</span></a><span>© 2026 MeanIT Software, Inc.</span><nav class="footer-links" aria-label="Footer"><a href="/">Home</a><a href="/pricing.html">Pricing</a><a href="/docs/">Docs</a><a href="/changelog/">Changelog</a><a href="https://github.com/mongoosejs/studio" target="_blank" rel="noopener">GitHub</a><a id="footer-login-link" href="/login.html">Log in</a><a id="footer-account-link" href="/my-account.html" hidden>My account</a><button id="footer-logout-button" type="button" hidden style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left">Sign out</button></nav></div></footer>
+
+  <script>
+    (function () {
+      const menuToggle = document.getElementById('menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      menuToggle.addEventListener('click', function () {
+        const open = menu.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+        menuToggle.textContent = open ? '×' : '☰';
       });
-    </script>
-  </body>
+      menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        menu.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');menuToggle.textContent='☰';
+      }));
+      const tabs = Array.from(document.querySelectorAll('[data-framework]'));
+      function selectFramework(value, focus = false) {
+        tabs.forEach((tab) => {
+          const selected = tab.dataset.framework === value;
+          tab.setAttribute('aria-selected',String(selected));
+          tab.tabIndex = selected ? 0 : -1;
+          if (selected && focus) tab.focus();
+        });
+        document.getElementById('panel-express').hidden = value !== 'express';
+        document.getElementById('panel-nextjs').hidden = value !== 'nextjs';
+      }
+      tabs.forEach((tab, i) => {
+        tab.addEventListener('click', () => selectFramework(tab.dataset.framework));
+        tab.addEventListener('keydown', (event) => {
+          if (event.key === 'ArrowRight' || event.key === 'ArrowLeft' || event.key === 'Home' || event.key === 'End') {
+            event.preventDefault();
+            const dest = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length-1 : (i + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+            selectFramework(tabs[dest].dataset.framework, true);
+          }
+        });
+      });
+      const copy = async (value, button) => {
+        const old = button.textContent;
+        try {
+          if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(value);
+          else {
+            const input = document.createElement('textarea'); input.value = value; input.setAttribute('readonly',''); input.style.position = 'fixed'; input.style.opacity = '0';document.body.appendChild(input);input.select();
+            const ok = document.execCommand('copy');document.body.removeChild(input);if (!ok) throw new Error('Copy unavailable');
+          }
+          button.textContent = '✓ Copied';button.classList.add('copied');
+        } catch(error) { button.textContent = 'Select text to copy'; }
+        setTimeout(() => {button.textContent = old;button.classList.remove('copied');},1900);
+      };
+      document.querySelectorAll('[data-copy]').forEach(button => button.addEventListener('click', () => copy(document.getElementById(button.dataset.copy).textContent, button)));
+      document.querySelectorAll('[data-copy-text]').forEach(button => button.addEventListener('click', () => copy(button.dataset.copyText, button)));
+      const navItems = document.querySelectorAll('.sidebar-link');
+      if ('IntersectionObserver' in window && navItems.length) {
+        const observer = new IntersectionObserver(entries => {
+          for (const entry of entries) if (entry.isIntersecting) {
+            navItems.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+          }
+        },{rootMargin:'-20% 0px -65% 0px', threshold:0});
+        ['install','integrate','open-studio'].forEach(id=>observer.observe(document.getElementById(id)));
+      }
+    })();
+  </script>
+</body>
 </html>

@@ -1,510 +1,752 @@
-<html>
-  <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18030382842"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Mongoose Studio pricing: free local MongoDB GUI, Solo for individual production developers, and Pro for permission-controlled team access."><title>Pricing — Mongoose Studio | Free, Solo &amp; Pro</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18030382842"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18030382842');
+</script>
+<link rel="apple-touch-icon" href="/mongoose-studio-logo.png">
+<meta property="og:image" content="https://res.cloudinary.com/drfhhq8wu/image/upload/v1762288188/68af798b31f5a1432aaec547_lvw406.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://res.cloudinary.com/drfhhq8wu/image/upload/v1762288188/68af798b31f5a1432aaec547_lvw406.png">
+<style>[hidden]{display:none !important}</style>
+<script>
+  window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments) }
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/tracking.js"></script>
+<script defer src="/site.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --ink: #14131b;
+      --ink-2: #292736;
+      --muted: #656474;
+      --subtle: #8d8b96;
+      --ruby: #a70c34;
+      --ruby-dark: #790a29;
+      --ruby-deep: #59091f;
+      --ruby-light: #d8375a;
+      --blush: #fff0f3;
+      --blush-2: #fbe5ea;
+      --canvas: #fffdfd;
+      --line: #eeebed;
+      --line-strong: #ded8dc;
+      --green: #17835d;
+      --green-light: #e8f7ef;
+      --shadow: 0 30px 90px rgba(46,12,27,.11);
+      --radius: 18px;
+      --width: 1216px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 104px; }
+    body { margin: 0; min-width: 320px; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background: var(--canvas); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    body.menu-open { overflow:hidden; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid #e8879f; outline-offset: 4px; }
+    .container { width: min(var(--width), calc(100% - 72px)); margin-inline: auto; }
+    .icon { width: 18px; height: 18px; display: inline-block; flex-shrink: 0; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+    .icon.sm { width: 15px; height: 15px; } .icon.lg { width: 24px; height: 24px; } .icon.xl { width: 30px; height: 30px; }
+    .announcement { background: #700a29; color: #fff; font-size: 12px; font-weight: 550; letter-spacing:.013em; }
+    .announcement .container { min-height: 35px; display:flex; align-items:center; justify-content:center; gap:10px; }
+    .announcement a { display:flex; align-items:center; gap:8px; }
+    .announcement strong { color:#ffc9d5; font-size:10px; text-transform:uppercase; letter-spacing:.09em; }
+    .announcement .icon { width:13px; height:13px; }
+    .nav-shell { position:sticky; top:0; z-index:60; background:rgba(255,253,253,.95); backdrop-filter: blur(18px); border-bottom:1px solid rgba(219,210,214,.75); }
+    .navbar { min-height:79px; display:flex; align-items:center; justify-content:space-between; gap:26px; }
+    .brand { display:flex; align-items:center; gap:11px; white-space:nowrap; }
+    .brandmark { display:block; height:38px; width:43px; color:var(--ruby); }
+    .brandname { font-size:22px; letter-spacing:-1.1px; line-height:1; font-weight:770; }
+    .brandname span { color:#494552; font-weight:430; }
+    .nav-links { display:flex; align-items:center; gap:30px; font-size:13px; font-weight:620; color:#47424d; }
+    .nav-links a { transition:color .15s; white-space:nowrap; }
+    .nav-links a:hover { color:var(--ruby); }
+    .nav-actions { display:flex; gap:11px; align-items:center; }
+    .btn { border:1px solid transparent; border-radius:11px; padding:13px 19px; display:inline-flex; align-items:center; justify-content:center; gap:10px; line-height:1; font-size:13px; font-weight:740; cursor:pointer; transition:transform .2s, box-shadow .2s, background .2s, border-color .2s; white-space:nowrap; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn.primary { background:var(--ruby); color:white; box-shadow:0 10px 22px rgba(157,12,50,.18); }
+    .btn.primary:hover { background:#850928; box-shadow:0 13px 30px rgba(157,12,50,.25); }
+    .btn.outline { border-color:#dfd4d9; color:#3d3038; background:#fff; }
+    .btn.outline:hover { border-color:#be8f9e; background:#fff8f9; }
+    .btn.white { background:#fff; color:var(--ruby); }
+    .btn.ghost { background:transparent; color:inherit; }
+    .btn.small { padding:11px 15px; }
+    .btn.big { padding:16px 22px; font-size:14px; border-radius:12px; }
+    .mobile-toggle { display:none; background:none; border:0; padding:9px; cursor:pointer; }
+    .hero { overflow:hidden; position:relative; background:radial-gradient(circle at 86% 20%,rgba(254,236,241,.76),transparent 36%),linear-gradient(180deg,#fffdfd,#fffafb 93%,#fff); padding:95px 0 98px; }
+    .hero::after { content:""; position:absolute; width:700px; height:700px; border:1px solid rgba(181,61,87,.045); border-radius:50%; top:-380px; right:-120px; pointer-events:none; }
+    .hero-grid { display:grid; grid-template-columns: .93fr 1.07fr; align-items:center; gap:56px; position:relative; z-index:1; }
+    .eyebrow { display:inline-flex; align-items:center; gap:10px; font-size:11px; font-weight:800; color:var(--ruby); letter-spacing:.115em; text-transform:uppercase; }
+    .eyebrow .dash { height:1px; width:20px; background:var(--ruby); }
+    .hero h1 { font-size:clamp(47px,4.75vw,70px); line-height:1.045; letter-spacing:-.063em; margin:21px 0 22px; max-width:650px; font-weight:795; }
+    .hero h1 em { display:block; font-style:normal; color:var(--ruby); }
+    .hero-sub { font-size:17px; color:#5f5966; line-height:1.7; max-width:505px; letter-spacing:-.017em; margin:0 0 26px; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:11px; margin-bottom:26px; }
+    .install { border:1px solid #ece3e6; background:#fff; width:fit-content; max-width:100%; padding:9px 10px 9px 16px; border-radius:11px; display:flex; align-items:center; gap:18px; box-shadow:0 5px 20px rgba(59,8,27,.03); }
+    .install code { color:#504751; font-size:12.7px; font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; white-space:nowrap; }
+    .install code .prompt { color:#bc667f; margin-right:8px; }
+    .copy-btn { background:#f8f2f4; border:0; color:#765364; border-radius:7px; width:30px; height:30px; display:grid; place-items:center; cursor:pointer; position:relative; }
+    .copy-btn:hover { color:var(--ruby); background:#f8e4ea; }
+    .hero-proof { display:flex; align-items:center; flex-wrap:wrap; gap:13px; margin-top:23px; font-size:12px; color:#75717a; }
+    .hero-proof .check { display:flex; align-items:center; gap:6px; }
+    .hero-proof svg { color:var(--ruby); }
+    .hero-proof .separator { width:3px; height:3px; border-radius:50%; background:#c7bbc1; }
+    .product-stage { position:relative; padding:16px 0 39px 0; }
+    .product-stage::before { content:""; position:absolute; inset:3% -19% -5% 10%; border-radius:50%; background:radial-gradient(circle,#f6dce3 0%,#fff0f3 48%,transparent 70%); filter:blur(5px); }
+    .product-stage::after { content:""; position:absolute; right:-120px; top:30px; width:315px; height:335px; background:linear-gradient(150deg,#d42c52 0%,#800b2b 65%,#62071f 100%); border-radius:62% 38% 28% 72% / 48% 48% 52% 52%; opacity:.97; transform:rotate(-19deg); z-index:0; }
+    .studio-window { position:relative; z-index:2; margin:12px -9px 0 0; background:#fff; border:1px solid #ece4e7; border-radius:14px; box-shadow:0 26px 55px rgba(63,24,39,.17), 0 4px 14px rgba(60,35,42,.06); overflow:hidden; transform:perspective(1200px) rotateY(-5deg) rotateX(2deg); transform-origin:center; }
+    .window-bar { height:36px; display:flex; align-items:center; padding:0 16px; border-bottom:1px solid #eee9ec; gap:6px; background:#fff; }
+    .window-dot { height:8px; width:8px; border-radius:50%; background:#f57875; } .window-dot:nth-child(2) {background:#edc54e;} .window-dot:nth-child(3) {background:#65bd79;}
+    .window-address { margin:auto; background:#f9f7f8; border:1px solid #f2edf0; border-radius:5px; padding:5px 36px; font-size:10px; color:#aaa3ac; }
+    .product-app { display:grid; grid-template-columns:153px minmax(0,1fr); min-height:365px; font-size:11px; }
+    .app-side { border-right:1px solid #efeaf0; background:#fdfcfd; padding:18px 10px; }
+    .app-brand { display:flex; align-items:center; gap:7px; font-weight:800; font-size:11px; letter-spacing:-.2px; margin:0 5px 27px; }
+    .mini-logo { width:22px; height:21px; color:var(--ruby); }
+    .app-navitem { border-radius:6px; display:flex; gap:9px; align-items:center; padding:10px 10px; margin-bottom:2px; color:#746e7d; }
+    .app-navitem .icon { width:13px; height:13px; }
+    .app-navitem.active { color:var(--ruby); background:#fbedf1; font-weight:700; }
+    .app-side-label { margin:23px 10px 5px; color:#9b929f; font-size:8px; letter-spacing:.11em; font-weight:800; }
+    .app-work { min-width:0; padding:23px 18px 15px; }
+    .app-crumb { display:flex; align-items:center; gap:6px; color:#96909a; font-size:9px; white-space:nowrap; overflow:hidden; }
+    .app-crumb strong { color:#5d5560; }
+    .app-headline { display:flex; align-items:center; gap:9px; margin:19px 0 16px; }
+    .app-headline h3 { font-size:20px; letter-spacing:-.7px; margin:0; }
+    .model-tag { background:#eef3ff; color:#4578be; padding:4px 8px; border-radius:5px; font-size:8px; font-weight:700; }
+    .app-tabs { display:flex; gap:22px; border-bottom:1px solid #ede8ec; margin:0 0 16px; overflow-x:auto; }
+    .app-tabs button { cursor:pointer; padding:0 0 12px; font-size:10px; font-weight:620; white-space:nowrap; border:none; background:transparent; color:#908791; position:relative; }
+    .app-tabs button.active { color:var(--ruby); }
+    .app-tabs button.active::after { content:""; background:var(--ruby); height:2px; position:absolute; bottom:0; left:0; right:0; }
+    .mock-tools { display:flex; justify-content:space-between; gap:12px; margin-bottom:10px; }
+    .mock-search { border:1px solid #ebe7e9; color:#aaa2a9; padding:9px 10px; border-radius:6px; flex:1; font-size:9px; }
+    .mock-run { background:var(--ruby); color:#fff; border:0; border-radius:6px; padding:7px 10px; display:flex; align-items:center; gap:3px; font-size:9px; cursor:pointer; }
+    .app-table { border:1px solid #eee9ec; border-radius:6px; overflow:hidden; }
+    .app-row { display:grid; grid-template-columns: 18px 1.25fr 1.45fr 1fr; align-items:center; gap:6px; padding:10px 9px; border-bottom:1px solid #f1edef; color:#625d66; font-size:9px; }
+    .app-row:last-child { border-bottom:0; }
+    .app-row.head { background:#faf8f9; font-weight:700; color:#8f8792; font-size:9px; }
+    .fake-check { width:10px;height:10px;border:1px solid #d9d3d8;border-radius:2px; }
+    .avatar { width:15px;height:15px;display:inline-grid;place-items:center;border-radius:50%;font-size:7px; font-weight:740; margin-right:5px; }
+    .av1 {background:#fbd5e5;color:#9f3159;} .av2 {background:#dce7ff;color:#3764b8;} .av3 {background:#dff3e2;color:#3d915c;} .av4 {background:#fbe9c7;color:#bb8531;}
+    .role-pill { padding:4px 6px;border-radius:4px;background:#edf4ff;color:#5976ae;font-size:8px; width:fit-content; } .role-pill.admin {background:#ffe7ed;color:#a9133a;} .role-pill.editor {background:#e6f5eb;color:#248559;}
+    .tab-pane[hidden] { display:none !important; }
+    .schema-code { border:1px solid #f0e9ed; background:#fcfafb; border-radius:7px; padding:16px; font-size:10px; line-height:1.8; font-family:ui-monospace, SFMono-Regular, Menlo, monospace; white-space:pre-wrap; color:#584c58; min-height:224px; }
+    .tok-red {color:#ae113d}.tok-green {color:#258261}.tok-purple {color:#8952ae}
+    .chart-grid { min-height:226px; background:linear-gradient(#eee8ec 1px,transparent 1px) 0 0/100% 45px; display:flex; align-items:flex-end; gap:14px; justify-content:center; padding:20px 12px 24px; border:1px solid #f0e9ed; border-radius:7px; }
+    .chart-bar { background:linear-gradient(180deg,#be254c,#eaa5b8); border-radius:5px 5px 0 0; flex:1; max-width:27px; position:relative; }
+    .chart-bar::after { content:attr(data-label); position:absolute; bottom:-17px; left:50%; transform:translateX(-50%); font-size:8px; color:#817884; }
+    .mcp-pane { border:1px solid #f0e9ed; border-radius:7px; padding:18px; background:#fffafb; min-height:225px; }
+    .mcp-signal {display:flex; gap:10px; align-items:center; margin-bottom:17px; font-weight:750;color:#554752;}
+    .mcp-node {display:flex;align-items:center;gap:9px;background:#fff;border:1px solid #f0e1e5;border-radius:6px;margin:7px 0;padding:10px;font-size:10px;color:#5b5360;}
+    .signal-dot {width:8px;height:8px;background:#26ad72;border-radius:50%;box-shadow:0 0 0 3px #e0f6e9;}
+    .hero-floating { position:absolute; z-index:3; left:-33px; bottom:-3px; padding:15px 16px; background:white; box-shadow:0 18px 45px rgba(89,22,44,.15); border:1px solid #f0e2e7; border-radius:12px; display:flex; align-items:center; gap:12px; width:250px; transform:rotate(-2deg); }
+    .float-icon {background:#fbecef;color:var(--ruby);padding:10px;border-radius:10px;}
+    .hero-floating strong {display:block;font-size:12px;}.hero-floating small {display:block;color:#897c83;font-size:10px;margin-top:4px;line-height:1.4;}
+    .trustbar { border-top:1px solid #f3edf0; border-bottom:1px solid #f3edf0; background:#fff; }
+    .trust-inner { display:flex; justify-content:space-between; flex-wrap:wrap; gap:30px; align-items:center; padding:28px 0; }
+    .trust-item {display:flex;gap:11px;align-items:center;font-size:12px;font-weight:650;color:#716774;}
+    .trust-item .icon {color:var(--ruby);}
+    section {scroll-margin-top:100px;}
+    .section {padding:114px 0;}
+    .section-kicker {display:flex;gap:10px;align-items:center;color:var(--ruby);letter-spacing:.12em;text-transform:uppercase;font-weight:800;font-size:11px;margin-bottom:18px;}
+    .section-kicker::before {content:"";height:1px;width:21px;background:var(--ruby);}
+    .section-title {font-size:clamp(34px,3.55vw,51px);line-height:1.14;letter-spacing:-.045em;margin:0 0 18px;font-weight:790;}
+    .section-sub {color:#6d6671;font-size:16px;line-height:1.72;max-width:620px;margin:0;}
+    .centered {text-align:center;}.centered .section-kicker {justify-content:center;}.centered .section-sub {margin:auto;}
+    .feature-grid {display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-top:49px;}
+    .feature {border:1px solid #eee5e9;border-radius:16px;padding:28px 24px 25px;background:#fff;min-height:289px;transition:transform .25s, box-shadow .25s;}
+    .feature:hover {transform:translateY(-4px);box-shadow:0 17px 38px rgba(80,15,36,.08);}
+    .feature-icon {width:50px;height:50px;display:grid;place-items:center;border-radius:15px;background:#fff0f3;color:var(--ruby);margin-bottom:23px;}
+    .feature h3 {font-size:17px;letter-spacing:-.45px;margin:0 0 11px;line-height:1.35;}
+    .feature p {font-size:13px;color:#756c76;line-height:1.72;margin:0;}
+    .feature-number {margin-top:23px;color:#c6afb6;font-size:11px;font-weight:800;}
+    .app-first {background:#fff8f9; border-top:1px solid #faeef1;border-bottom:1px solid #faeef1;}
+    .app-first-grid {display:grid;grid-template-columns: .88fr 1.12fr;gap:100px;align-items:center;}
+    .check-list {display:grid;gap:17px;margin-top:29px;}
+    .check-list .point {display:flex;align-items:flex-start;gap:11px;color:#5c535e;font-size:13px;line-height:1.58;}
+    .check-list .point svg {color:var(--ruby);margin-top:2px;}
+    .app-diagram {position:relative;padding:28px;background:#fff;border:1px solid #f0e2e7;border-radius:21px;box-shadow:0 22px 55px rgba(72,17,40,.06);}
+    .diagram-topline {font-size:11px;color:#afa0a7;letter-spacing:.09em;font-weight:800;margin-bottom:25px;}
+    .model-chips {display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;}
+    .model-chip {padding:10px 13px;background:#f9f5f7;border:1px solid #f0e8eb;border-radius:8px;font-size:12px;font-weight:690;display:flex;align-items:center;gap:9px;}
+    .model-chip svg {color:var(--ruby);}
+    .diagram-flow {height:45px;display:flex;align-items:center;justify-content:center;position:relative;}
+    .diagram-flow::before {content:"";height:35px;width:1px;background:#e8c8d2;position:absolute;top:-7px;}
+    .diagram-flow .icon {color:var(--ruby);transform:translateY(13px);background:#fff;z-index:1;}
+    .core-diagram {background:linear-gradient(135deg,#b91d48,#77082a);border-radius:12px;padding:21px;color:#fff;text-align:center;box-shadow:0 13px 26px rgba(152,20,54,.13);}
+    .core-diagram strong {display:block;font-size:20px;letter-spacing:-.6px;margin:7px 0;}
+    .core-diagram p {font-size:11px;color:#ffdde5;margin:0;}
+    .two-output {display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:12px;}
+    .output-pill {border-radius:8px;padding:12px;border:1px solid #f0e4e8;background:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:710;font-size:12px;}
+    .output-pill .icon {color:var(--ruby);}
+    .mcp-section {background:#190f19;color:#fff;position:relative;overflow:hidden;}
+    .mcp-section::before {content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 40%, rgba(174,29,69,.32),transparent 34%),radial-gradient(circle at 5% 100%, rgba(160,32,66,.14),transparent 35%);pointer-events:none;}
+    .mcp-grid {display:grid;grid-template-columns:.94fr 1.06fr;align-items:center;gap:88px;position:relative;}
+    .mcp-section .section-kicker {color:#f6a7b9;}.mcp-section .section-kicker::before {background:#f6a7b9;}
+    .mcp-section .section-title {font-size:clamp(37px,3.55vw,51px);}
+    .mcp-section .section-title span {color:#ff99b0;}
+    .mcp-section .section-sub {color:#c4b9c4;}
+    .mcp-bullets {display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:29px;}
+    .mcp-bullet {display:flex;gap:9px;align-items:flex-start;font-size:12px;color:#e4d9e3;line-height:1.55;}
+    .mcp-bullet .icon {color:#f486a0;}
+    .mcp-card {border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.065);border-radius:20px;padding:20px;box-shadow:0 22px 50px rgba(0,0,0,.15);backdrop-filter:blur(10px);}
+    .mcp-card-head {display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding:0 0 16px;margin-bottom:20px;font-size:12px;font-weight:650;}
+    .mcp-status {font-size:10px;display:flex;gap:7px;align-items:center;color:#9de7bc;}.mcp-status span {background:#64d28f;height:7px;width:7px;border-radius:50%;}
+    .agent-tabs {display:flex;gap:7px;margin-bottom:17px;}
+    .agent-tabs button {border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.055);border-radius:8px;color:#cfc1cb;padding:9px 14px;font-size:11px;cursor:pointer;}
+    .agent-tabs button.active {color:#fff;border-color:#e56b89;background:rgba(223,74,112,.21);}
+    .agent-conversation {background:#fff;border-radius:12px;color:#22161e;padding:20px 19px;min-height:269px;}
+    .agent-msg-label {font-size:10px;font-weight:750;color:#9e8a95;display:flex;gap:8px;align-items:center;margin-bottom:10px;}
+    .agent-message {font-size:12px;font-weight:670;line-height:1.65;margin:0 0 18px;}
+    .agent-action {display:flex;gap:10px;align-items:flex-start;padding:13px;border:1px solid #eddee4;border-radius:9px;background:#fff9fb;margin-bottom:9px;}
+    .agent-action .icon {color:var(--ruby);width:18px;height:18px;}
+    .agent-action strong {display:block;font-size:11px;margin-bottom:3px;}.agent-action small {display:block;font-size:10px;color:#84747e;line-height:1.5;}
+    .mcp-footnote {font-size:10px;color:#b8aab6;margin-top:14px;line-height:1.6;}
+    .mcp-section .btn.outline {background:transparent;color:#fff;border-color:#69515e;}
+    .compare-layout {margin-top:50px;display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+    .compare-card {border:1px solid #eee2e8;background:#fff;border-radius:18px;padding:31px;display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden;}
+    .compare-card::after {content:"";position:absolute;width:170px;height:170px;top:-85px;right:-70px;border-radius:50%;background:#fff1f4;}
+    .compare-card .tag {font-size:10px;color:var(--ruby);font-weight:830;letter-spacing:.1em;text-transform:uppercase;}
+    .compare-card h3 {font-size:24px;letter-spacing:-.75px;line-height:1.22;margin:0;max-width:420px;position:relative;z-index:1;}
+    .compare-card p {font-size:13px;color:#716b75;line-height:1.74;margin:0;position:relative;z-index:1;}
+    .compare-card .goodfor {margin-top:auto;border-top:1px solid #f0e8ec;padding-top:17px;color:#533d49;font-size:12px;font-weight:730;position:relative;z-index:1;}
+    .compare-table-wrap {margin-top:26px;border:1px solid #eee3e8;border-radius:16px;overflow-x:auto;background:#fff;}
+    .compare-table {border-collapse:collapse;width:100%;min-width:690px;table-layout:fixed;font-size:12px;}
+    .compare-table th {text-align:left;background:#f8f5f7;color:#594f59;font-size:12px;padding:21px 18px;border-right:1px solid #eae2e6;}
+    .compare-table th:first-child {width:24%;} .compare-table th:not(:first-child) {width:25.333%;}
+    .compare-table th:last-child {background:#971334;color:#fff;border-right:none;}
+    .compare-table td {padding:17px 18px;line-height:1.55;color:#776d78;border-top:1px solid #eee7eb;border-right:1px solid #eee7eb;vertical-align:top;}
+    .compare-table td:first-child {font-weight:740;color:#25202b;}
+    .compare-table td:last-child {background:#fff4f6;border-right:0;color:#602137;font-weight:620;}
+    .compare-note {margin-top:13px;color:#827781;font-size:11px;line-height:1.6;}
+    .pro-band {padding-top:0;}
+    .pro-surface {background:#fff2f5;border:1px solid #f3dce4;border-radius:23px;padding:62px;display:grid;grid-template-columns: 1fr .88fr;align-items:center;gap:74px;}
+    .pro-surface .section-title {font-size:clamp(34px,3.15vw,44px);}
+    .pro-stack {position:relative;max-width:415px;width:100%;margin-inline:auto;}
+    .pro-window {background:white;border:1px solid #efdce2;border-radius:14px;padding:18px;box-shadow:0 23px 53px rgba(111,29,53,.1);}
+    .pro-head {display:flex;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid #f2e9ec;}
+    .pro-head strong {font-size:14px;}.pro-head small {font-size:10px;color:var(--green);background:var(--green-light);padding:5px 8px;border-radius:50px;}
+    .role-tabs {display:flex;gap:7px;margin:18px 0;}
+    .role-tabs button {background:#f7f3f5;border:1px solid #eee7ea;color:#756874;font-size:11px;font-weight:650;padding:9px 13px;border-radius:8px;cursor:pointer;}
+    .role-tabs button.active {background:#970c35;color:#fff;border-color:#970c35;}
+    .permission {display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;padding:12px 1px;border-bottom:1px solid #f5eef1;}
+    .permission:last-child {border-bottom:0;}
+    .perm-value {display:flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:var(--green);}
+    .perm-value.no {color:#b4a3ac;}
+    .pro-floating {position:absolute;bottom:-21px;right:-28px;background:#fff;border:1px solid #f2e5e9;border-radius:12px;box-shadow:0 18px 35px rgba(104,21,46,.1);padding:12px 15px;display:flex;align-items:center;gap:9px;font-size:11px;font-weight:690;color:#433842;}
+    .pro-floating .icon {color:var(--ruby);}
+    .steps-grid {display:grid;grid-template-columns:.84fr 1.16fr;gap:64px;align-items:center;}
+    .steps {display:grid;gap:25px;margin-top:32px;}
+    .step {display:flex;gap:14px;align-items:flex-start;}
+    .step .n {background:#fbe9ef;color:var(--ruby);width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:12px;font-weight:800;flex-shrink:0;}
+    .step strong {font-size:14px;display:block;margin:3px 0 5px;}.step p {font-size:12.5px;color:#827782;line-height:1.7;margin:0;}
+    .code-panel {border:1px solid #e9e1e5;border-radius:17px;overflow:hidden;box-shadow:var(--shadow);}
+    .code-head {background:#241821;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:690;}
+    .code-head .dots {display:flex;gap:5px;}.code-head .dots span {width:8px;height:8px;border-radius:50%;background:#786977;}.code-head .dots span:first-child {background:#d97580;}.code-head .dots span:nth-child(2) {background:#dcb974;}
+    .code-tabs {display:flex;background:#261a24;border-top:1px solid #44333f;padding:0 21px;gap:20px;}
+    .code-tabs button {cursor:pointer;background:transparent;border:0;color:#aa96a5;font-size:11px;padding:13px 0;position:relative;}
+    .code-tabs button.active {color:#fff;}.code-tabs button.active::after {content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:#e86d8a;}
+    pre {margin:0;overflow-x:auto;}
+    .code-body {background:#211820;color:#f3dfea;min-height:190px;font:12px/2 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;padding:28px 26px;}
+    .code-body .key {color:#ff9ab3;}.code-body .string {color:#e0b5ef;}.code-body .comment {color:#978392;}.code-body .method {color:#b8d9ff;}
+    .code-foot {padding:13px 19px;background:#2c202a;border-top:1px solid #493743;color:#beacb8;display:flex;justify-content:space-between;align-items:center;font-size:11px;}
+    .code-foot button {font-size:11px;background:transparent;color:#fff;border:1px solid #66525e;border-radius:7px;padding:7px 10px;display:flex;align-items:center;gap:7px;cursor:pointer;}
+    .pricing-strip {padding:65px 0;background:#fcf8f9;border-top:1px solid #f1ebee;border-bottom:1px solid #f1ebee;}
+    .pricing-inner {display:grid;grid-template-columns:1.1fr 1.9fr;gap:50px;align-items:center;}
+    .pricing-inner h2 {font-size:35px;letter-spacing:-1.6px;margin:14px 0;line-height:1.2;}
+    .pricing-inner p {color:#756a76;font-size:14px;line-height:1.7;margin:0;}
+    .plan-row {display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+    .plan {border:1px solid #efe0e7;border-radius:13px;padding:23px 18px;background:#fff;min-height:150px;}
+    .plan.featured {border-color:#c05771;background:#fff8fa;box-shadow:0 10px 30px rgba(129,25,57,.06);}
+    .plan .name {font-size:15px;font-weight:800;margin-bottom:11px;}.plan .desc {font-size:11px;color:#7f7380;line-height:1.6;}.plan .f {font-size:10px;color:var(--ruby);margin-top:18px;font-weight:800;}
+    .faq-section {padding-top:96px;padding-bottom:110px;}
+    .faq-layout {display:grid;grid-template-columns:.83fr 1.17fr;gap:90px;}
+    .faq-layout .section-title {font-size:clamp(31px,3vw,42px);}
+    .faq-list {border-top:1px solid #eee6ea;}
+    details.faq {border-bottom:1px solid #eee6ea;padding:18px 0;}
+    details.faq summary {list-style:none;font-size:14px;font-weight:730;display:flex;justify-content:space-between;align-items:center;gap:15px;cursor:pointer;}
+    details.faq summary::-webkit-details-marker {display:none;}
+    details.faq summary .icon {transition:transform .2s;color:var(--ruby);}
+    details.faq[open] summary .icon {transform:rotate(45deg);}
+    details.faq p {font-size:12.5px;color:#796f7a;line-height:1.75;margin:14px 26px 4px 0;}
+    .end-cta {padding:0 0 64px;}
+    .end-cta-box {border-radius:24px;overflow:hidden;background:linear-gradient(105deg,#8c0a30 0%,#ae173e 60%,#750821 100%);position:relative;color:#fff;padding:64px 74px;display:flex;justify-content:space-between;align-items:center;gap:34px;}
+    .end-cta-box::after {content:"";position:absolute;border:1px solid rgba(255,255,255,.16);height:490px;width:490px;right:-130px;top:-240px;border-radius:50%;}
+    .end-cta-box h2 {font-size:38px;letter-spacing:-1.5px;line-height:1.14;margin:0 0 12px;max-width:640px;}
+    .end-cta-box p {color:#fbd1dc;font-size:14px;margin:0;line-height:1.7;}
+    .end-cta-box .btn {position:relative;z-index:1;flex-shrink:0;}
+    footer {border-top:1px solid #ede8eb;padding:34px 0 30px;background:#fff;}
+    .footer-inner {display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:40px;}
+    .footer-inner .brandname {font-size:19px;}.footer-inner .brandmark {width:35px;height:32px;}
+    .footer-copy {font-size:12px;color:#807780;line-height:1.75;margin:16px 0 0;max-width:265px;}
+    .footer-col h4 {font-size:12px;margin:0 0 15px;}.footer-col a {display:block;font-size:12px;color:#817681;margin-bottom:12px;}.footer-col a:hover {color:var(--ruby);}
+    .copyright {font-size:11px;color:#a69ca3;margin-top:36px;display:flex;justify-content:space-between;border-top:1px solid #f3eef0;padding-top:22px;}
+    .prototype-label {font-size:10px;color:#ab8492;background:#fff4f7;padding:7px 11px;border:1px solid #f6e4ea;border-radius:6px;display:inline-block;margin-top:14px;}
+    @media (max-width:1150px) { .nav-links {gap:19px;} .hero-grid {gap:30px;} .hero h1 {font-size:clamp(45px,4.5vw,61px);} .app-first-grid{gap:55px;} .mcp-grid{gap:45px;} .pro-surface{gap:45px;padding:48px;} }
+    @media (max-width:980px) { .nav-links {display:none;} .mobile-toggle {display:block;} .navbar {min-height:72px;} .nav-actions .outline {display:none;} .nav-links.open {display:flex; position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:15px 38px 25px;border-bottom:1px solid #eee;box-shadow:0 22px 30px rgba(0,0,0,.06);} .nav-links.open a {padding:14px 0;border-bottom:1px solid #f6eff2;} .hero-grid{grid-template-columns:1fr;gap:42px;} .hero{padding:75px 0 90px;} .hero-text {max-width:730px;} .hero h1{max-width:700px;font-size:clamp(47px,7vw,70px);} .product-stage {max-width:670px;width:100%;margin-inline:auto;} .feature-grid{grid-template-columns:repeat(2,1fr);} .feature{min-height:230px;} .app-first-grid,.mcp-grid,.steps-grid{grid-template-columns:1fr;gap:50px;} .app-diagram{max-width:600px;width:100%;margin:auto;} .mcp-card{max-width:650px;width:100%;margin:auto;} .pro-surface{grid-template-columns:1fr;gap:35px;}.pro-stack{margin:25px auto 15px;} .pricing-inner{grid-template-columns:1fr;}.faq-layout{gap:40px;} .end-cta-box{padding:52px 46px;} }
+    @media (max-width:690px) { .container{width:calc(100% - 36px);} .announcement .container{font-size:10px;} .announcement strong{font-size:9px;} .navbar{min-height:69px;} .brandname{font-size:19px;}.brandmark{width:36px;height:33px;} .nav-actions .btn{display:none;} .nav-links.open {top:69px;padding:15px 22px 22px;} .hero{padding:58px 0 67px;} .hero h1{font-size:clamp(39px,10vw,53px);line-height:1.06;letter-spacing:-.052em;} .hero-sub{font-size:15px;} .hero-actions .btn{padding:13px 15px;font-size:12px;}.install code{font-size:11px;} .hero-grid{gap:28px;} .product-stage{padding:0 2px 28px;} .product-stage::after{width:225px;height:260px;right:-70px;} .studio-window{transform:none; margin:8px 0 0;} .product-app{grid-template-columns:97px 1fr;min-height:318px;} .app-side{padding:14px 5px;}.app-brand{font-size:8px;gap:3px;margin:0 2px 17px;}.mini-logo{width:15px;height:15px;}.app-navitem{gap:4px;font-size:9px;padding:8px 5px;}.app-navitem .icon{width:11px;height:11px;}.app-side-label{margin:14px 4px 4px;font-size:6px;} .app-work{padding:16px 8px;}.app-headline{margin:14px 0 10px;}.app-headline h3{font-size:16px;}.app-tabs{gap:13px;margin-bottom:9px;}.app-tabs button{font-size:9px;padding-bottom:8px;}.mock-tools{margin-bottom:7px;}.mock-search{font-size:8px;padding:7px;}.app-row{grid-template-columns:12px 1fr 1.1fr .8fr;padding:9px 5px;gap:2px;font-size:7px;}.app-row.head{font-size:7px;}.role-pill{font-size:6px;padding:3px;}.avatar{display:none;} .hero-floating{left:9px;bottom:-6px;width:208px;padding:11px;}.hero-floating strong{font-size:10px;}.hero-floating small{font-size:9px;} .trust-inner{gap:18px;padding:23px 0;}.trust-item{width:calc(50% - 10px);font-size:10px;gap:7px;}.section{padding:76px 0;}.section-title{font-size:35px;}.section-sub{font-size:14px;}.feature-grid{grid-template-columns:1fr;gap:12px;margin-top:30px;}.feature{min-height:auto;padding:23px;}.feature-icon{margin-bottom:14px;}.feature-number{margin-top:15px;}.app-first-grid{gap:30px;}.app-diagram{padding:19px;}.mcp-bullets{grid-template-columns:1fr;gap:13px;}.mcp-grid{gap:38px;}.mcp-card{padding:13px;}.agent-conversation{padding:14px;}.compare-layout{grid-template-columns:1fr;gap:12px;margin-top:30px;}.compare-card{padding:24px;gap:12px;}.compare-table-wrap{margin-top:17px;}.compare-table{font-size:11px;}.pro-surface{padding:29px 20px;border-radius:17px;}.pro-surface .section-title{font-size:34px;}.pro-floating{right:-4px;bottom:-27px;}.steps-grid{gap:36px;}.code-body{font-size:10px;padding:21px 15px;}.plan-row{grid-template-columns:1fr;}.plan{min-height:0;padding:18px;}.pricing-inner{gap:24px;}.faq-layout{grid-template-columns:1fr;gap:18px;}.faq-section{padding-top:74px;padding-bottom:76px;}.end-cta-box{padding:43px 27px;display:block;}.end-cta-box h2{font-size:33px;}.end-cta-box .btn{margin-top:24px;}.footer-inner{grid-template-columns:1fr 1fr;gap:33px;}.footer-inner > div:first-child{grid-column:1/-1;}.copyright{display:block;line-height:2;} }
+    @media (prefers-reduced-motion:reduce) { html {scroll-behavior:auto;} *,*::before,*::after {transition:none !important;animation:none !important;} }
 
-      gtag('config', 'AW-18030382842');
-    </script>
+    /* 2026 brand refresh: Maroon for identity and primary actions; slate for product;
+       teal for AI and MCP; off-white backgrounds and navy type. */
+    :root {
+      --ink: #202A3B;
+      --ink-2: #2D3B4E;
+      --muted: #526176;
+      --subtle: #8795A6;
+      --ruby: #7F1D2B;
+      --ruby-dark: #681622;
+      --ruby-deep: #49121C;
+      --ruby-light: #AA5360;
+      --slate: #526C86;
+      --slate-dark: #38536E;
+      --slate-light: #EAF0F5;
+      --teal: #287F77;
+      --teal-light: #E9F5F2;
+      --blush: #F8EBEE;
+      --blush-2: #F3E2E6;
+      --canvas: #FCFDFE;
+      --line: #E6EBF0;
+      --line-strong: #D3DBE4;
+      --green: #287F77;
+      --green-light: #E9F5F2;
+      --shadow: 0 28px 80px rgba(32,42,59,.085);
+    }
+    body {background:#FCFDFE;color:var(--ink);}
+    button:focus-visible, a:focus-visible, summary:focus-visible {outline-color:#5E9E9A;}
+    .announcement {background:#202A3B;color:#EFF4F7;}
+    .announcement strong {color:#9DD8D1;}
+    .nav-shell {background:rgba(252,253,254,.95);border-color:#E4EAF0;}
+    .brand {gap:11px;}
+    .brandmark {display:block;object-fit:contain;flex:0 0 auto;width:47px;height:47px;}
+    .mini-logo {object-fit:contain;flex:0 0 auto;width:21px;height:21px;}
+    .brandname {color:#202A3B;font-weight:785;}
+    .brandname span {color:#526C86;font-weight:445;}
+    .nav-links {color:#526176;}
+    .btn.primary {background:#7F1D2B;box-shadow:0 9px 23px rgba(127,29,43,.145);}
+    .btn.primary:hover {background:#681622;box-shadow:0 12px 25px rgba(127,29,43,.21);}
+    .btn.outline {border-color:#DCE4EB;color:#2D3B4E;background:#FFF;}
+    .btn.outline:hover {border-color:#8CA1B6;background:#F6F9FC;}
+    .btn.white {color:#202A3B;}
 
-    <link rel="apple-touch-icon" sizes="180x180" href="/mongoose-studio.svg">
-    <link rel="icon" type="image/png" sizes="32x32" href="/mongoose-studio.svg">
+    /* The UI preview is the hero. No saturated maroon decorative swoosh. */
+    .hero {
+      background:radial-gradient(ellipse at 83% 28%,rgba(225,235,244,.55) 0%,transparent 42%),
+        radial-gradient(ellipse at 31% 12%,rgba(237,247,245,.40),transparent 45%),
+        linear-gradient(180deg,#FCFDFE 0%,#F9FBFD 100%);
+    }
+    .hero::after {border-color:rgba(82,108,134,.055);}
+    .eyebrow {color:#7F1D2B;}
+    .hero h1 em {color:#526C86;}
+    .hero-sub {color:#526176;}
+    .hero-proof {color:#647589;}
+    .hero-proof svg {color:#287F77;}
+    .install {border-color:#E2E8ED;box-shadow:0 5px 22px rgba(32,42,59,.03);}
+    .install code {color:#38506A;}.install code .prompt {color:#287F77;}
+    .copy-btn {background:#EFF3F7;color:#526C86;}
+    .copy-btn:hover {background:#E2EDF2;color:#287F77;}
+    .product-stage::before {background:radial-gradient(circle,#E1EBF2 0%,#EFF5F8 51%,transparent 75%);filter:blur(8px);}
+    .product-stage::after {top:36px;right:-98px;width:298px;height:317px;
+      background:linear-gradient(135deg,#DFEBF0 0%,#B6CBD8 48%,#CEE6E1 100%);opacity:.77;}
+    .studio-window {border-color:#DFE6EE;box-shadow:0 30px 65px rgba(36,56,78,.15),0 3px 14px rgba(49,64,82,.045);}
+    .app-side {background:#F8FAFC;border-color:#E5EBF0;}
+    .app-navitem {color:#6B7E8D;}
+    .app-navitem.active {background:#EAF0F5;color:#38536E;}
+    .app-tabs button {color:#758697;}
+    .app-tabs button.active {color:#38536E;}
+    .app-tabs button.active::after {background:#526C86;}
+    .mock-run {background:#526C86;}
+    .mock-run:hover {background:#38536E;}
+    .model-tag {background:#EAF0F5;color:#38536E;}
+    .app-row.head {background:#F3F6F9;color:#657789;}
+    .role-pill {background:#EAF0F5;color:#526C86;}
+    .role-pill.admin {background:#F8EBEE;color:#7F1D2B;}
+    .role-pill.editor {background:#E9F5F2;color:#287F77;}
+    .chart-grid {background-image:linear-gradient(#E2E8EE 1px,transparent 1px);border-color:#DFE6EC;}
+    .chart-bar {background:linear-gradient(180deg,#526C86,#A6CBD0);}
+    .schema-code {background:#F8FAFC;border-color:#E1E8EF;color:#3F5064;}
+    .tok-red {color:#7F1D2B;}.tok-green {color:#287F77;}.tok-purple {color:#647EB2;}
+    .mcp-pane {background:#F3FAF8;border-color:#D8EAE5;}
+    .mcp-signal {color:#287F77;}
+    .mcp-node {border-color:#DCEAE7;color:#44636B;}
+    .signal-dot {background:#287F77;box-shadow:0 0 0 3px #D5EEE8;}
+    .hero-floating {border-color:#DAE4EC;box-shadow:0 15px 40px rgba(45,67,87,.10);}
+    .float-icon {background:#EAF0F5;color:#526C86;}
+    .hero-floating small {color:#667789;}
+    .trustbar {background:#F7FAFC;border-color:#E6ECF1;}
+    .trust-item {color:#4F6578;}.trust-item .icon {color:#526C86;}
+    .trust-item:last-child .icon {color:#287F77;}
+    .section-sub,.feature p,.compare-card p,.pricing-inner p,details.faq p {color:#607287;}
+    .section-title {color:#202A3B;}
+    .feature {border-color:#E1E8EE;box-shadow:0 3px 11px rgba(44,68,86,.015);}
+    .feature:hover {box-shadow:0 15px 37px rgba(44,68,86,.07);}
+    .feature-icon {background:#EAF0F5;color:#526C86;}
+    .feature:nth-child(3) .feature-icon {background:#E9F5F2;color:#287F77;}
+    .feature:nth-child(4) .feature-icon {background:#F8EBEE;color:#7F1D2B;}
+    .feature-number {color:#7A8D9E;}
 
-    <title>Mongoose Studio Pricing</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    /* Application architecture uses slate, leaving the brand badge maroon. */
+    .app-first {background:#F1F5F8;border-color:#E4EBF0;}
+    .app-first .section-title span {color:#526C86 !important;}
+    .check-list .point {color:#4E6276;}
+    .check-list .point svg {color:#287F77;}
+    .app-diagram {border-color:#DCE6EE;box-shadow:0 21px 57px rgba(32,42,59,.06);}
+    .model-chip {background:#F1F5F8;border-color:#E2EAF0;color:#3A5069;}
+    .model-chip svg {color:#526C86;}
+    .diagram-flow::before {background:#B4CAD2;}
+    .diagram-flow .icon {color:#287F77;}
+    .core-diagram {background:linear-gradient(145deg,#7F1D2B,#681622);box-shadow:0 10px 26px rgba(127,29,43,.12);}
+    .core-diagram p {color:#F6DDE2;}
+    .flow-logo {display:block;object-fit:contain;filter:brightness(0) invert(1);margin:0 auto 3px;width:46px;height:46px;}
+    .output-pill {border-color:#E3E9EF;color:#38536E;}
+    .output-pill .icon {color:#526C86;}
+    .output-pill:last-child {background:#E9F5F2;border-color:#D4E8E4;}
+    .output-pill:last-child .icon {color:#287F77;}
 
-    <link rel="stylesheet" href="tw.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script>
-      window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments) }
-    </script>
-    <script defer="" src="/_vercel/insights/script.js"></script>
-    <script defer src="/tracking.js"></script>
-  </head>
+    /* AI/MCP is the one dramatic dark section, with teal highlights. */
+    .mcp-section {background:#202A3B;}
+    .mcp-section::before {background:radial-gradient(circle at 78% 39%,rgba(40,127,119,.24),transparent 34%),radial-gradient(circle at 8% 100%,rgba(82,108,134,.22),transparent 37%);}
+    .mcp-section .section-kicker {color:#9DD8D1;}
+    .mcp-section .section-kicker::before {background:#9DD8D1;}
+    .mcp-section .section-title {color:#FFF;}
+    .mcp-section .section-title span {color:#86D3C6;}
+    .mcp-section .section-sub {color:#C2D0DD;}
+    .mcp-bullet {color:#DDE9EF;}
+    .mcp-bullet .icon {color:#86D3C6;}
+    .mcp-card {background:rgba(255,255,255,.065);border-color:rgba(179,210,214,.24);}
+    .mcp-status {color:#A5E0D6;}.mcp-status span {background:#68CBB7;}
+    .agent-tabs button {color:#CAD7DF;border-color:rgba(218,237,241,.22);}
+    .agent-tabs button.active {border-color:#67ADA7;background:rgba(40,127,119,.38);color:#FFF;}
+    .agent-conversation {color:#202A3B;}
+    .agent-msg-label {color:#667F90;}
+    .agent-action {border-color:#D9E9E5;background:#F3FAF8;}
+    .agent-action .icon {color:#287F77;}
+    .agent-action small {color:#5E7980;}
+    .mcp-footnote {color:#B2C5CF;}
+    .mcp-section .btn.outline {border-color:#6D8994;}
+    .mcp-section .btn.outline:hover {background:rgba(255,255,255,.10);}
 
-  <body>
-    <div class="bg-white">
-      <header class="absolute inset-x-0 top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-50">
-        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3 lg:px-8">
-          <a href="/" class="flex items-center gap-3 text-xl font-semibold text-gray-900">
-            <img class="h-16 w-auto" src="/mongoose-studio.svg" alt="Mongoose Studio">
-            <div>
-              <span class="text-red-berry-900">Mongoose</span>
-              <div>Studio</div>
-            </div>
-          </a>
-          <div class="flex items-center gap-4">
-            <button
-              id="mobile-menu-button"
-              type="button"
-              aria-expanded="false"
-              class="inline-flex items-center justify-center rounded-lg border border-gray-200 p-2 text-gray-900 hover:bg-gray-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 lg:hidden"
-            >
-              <svg data-icon="open" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-              </svg>
-              <svg data-icon="close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden h-6 w-6">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
-              </svg>
-              <span class="sr-only">Toggle navigation</span>
-            </button>
-            <nav class="hidden items-center gap-4 text-sm font-semibold text-gray-900 lg:flex">
-              <a href="/start" data-nav="start" class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100">Start</a>
-              <a href="/docs" data-nav="docs" class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100">Docs</a>
-              <a href="/pricing.html" data-nav="pricing" class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100">Pricing</a>
-              <div class="relative" id="demo-menu">
-                <button
-                  type="button"
-                  id="demo-menu-button"
-                  data-nav="demo"
-                  aria-expanded="false"
-                  class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100 flex items-center gap-1"
-                >
-                  Demo
-                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-                  </svg>
-                </button>
-                <div id="demo-dropdown" class="hidden absolute right-0 mt-2 w-48 rounded-lg border border-gray-200 bg-white py-1 shadow-lg z-50">
-                  <a href="/imdb" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-100">IMDB</a>
-                  <a href="/worldcup" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-100">World Cup</a>
-                </div>
-              </div>
-            </nav>
-          </div>
-        </div>
-        <div id="mobile-nav" class="hidden border-t border-gray-200 bg-white/95 px-6 pb-6 shadow-lg backdrop-blur lg:hidden">
-          <div class="mx-auto flex max-w-7xl flex-col gap-3 pt-4 text-sm font-semibold text-gray-900">
-            <a href="/start" data-nav="start" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">Start</a>
-            <a href="/docs" data-nav="docs" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">Docs</a>
-            <a href="/pricing.html" data-nav="pricing" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">Pricing</a>
-            <a href="/imdb" data-nav="demo" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">IMDB Demo</a>
-            <a href="/worldcup" data-nav="demo" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">World Cup Demo</a>
-          </div>
-        </div>
-      </header>
+    /* Competitive table: neutral competitors, slate-highlighted Mongoose column. */
+    .compare-card {border-color:#E0E8EF;}
+    .compare-card::after {background:#EAF0F5;}
+    .compare-card .tag {color:#526C86;}
+    .compare-card .goodfor {color:#38536E;border-color:#E5EBEF;}
+    .compare-table-wrap {border-color:#DDE6ED;}
+    .compare-table th {background:#F2F5F8;border-color:#E2E8EE;color:#43566B;}
+    .compare-table th:last-child {background:#526C86;color:#FFF;}
+    .compare-table td {border-color:#E7EDF1;color:#66788A;}
+    .compare-table td:first-child {color:#2D3B4E;}
+    .compare-table td:last-child {background:#F0F5F8;color:#34546A;}
+    .compare-note {color:#667A8B;}
 
-      <div class="relative isolate px-6 pt-14 lg:px-8">
-        <div class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80" aria-hidden="true">
-          <div class="relative left-[calc(50%-11rem)] aspect-[1155/678] w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-[72.1875rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
-        </div>
-        <div class="mx-auto max-w-5xl py-20 sm:py-14 lg:py-20">
-          <div class="mx-auto max-w-4xl text-center">
-            <h1 class="mt-5 text-5xl font-semibold tracking-tight text-gray-900 sm:text-6xl lg:text-7xl">
-              Free to Use. No Strings Attached.
-            </h1>
-            <p class="mt-5 text-xl leading-tight text-gray-700 sm:text-2xl sm:leading-tight">
-              Mongoose Studio is completely <span class="font-bold">free</span> for local development - no signups, no paywalls, just <code>npm install @mongoosejs/studio</code> and go.
-            </p>
-            <p class="mt-3 text-lg leading-tight text-gray-600 sm:text-xl sm:leading-tight">
-              Run it locally, use it in development, build dashboards, explore your data - no account, no limits, no expiration.
-            </p>
-            <div class="mt-7 flex flex-wrap items-center justify-center gap-4">
-              <a
-                href="/start"
-                data-track-buy-button
-                data-plan="free"
-                class="rounded-md flex items-center bg-red-berry-800 border-2 border-red-berry-800 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-red-berry-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-berry-800">
-                Quick Start
-              </a>
-              <a
-                href="/docs/express-quick-start.html"
-                class="font-semibold text-gray-900 flex items-center border-2 rounded-md border-gray-300 bg-white hover:bg-gray-100 px-5 py-3 text-sm shadow-sm">
-                View Docs
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
+    .pro-surface {background:#F0F4F7;border-color:#E1E9EF;}
+    .pro-window {border-color:#DEE7EE;box-shadow:0 23px 53px rgba(32,42,59,.07);}
+    .role-tabs button {background:#F2F5F8;border-color:#E2E8EE;color:#526176;}
+    .role-tabs button.active {background:#526C86;border-color:#526C86;}
+    .permission {border-color:#EBF0F4;}
+    .perm-value {color:#287F77;}
+    .pro-floating {border-color:#DDE7EC;box-shadow:0 18px 35px rgba(32,42,59,.08);color:#3E5367;}
+    .pro-floating .icon {color:#287F77;}
+    .step .n {background:#EAF0F5;color:#526C86;}
+    .step p {color:#607287;}
+    .code-head {background:#263548;}
+    .code-tabs {background:#223043;border-color:#384B5D;}
+    .code-tabs button.active::after {background:#72BFB5;}
+    .code-body {background:#202C3E;color:#E5EEF3;}
+    .code-body .key {color:#92D9CE;}.code-body .string {color:#C3D1F0;}.code-body .comment {color:#96ABBA;}.code-body .method {color:#A9C8E8;}
+    .code-foot {background:#273549;border-color:#3A5263;color:#AFBECB;}
+    .pricing-strip {background:#F5F8FA;border-color:#E3EBF0;}
+    .plan {border-color:#DEE7ED;}
+    .plan.featured {border-color:#A8C3CD;background:#F3F8FA;box-shadow:0 10px 30px rgba(32,42,59,.04);}
+    .plan .desc {color:#61758A;}
+    .faq-list,details.faq {border-color:#E1E9EF;}
+    details.faq summary .icon {color:#526C86;}
+    /* Remove the large saturated maroon closing block. */
+    .end-cta-box {background:linear-gradient(115deg,#263549,#202A3B 66%,#294A53);}
+    .end-cta-box p {color:#CEDDE7;}
+    .end-cta-box .btn.white {color:#202A3B;}
+    footer {border-color:#E1E8EE;}
+    .footer-copy,.footer-col a {color:#647589;}
+    .copyright {color:#8292A1;border-color:#E7EDF1;}
+    .prototype-label {background:#EAF0F5;color:#526C86;border-color:#D6E3EC;}
+    @media (max-width:690px) {
+      .brandmark {height:39px;width:39px;}
+      .mini-logo {height:15px;width:15px;}
+      .product-stage::after {opacity:.66;right:-72px;}
+      .hero h1 em {color:#526C86;}
+      .end-cta-box {background:linear-gradient(150deg,#263549,#294A53);}
+    }
 
-      <div class="relative isolate bg-white px-6 py-24 sm:py-32 lg:px-8">
-        <div class="absolute inset-x-0 -top-3 -z-10 transform-gpu overflow-hidden px-36 blur-3xl" aria-hidden="true">
-          <div class="mx-auto aspect-[1155/678] w-[72.1875rem] bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
-        </div>
-        <div class="mx-auto max-w-4xl text-center">
-          <h2 id="pricing" data-track-pricing-section class="text-base/7 font-semibold text-red-berry-800">Pricing</h2>
-          <p class="mt-2 text-balance text-5xl font-semibold tracking-tight text-gray-900 sm:text-6xl">Built for Local First. Ready for Production.</p>
-        </div>
-        <p class="mx-auto mt-6 max-w-4xl text-pretty text-center text-lg font-medium text-gray-600 sm:text-xl/8">Mongoose Studio is designed to run alongside your app - no accounts, no setup, no friction.</p>
-        <p class="mx-auto mt-6 max-w-4xl text-pretty text-center text-lg font-medium text-gray-600 sm:text-xl/8">When you move beyond local development, Solo and Pro add the infrastructure for production use:</p>
-        <ul class="mx-auto mt-8 max-w-4xl space-y-3 text-center text-lg font-medium text-gray-700 sm:text-xl/8">
-          <li>◆ Secure authentication</li>
-          <li>◆ Environment-aware access control</li>
-          <li>◆ Team access and collaboration</li>
-        </ul>
-        <p class="mx-auto mt-8 max-w-4xl text-pretty text-center text-lg font-medium text-gray-600 sm:text-xl/8">Same developer-first experience, with the guardrails you need in production.</p>
-        <div class="mx-auto mt-16 grid max-w-lg grid-cols-1 items-center gap-y-6 sm:mt-20 sm:gap-y-0 lg:max-w-6xl lg:grid-cols-3 lg:gap-x-6">
-          <div class="rounded-3xl bg-white/60 p-8 ring-1 ring-gray-900/10 sm:p-10">
-            <h3 id="tier-hobby" class="text-base/7 font-semibold text-red-berry-800">Free</h3>
-            <p class="mt-4 flex items-baseline gap-x-2">
-              <span class="text-5xl font-semibold tracking-tight text-gray-900">$0</span>
-              <span class="text-base text-gray-500">/month</span>
-            </p>
-            <p class="mt-6 text-base/7 text-gray-600">Perfect for local development.</p>
-            <ul role="list" class="mt-8 space-y-3 text-sm/6 text-gray-600 sm:mt-10">
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none text-red-berry-800" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Data Explorer
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none text-red-berry-800" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Dashboards as Code
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none text-red-berry-800" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                AI Agents and Chat
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none text-red-berry-800" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Support via GitHub
-              </li>
-            </ul>
-            <a href="/start" aria-describedby="tier-hobby" data-track-buy-button data-plan="hobby" class="mt-8 block rounded-md px-3.5 py-2.5 text-center text-sm font-semibold text-red-berry-800 ring-1 ring-inset ring-red-berry-200 hover:ring-red-berry-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-berry-800 sm:mt-10">Get started today</a>
-          </div>
-          <div class="rounded-3xl bg-white/60 p-8 ring-1 ring-gray-900/10 sm:p-10">
-            <h3 id="tier-solo" class="text-base/7 font-semibold text-red-berry-800">Solo</h3>
-            <p class="mt-4 flex items-baseline gap-x-2">
-              <span class="text-2xl font-medium text-gray-400 line-through">$9</span>
-              <span class="text-5xl font-semibold tracking-tight text-gray-900">$5</span>
-              <span class="text-base text-gray-500">/month</span>
-            </p>
-            <p class="mt-3 text-sm font-medium text-gray-500">14 day free trial</p>
-            <p class="mt-6 text-base/7 text-gray-600">For independent developers shipping to production.</p>
-            <ul role="list" class="mt-8 space-y-3 text-sm/6 text-gray-600 sm:mt-10">
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Data Explorer
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Dashboards as Code
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                AI Agents and Chat
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Support via GitHub
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none text-red-berry-800" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                GitHub+Gmail OAuth authentication
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none text-red-berry-800" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                1 seat only (no team invites)
-              </li>
-            </ul>
-            <a href="/buy.html?plan=solo" aria-describedby="tier-solo" data-track-buy-button data-plan="solo" class="mt-8 block rounded-md bg-red-berry-800 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-red-berry-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-berry-700 sm:mt-10">Get started today</a>
-          </div>
-          <div class="relative rounded-3xl bg-gray-200 p-8 shadow-2xl ring-1 ring-gray-900/10 sm:p-10">
-            <h3 id="tier-enterprise" class="text-base/7 font-semibold text-red-berry-800">Pro</h3>
-            <p class="mt-4 flex items-baseline gap-x-2">
-              <span class="text-2xl font-medium text-gray-500 line-through">$29</span>
-              <span class="text-5xl font-semibold tracking-tight text-black">$19</span>
-              <span class="text-base text-gray-950">/month/user</span>
-            </p>
-            <p class="mt-3 text-sm font-medium text-gray-700">14 day free trial</p>
-            <p class="mt-6 text-base/7 text-gray-950">Security and advanced features for production.</p>
-            <ul role="list" class="mt-8 space-y-3 text-sm/6 text-gray-950 sm:mt-10">
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Data Explorer
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Dashboards as Code
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                AI Agents and Chat
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Support via GitHub
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none text-red-berry-800" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                GitHub+Gmail OAuth authentication
-              </li>
-              <li class="flex gap-x-3">
-                <svg class="h-6 w-5 flex-none text-red-berry-800" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
-                </svg>
-                Role-based access control
-              </li>
-            </ul>
-            <a href="/buy.html?plan=pro" aria-describedby="tier-enterprise" data-track-buy-button data-plan="pro" class="mt-8 block rounded-md bg-red-berry-800 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-red-berry-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-berry-700 sm:mt-10">Get started today</a>
-          </div>
-        </div>
-      </div>
+  
+/* Refinement pass: less marketing density, clearer hero, stronger proof. */
+.navbar {min-height:69px;}
+.nav-links {gap:26px;}
+.hero {padding:68px 0 78px;background:radial-gradient(circle at 87% 15%, rgba(238,244,248,.96),transparent 39%),linear-gradient(180deg,#fff,#fafcfe);}
+.hero h1 {font-size:clamp(44px,4.9vw,69px);letter-spacing:-.058em;line-height:1.065;margin:18px 0 21px;}
+.hero h1 em {color:#526C86;}
+.hero-sub {font-size:16.5px;color:#526176;max-width:520px;line-height:1.68;margin-bottom:25px;}
+.hero-actions {margin-bottom:22px;}
+.hero-grid {gap:38px;grid-template-columns:.95fr 1.05fr;}
+.product-stage {padding-bottom:8px;}
+.product-stage::before {background:radial-gradient(circle,#eaf0f5 4%,#eff5f8 55%,transparent 73%);}
+.product-stage::after {opacity:.30;right:-145px;top:65px;width:275px;height:280px;background:linear-gradient(155deg,#7f1d2b,#526c86);}
+.studio-window {transform:perspective(1200px) rotateY(-2.2deg) rotateX(1deg);box-shadow:0 24px 57px rgba(32,42,59,.16),0 4px 15px rgba(32,42,59,.05);border-color:#dce6ee;}
+.product-proof {display:flex;align-items:center;gap:7px;font-size:10px;color:#60758b;position:relative;z-index:3;padding:13px 7px 0;}
+.product-proof .live-dot {display:inline-block;width:7px;height:7px;border-radius:100%;background:#526C86;}
+.product-proof a {margin-left:auto;display:inline-flex;align-items:center;gap:5px;color:#7F1D2B;font-weight:760;text-decoration:none;}
+.app-row {color:#4C5968;font-size:10px;}.app-row.head {color:#5B6B7E;font-size:10px;}
+.app-navitem {color:#536477;font-size:11px;}.app-crumb {color:#5D7285;font-size:10px;}
+.app-tabs button {color:#526176;font-size:10px;}.model-tag {background:#e8f0f8;color:#335e87;}
+.section {padding-top:90px;padding-bottom:90px;}
+.trustbar {background:#f6f9fb;border-color:#e6edf2;}
+.maintainer-strip {border-top:1px solid #e6edf2;border-bottom:1px solid #e6edf2;background:#f6f9fb;padding:24px 0;}
+.maintainer-inner {display:flex;align-items:center;gap:18px;}
+.maintainer-logo {flex:0 0 auto;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#287F77;background:#e3f1ee;}
+.maintainer-copy {flex:1;min-width:0;display:grid;gap:4px;}
+.maintainer-copy strong {font-size:16px;color:#202A3B;letter-spacing:-.02em;}
+.maintainer-copy span {font-size:12.5px;color:#61748A;line-height:1.5;}
+.maintainer-inner a {display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:750;color:#7F1D2B;white-space:nowrap;}
+.app-first {padding-top:86px;padding-bottom:86px;}
+.mcp-section {padding-top:92px;padding-bottom:92px;}
+.review-link {display:flex;align-items:center;gap:8px;border:1px solid #cfe4df;background:#f0f9f6;padding:10px 12px;margin-top:9px;border-radius:9px;font-size:10px;color:#355c61;}
+.review-link span:nth-child(2) {min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;}
+.review-badge {margin-left:auto;border:1px solid #add7c9;background:#fff;padding:4px 7px;border-radius:6px;white-space:nowrap;font-weight:800;color:#287F77;}
+.compare-layout {margin-top:29px;}
+.compare-card {padding:25px;gap:13px;}
+.compare-card h3 {font-size:21px;}
+.compare-card p {font-size:12.5px;}
+.compare-details {margin-top:24px;border:1px solid #dce6ed;border-radius:13px;background:white;overflow:hidden;}
+.compare-details summary {padding:19px 22px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:750;color:#526C86;cursor:pointer;list-style:none;}
+.compare-details summary::-webkit-details-marker {display:none;}
+.compare-details summary svg {transition:transform .18s;}
+.compare-details[open] summary svg {transform:rotate(45deg);}
+.comparison-details-inner {padding:0 15px 15px;}
+.comparison-details-inner .compare-table-wrap {margin-top:0;}
+.pro-band {padding-bottom:86px;}
+.pro-surface {padding:43px 47px;gap:48px;}
+.faq-section {padding-top:70px;padding-bottom:75px;}
+.pricing-strip {padding:56px 0;}
+.end-cta {padding-top:0;}
+@media(max-width:960px) { .hero {padding-top:52px;} .hero-grid {gap:23px;} .maintainer-inner {gap:12px;} }
+@media(max-width:690px) {
+  .announcement .container {min-height:30px;line-height:1.3;padding-block:5px;}
+  .announcement a span {display:none;}
+  .navbar {min-height:64px;}
+  .hero {padding:42px 0 49px;}
+  .hero-grid {grid-template-columns:minmax(0,1fr);gap:24px;}
+  .hero-text,.product-stage {min-width:0;width:100%;max-width:100%;}
+  .hero h1 {font-size:clamp(37px,10vw,52px);line-height:1.11;margin:17px 0;}
+  .hero-sub {font-size:15px;line-height:1.62;}
+  .hero-actions {gap:9px;margin-bottom:18px;}
+  .hero-actions .btn {padding:13px 13px;font-size:12px;}
+  .hero-proof {margin-top:14px;font-size:11px;gap:8px;}
+  .product-stage {padding:14px 0 3px;}
+  .product-stage::after {opacity:.2;}
+  .product-proof {font-size:9px;}
+  .section {padding-top:66px;padding-bottom:66px;}
+  .maintainer-strip {padding:21px 0;}
+  .maintainer-inner {flex-wrap:wrap;}
+  .maintainer-logo {width:40px;height:40px;}
+  .maintainer-copy {flex-basis:calc(100% - 55px);}
+  .maintainer-copy strong {font-size:14px;}
+  .maintainer-inner a {margin-left:55px;}
+  .mcp-section {padding:65px 0;}
+  .pro-surface {padding:25px;}
+  .compare-card {padding:23px;}
+  .compare-details summary {padding:17px;}
+  .faq-section {padding:60px 0;}
+}
 
-      <section class="bg-white">
-        <div class="mx-auto max-w-4xl px-6 py-24 lg:px-8">
-          <div class="mx-auto max-w-3xl text-center">
-            <h2 class="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">FAQ</h2>
-          </div>
-          <dl class="mt-12 space-y-8">
-            <div class="rounded-2xl border border-gray-200 bg-slate-50 p-6">
-              <dt class="text-base font-semibold text-gray-900">Do I need to pay to use Mongoose Studio?</dt>
-              <dd class="mt-3 text-base/7 text-gray-600">No. The core Mongoose Studio functionality is free - no sign-up, no strings attached. Just npm install and go. The Solo and Pro plans give you access to optional add-ons that make it easy to manage access to your data.</dd>
-            </div>
-            <div class="rounded-2xl border border-gray-200 bg-slate-50 p-6">
-              <dt class="text-base font-semibold text-gray-900">Is there a trial period?</dt>
-              <dd class="mt-3 text-base/7 text-gray-600">Yes, 14 day free trial on all plans.</dd>
-            </div>
-            <div class="rounded-2xl border border-gray-200 bg-slate-50 p-6">
-              <dt class="text-base font-semibold text-gray-900">Where is my data stored?</dt>
-              <dd class="mt-3 text-base/7 text-gray-600">By default, dashboards, dashboard results, and chat history are stored in your MongoDB instance. Your data never leaves your cluster.</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
 
-      <section class="bg-slate-50 border-y border-slate-100">
-        <div class="mx-auto max-w-4xl px-6 py-20 text-center lg:px-8">
-          <h2 class="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">Not ready to buy?</h2>
-          <p class="mt-4 text-lg text-gray-600">You can use Mongoose Studio for free today. The quick start guide walks through getting it running in your app with no purchase required.</p>
-          <div class="mt-8">
-            <a href="/start" class="inline-flex items-center rounded-md border border-gray-300 bg-white px-5 py-3 text-sm font-semibold text-gray-900 shadow-sm hover:bg-gray-50">Read the Quick Start Guide</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="bg-white">
-        <div class="mx-auto max-w-4xl px-6 py-20 text-center lg:px-8">
-          <h2 class="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">Thanks for the support</h2>
-          <p class="mt-4 text-lg text-gray-600">Mongoose Studio is a bootstrapped open source project. Paid plans help fund future development, improve the product, and keep new features shipping.</p>
-        </div>
-      </section>
-
-      <footer class="bg-white w-full border-t border-slate-100">
-        <div class="mx-auto max-w-7xl px-6 py-12 md:flex md:items-center md:justify-between lg:px-8">
-          <div class="flex justify-center gap-x-6 md:order-2">
-            <a href="https://x.com/mongoosejs" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-800">
-              <span class="sr-only">X</span>
-              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M13.6823 10.6218L20.2391 3H18.6854L12.9921 9.61788L8.44486 3H3.2002L10.0765 13.0074L3.2002 21H4.75404L10.7663 14.0113L15.5685 21H20.8131L13.6819 10.6218H13.6823ZM11.5541 13.0956L10.8574 12.0991L5.31391 4.16971H7.70053L12.1742 10.5689L12.8709 11.5655L18.6861 19.8835H16.2995L11.5541 13.096V13.0956Z" />
-              </svg>
-            </a>
-            <a href="https://github.com/mongoosejs" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-800">
-              <span class="sr-only">GitHub</span>
-              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
-              </svg>
-            </a>
-          </div>
-          <p class="mt-8 text-center text-sm/6 text-gray-600">&copy; 2026 MeanIT Software, Inc. All rights reserved.</p>
-        </div>
-      </footer>
-    </div>
-
-    <script>
-      (() => {
-        const menu = document.getElementById('mobile-nav');
-        const button = document.getElementById('mobile-menu-button');
-        if (!menu || !button) return;
-
-        const icons = {
-          open: button.querySelector('[data-icon="open"]'),
-          close: button.querySelector('[data-icon="close"]')
-        };
-
-        function setState(open) {
-          menu.classList.toggle('hidden', !open);
-          button.setAttribute('aria-expanded', open.toString());
-          if (icons.open && icons.close) {
-            icons.open.classList.toggle('hidden', open);
-            icons.close.classList.toggle('hidden', !open);
-          }
-        }
-
-        button.addEventListener('click', () => {
-          const isOpen = menu.classList.contains('hidden');
-          setState(isOpen);
-        });
-
-        menu.querySelectorAll('a').forEach(link => {
-          link.addEventListener('click', () => setState(false));
-        });
-      const trackingQueue = window.mongooseStudioTrackingQueue = window.mongooseStudioTrackingQueue || [];
-      trackingQueue.push({ type: "setPageType", pageType: "pricing" });
-
-      const getScrollDepth = () => {
-        const root = document.documentElement;
-        const body = document.body;
-        const scrollTop = window.scrollY || root.scrollTop || body.scrollTop || 0;
-        const viewportHeight = window.innerHeight || root.clientHeight || 0;
-        const scrollHeight = Math.max(
-          body.scrollHeight,
-          root.scrollHeight,
-          body.offsetHeight,
-          root.offsetHeight,
-          body.clientHeight,
-          root.clientHeight
-        );
-
-        if (scrollHeight <= viewportHeight) {
-          return 100;
-        }
-
-        return Math.min(100, Math.round(((scrollTop + viewportHeight) / scrollHeight) * 100));
-      };
-
-      const pricingSection = document.querySelector("[data-track-pricing-section]");
-      if (pricingSection && "IntersectionObserver" in window) {
-        const observer = new IntersectionObserver((entries) => {
-          for (const entry of entries) {
-            if (entry.isIntersecting && entry.intersectionRatio >= 0.35) {
-              trackingQueue.push({
-                type: "trackCustomEvent",
-                name: "pricing_details_seen",
-                properties: {
-                  sectionId: pricingSection.id || "pricing",
-                  scrollDepthPercent: getScrollDepth()
-                },
-                options: {
-                  onceKey: `pricing_details_seen:${pricingSection.id || "pricing"}`
-                }
-              });
-              observer.disconnect();
-              break;
-            }
-          }
-        }, { threshold: [0.35] });
-
-        observer.observe(pricingSection);
-      }
-
-      document.querySelectorAll("[data-track-buy-button]").forEach((button) => {
-        const plan = button.dataset.plan || button.getAttribute("aria-describedby") || button.textContent.trim();
-        const payload = {
-          plan,
-          href: button.href,
-          label: button.textContent.trim()
-        };
-
-        button.addEventListener("mouseenter", () => {
-          trackingQueue.push({
-            type: "trackCustomEvent",
-            name: "buy_button_hover",
-            properties: payload,
-            options: { onceKey: `buy_button_hover:${plan}` }
-          });
-        });
-
-        button.addEventListener("focus", () => {
-          trackingQueue.push({
-            type: "trackCustomEvent",
-            name: "buy_button_hover",
-            properties: payload,
-            options: { onceKey: `buy_button_hover:${plan}` }
-          });
-        });
-
-        button.addEventListener("click", () => {
-          trackingQueue.push({
-            type: "trackCustomEvent",
-            name: "buy_button_click",
-            properties: payload
-          });
-          trackingQueue.push({
-            type: "flush",
-            options: { reason: "buy_button_click" }
-          });
-        });
-      });
-    })();
-  </script>
-    <script>
-      (function() {
-        const API_BASE = window.location.hostname === 'localhost' ?
-          'http://localhost:7777/.netlify/functions' :
-          'https://mothership.mongoosestudio.app/.netlify/functions';
-        const ACCESS_TOKEN_KEY = '_mongooseStudioAccessToken';
-        const token = localStorage.getItem(ACCESS_TOKEN_KEY);
-        if (!token) return;
-
-        const footerLoginLink = document.getElementById('footer-login-link');
-        const footerAccountLink = document.getElementById('footer-account-link');
-        const footerLogoutButton = document.getElementById('footer-logout-button');
-
-        function logout() {
-          localStorage.removeItem(ACCESS_TOKEN_KEY);
-          window.location.href = '/login.html';
-        }
-
-        footerLogoutButton.addEventListener('click', logout);
-
-        fetch(API_BASE + '/getMyAccount', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', authorization: token },
-          body: '{}'
-        })
-        .then(function(res) { return res.ok ? res.json() : null; })
-        .then(function(data) {
-          if (!data || !data.user) return;
-          footerLoginLink.classList.add('hidden');
-          footerAccountLink.classList.remove('hidden');
-          footerLogoutButton.classList.remove('hidden');
-        })
-        .catch(function() {
-          localStorage.removeItem(ACCESS_TOKEN_KEY);
-        });
-      })();
-    </script>
-    <script id="nav-active-state">
-      (() => {
-        const path = window.location.pathname;
-        let key = null;
-        if (path.startsWith("/start")) key = "start";
-        else if (path.startsWith("/docs")) key = "docs";
-        else if (path.startsWith("/pricing") || path === "/pricing.html") key = "pricing";
-        else if (path.startsWith("/imdb") || path.startsWith("/worldcup")) key = "demo";
-
-        if (!key) return;
-        document.querySelectorAll('[data-nav="' + key + '"]').forEach(link => {
-          link.classList.remove("border-gray-200", "text-gray-900");
-          link.classList.add("border-slate-300", "bg-slate-100", "text-gray-800");
-        });
-      })();
-    </script>
-  </body>
-</html>
+/* Matching pricing-page refinements for Mongoose Studio */
+:root {--ruby:#7F1D2B;--ruby-dark:#681622;--slate:#526C86;--navy:#202A3B;--teal:#287F77;--ink:#202A3B;--muted:#607287;--canvas:#FFFFFF;--line:#E1E8EF;--blush:#F8EBEE;}
+body {background:#fff;}
+.nav-links a[aria-current="page"] {color:var(--ruby);position:relative}
+.nav-links a[aria-current="page"]:after {content:"";height:2px;background:var(--ruby);position:absolute;bottom:-8px;left:0;right:0;border-radius:3px;}
+.nav-shell {background:rgba(255,255,255,.97);border-bottom:1px solid #E4EBF0;}
+.container {max-width:1216px;}
+.announcement {background:#253448;color:#E8F2F3;}
+.announcement strong {color:#9EE4D5;}
+.announcement .container {min-height:35px;}
+.price-hero {padding:66px 0 24px;background:radial-gradient(circle at 93% 4%,#E6F0F4 0%,transparent 32%),radial-gradient(circle at 6% 87%,#FAEEF1 0%,transparent 29%),#FFFFFF;position:relative;overflow:hidden;}
+.hero-intro {max-width:900px;margin:0 auto;text-align:center;}
+.label-overline {display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;color:var(--ruby);letter-spacing:.12em;text-transform:uppercase;}
+.label-overline::before {content:"";width:17px;height:2px;background:var(--ruby);border-radius:4px;}
+.price-hero h1 {margin:19px auto 21px;color:#202A3B;font-size:clamp(43px,5.4vw,72px);letter-spacing:-.064em;line-height:1.08;font-weight:800;max-width:950px;}
+.price-hero h1 span {color:#526C86;}
+.hero-description {font-size:17px;color:#607287;line-height:1.7;max-width:675px;margin:0 auto;}
+.hero-highlights {display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:15px;margin-top:25px;font-size:12px;color:#4F6174;font-weight:650;}
+.hero-highlights span {display:inline-flex;align-items:center;gap:6px;}
+.hero-highlights svg {color:#287F77;}
+.pricing-zone {padding:35px 0 95px;background:linear-gradient(180deg,#fff 0%,#F9FBFC 100%);}
+.plan-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;align-items:stretch;}
+.price-plan {position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #DDE6ED;border-radius:20px;padding:28px 29px 25px;min-height:544px;box-shadow:0 8px 32px rgba(32,42,59,.035);transition:transform .22s,box-shadow .22s;}
+.price-plan:hover {transform:translateY(-4px);box-shadow:0 19px 46px rgba(32,42,59,.09);}
+.price-plan.pro {background:linear-gradient(180deg,#F4F9FC 0%,#FFFFFF 50%);border:1.5px solid #9CB8C7;box-shadow:0 15px 44px rgba(32,42,59,.075);}
+.price-plan .cap {display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:12px;}
+.price-plan .segment {color:#678098;font-size:10px;letter-spacing:.11em;font-weight:800;text-transform:uppercase;}
+.plan-badge {font-size:10px;color:#287F77;background:#E6F4F0;border:1px solid #CDE8DF;padding:6px 9px;border-radius:40px;font-weight:800;white-space:nowrap;}
+.price-plan h2 {margin:0;color:#202A3B;font-size:29px;letter-spacing:-.05em;line-height:1.1;}
+.price-plan .purpose {margin:10px 0 19px;font-size:13px;line-height:1.6;color:#607287;min-height:43px;}
+.moneyline {display:flex;align-items:baseline;gap:7px;min-height:65px;}
+.moneyline .amount {font-weight:820;letter-spacing:-.065em;color:#202A3B;font-size:48px;line-height:1;}
+.moneyline .unit {font-size:12px;font-weight:600;color:#607287;}
+.previous {display:flex;align-items:center;gap:9px;min-height:23px;margin-bottom:18px;color:#7F8E9C;font-size:12px;}
+.previous s {text-decoration-thickness:1px;}
+.previous .offer {font-size:10px;font-weight:750;color:#287F77;background:#EAF7F3;padding:4px 8px;border-radius:30px;}
+.price-plan .btn {width:100%;min-height:45px;font-size:13px;}
+.price-plan .btn.outline {border-color:#C8D5DE;color:#314A5D;}
+.plan-trial {text-align:center;min-height:25px;font-size:11px;color:#6D7F90;margin:10px 0 12px;}
+.plan-rule {height:1px;background:#E6ECF1;margin:6px 0 17px;}
+.price-plan h3 {font-size:12px;margin:0 0 14px;letter-spacing:-.015em;color:#31475D;}
+.inclusions {list-style:none;margin:0;padding:0;display:grid;gap:13px;}
+.inclusions li {display:flex;align-items:flex-start;gap:11px;font-size:12.5px;line-height:1.45;color:#51677C;}
+.inclusions svg {color:#287F77;flex:0 0 auto;margin-top:1px;}
+.inclusions li.upgrade {font-weight:730;color:#314D65;}
+.inclusions li.upgrade svg {color:#7F1D2B;}
+.pricing-footnote {font-size:11px;color:#8190A0;text-align:center;margin:22px 0 0;line-height:1.5;}
+.section-pad {padding:95px 0;}
+.section-pad .section-title {margin-top:15px;}
+.section-pad .section-sub {max-width:690px;}
+.compare-price-wrap {margin-top:34px;border:1px solid #DAE5EC;border-radius:17px;background:#fff;overflow:hidden;box-shadow:0 7px 28px rgba(32,42,59,.025);}
+.compare-price-table {border-collapse:collapse;width:100%;min-width:760px;font-size:13px;}
+.compare-price-table thead th {background:#F2F6F9;text-align:center;color:#31465A;font-size:12px;padding:19px 17px;border-bottom:1px solid #DDE7EF;}
+.compare-price-table thead th:first-child {text-align:left;width:43%;}
+.compare-price-table thead th:last-child {background:#E8F2F6;color:#2C5067;}
+.compare-price-table td {padding:15px 17px;border-bottom:1px solid #EDF1F4;text-align:center;color:#516478;}
+.compare-price-table td:first-child {text-align:left;font-weight:600;color:#3C5065;}
+.compare-price-table td:last-child {background:#F8FBFC;}
+.compare-price-table tr:last-child td {border-bottom:0;}
+.compare-price-table .group-row td {padding:11px 17px;background:#EDF3F7;color:#536C83;text-align:left;font-size:10px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;}
+.compare-price-table .yes {color:#287F77;font-weight:750;}
+.compare-price-table .no {color:#ACB8C2;}
+.compare-price-table .limited {font-size:11px;color:#526C86;font-weight:650;}
+.compare-note {font-size:11px;color:#7F8D9B;line-height:1.7;margin-top:15px;}
+.mcp-mini {margin-top:80px;background:#202A3B;color:white;border-radius:22px;padding:35px 39px;display:flex;align-items:center;justify-content:space-between;gap:40px;position:relative;overflow:hidden;}
+.mcp-mini:after {content:"";position:absolute;right:-75px;top:-100px;width:350px;height:350px;background:radial-gradient(circle,rgba(40,127,119,.28),transparent 65%);pointer-events:none;}
+.mcp-mini .bubble {font-size:10px;color:#A0E2D4;letter-spacing:.12em;font-weight:850;text-transform:uppercase;}
+.mcp-mini h3 {font-size:27px;letter-spacing:-.04em;margin:11px 0 10px;}
+.mcp-mini p {font-size:13px;color:#C6D5E0;line-height:1.7;max-width:650px;margin:0;}
+.mcp-mini .btn {flex-shrink:0;position:relative;z-index:1;border-color:#799AA5;color:white;background:transparent;}
+.mcp-mini .btn:hover {background:rgba(255,255,255,.1);}
+.sr-only {position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap;}
+.seats-zone {background:#F4F7F9;border-top:1px solid #E5EDF2;border-bottom:1px solid #E5EDF2;}
+.seats-grid {display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center;}
+.seats-grid h2 {font-size:clamp(30px,3.7vw,47px);letter-spacing:-.055em;line-height:1.12;margin:16px 0 14px;color:#202A3B;}
+.seats-grid p {font-size:14px;line-height:1.7;color:#63778A;max-width:530px;}
+.seat-panel {border:1px solid #DDE7ED;border-radius:19px;background:#fff;padding:27px;box-shadow:0 12px 36px rgba(31,55,76,.045);}
+.seat-top {display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px;font-size:12px;color:#52697D;font-weight:700;}
+.seat-count {font-size:24px;letter-spacing:-.04em;color:#202A3B;}
+input[type=range] {width:100%;accent-color:#526C86;cursor:pointer;}
+.range-labels {display:flex;justify-content:space-between;color:#9BABBA;font-size:10px;margin:5px 0 20px;}
+.seat-total {background:#F1F5F8;border:1px solid #E2EAF0;border-radius:11px;padding:18px;display:flex;justify-content:space-between;gap:18px;align-items:end;}
+.seat-total span {display:block;color:#687F92;font-size:11px;}
+.seat-total strong {display:block;color:#202A3B;font-size:37px;letter-spacing:-.06em;line-height:1;margin-top:8px;}
+.seat-total small {color:#7890A1;font-size:11px;}
+.seat-panel .btn {width:100%;margin-top:14px;}
+.seat-panel .fine {font-size:10px;color:#8695A2;text-align:center;margin:12px 0 0;line-height:1.5;}
+.faq-layout {display:grid;grid-template-columns:.75fr 1.25fr;gap:65px;align-items:start;}
+.faq-layout .section-title {font-size:44px;line-height:1.13;letter-spacing:-.05em;}
+.faq-list {margin-top:0;border-top:1px solid #DEE8EF;}
+.faq-list details.faq summary {font-size:14px;padding:22px 0;}
+.faq-list details.faq p {padding:0 36px 20px 0;font-size:13px;line-height:1.7;}
+.faq-list details.faq {border-bottom:1px solid #DEE8EF;}
+.pricing-last {padding:35px 0 75px;background:#FFFFFF;}
+.end-price-cta {border-radius:20px;background:linear-gradient(112deg,#263548,#202A3B 68%,#24494C);padding:42px 49px;display:flex;align-items:center;gap:25px;justify-content:space-between;color:white;}
+.end-price-cta h2 {font-size:31px;line-height:1.2;letter-spacing:-.04em;margin:0 0 9px;}
+.end-price-cta p {font-size:13px;line-height:1.6;color:#C8D7E1;margin:0;}
+.end-price-cta .btn {background:#fff;color:#202A3B;flex-shrink:0;}
+.status-message {position:fixed;bottom:24px;right:24px;border-radius:12px;padding:10px 16px;font-size:12px;background:#263548;color:#fff;z-index:300;box-shadow:0 12px 30px #1f293733;max-width:min(330px,calc(100% - 30px));}
+@media(max-width:980px) {.plan-grid{gap:12px}.price-plan{padding:25px 20px;min-height:556px}.mcp-mini{flex-wrap:wrap}.seats-grid{gap:28px}}
+@media(max-width:760px) {
+.price-hero {padding:45px 0 21px;}
+.price-hero h1 {font-size:clamp(38px,9vw,57px);}
+.hero-description {font-size:15px;}
+.pricing-zone {padding:25px 0 65px;}
+.plan-grid{grid-template-columns:1fr;gap:18px;}
+.price-plan {min-height:0;padding:26px;}
+.price-plan .purpose {min-height:0;}
+.moneyline {min-height:57px;}
+.price-plan .btn {max-width:none;}
+.section-pad {padding:66px 0;}
+.compare-price-wrap {overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.compare-price-table {min-width:665px;}
+.compare-price-table td {padding:14px 13px;font-size:12px;}
+.mcp-mini {margin-top:45px;padding:27px;gap:22px;}
+.mcp-mini h3 {font-size:23px;}
+.seats-grid,.faq-layout {grid-template-columns:1fr;gap:25px;}
+.faq-layout .section-title {font-size:35px;}
+.end-price-cta {padding:28px;flex-wrap:wrap;}
+.end-price-cta h2 {font-size:27px;}
+.hero-highlights{gap:12px;}
+}
+@media(max-width:440px) {
+.hero-highlights {font-size:10px;gap:8px;}
+.price-hero h1 {font-size:39px;}
+.price-plan {padding:23px;}
+.seat-panel {padding:21px;}
+.mcp-mini .btn {width:100%;}
+.end-price-cta .btn {width:100%;}
+}
+</style></head>
+<body data-page-type="pricing"><svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
+<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></symbol>
+<symbol id="i-arrowup" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></symbol>
+<symbol id="i-check" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></symbol>
+<symbol id="i-copy" viewbox="0 0 24 24"><rect height="12" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+<symbol id="i-db" viewbox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"></path></symbol>
+<symbol id="i-chart" viewbox="0 0 24 24"><path d="M5 21v-7M12 21V4M19 21v-12"></path></symbol>
+<symbol id="i-layers" viewbox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5Zm-9 10 9 5 9-5M3 17l9 5 9-5"></path></symbol>
+<symbol id="i-users" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M18 15a4 4 0 0 1 4 4v2M16 3a4 4 0 0 1 0 8"></path><circle cx="9" cy="7" r="4"></circle></symbol>
+<symbol id="i-spark" viewbox="0 0 24 24"><path d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2L12 2Z"></path></symbol>
+<symbol id="i-shield" viewbox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></symbol>
+<symbol id="i-lock" viewbox="0 0 24 24"><rect height="12" rx="2" width="16" x="4" y="10"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></symbol>
+<symbol id="i-code" viewbox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-12-2 16"></path></symbol>
+<symbol id="i-grid" viewbox="0 0 24 24"><rect height="7" rx="1" width="7" x="3" y="3"></rect><rect height="7" rx="1" width="7" x="14" y="3"></rect><rect height="7" rx="1" width="7" x="3" y="14"></rect><rect height="7" rx="1" width="7" x="14" y="14"></rect></symbol>
+<symbol id="i-file" viewbox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z"></path><path d="M14 2v6h6M8 13h8M8 17h6"></path></symbol>
+<symbol id="i-search" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></symbol>
+<symbol id="i-terminal" viewbox="0 0 24 24"><rect height="18" rx="2" width="20" x="2" y="3"></rect><path d="m7 9 3 3-3 3m6 0h4"></path></symbol>
+<symbol id="i-plus" viewbox="0 0 24 24"><path d="M12 4v16M4 12h16"></path></symbol>
+<symbol id="i-globe" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2c3 3 4 6 4 10s-1 7-4 10c-3-3-4-6-4-10s1-7 4-10Z"></path></symbol>
+<symbol id="i-star" viewbox="0 0 24 24"><path d="m12 2 3 6 7 .9-5 4.8 1.2 7L12 17.5 5.8 20.7l1.2-7L2 8.9 9 8l3-6Z"></path></symbol>
+<symbol id="i-clock" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 6v6l4 3"></path></symbol>
+<symbol id="i-server" viewbox="0 0 24 24"><rect height="8" rx="2" width="18" x="3" y="3"></rect><rect height="8" rx="2" width="18" x="3" y="13"></rect><path d="M7 7h.01M7 17h.01M12 7h6M12 17h6"></path></symbol>
+<symbol id="i-map" viewbox="0 0 24 24"><path d="m9 18-6 3V6l6-3m0 15 6 3m-6-3V3m6 18 6-3V3l-6 3m0 15V6m-6-3 6 3"></path></symbol>
+</svg>
+<div class="announcement"><div class="container"><a href="/start/"><strong>Local-first</strong><span>Start free. Add production access only when you need it.</span><svg class="icon sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></div>
+<header class="nav-shell" id="top">
+<div class="navbar container">
+<a aria-label="Mongoose Studio home" class="brand" href="/">
+<img alt="" class="brandmark" height="46" src="/mongoose-studio-logo.png" width="46"/>
+<span class="brandname">Mongoose <span>Studio</span></span>
+</a>
+<nav aria-label="Main navigation" class="nav-links" id="navLinks"><a href="/#features">Features</a><a href="/#mcp">MCP + AI</a><a href="/#comparison">Compare</a><a href="/demo/">Demo</a><a aria-current="page" href="/pricing.html">Pricing</a><a href="/docs/">Docs</a></nav>
+<div class="nav-actions"><a class="btn primary small" href="/start/">Get started →</a><button aria-controls="navLinks" aria-expanded="false" aria-label="Toggle menu" class="mobile-toggle" id="mobileToggle"><svg class="icon lg"><use href="#i-menu"></use></svg></button></div>
+</div>
+</header>
+<main>
+<section class="price-hero" aria-labelledby="pricing-title"><div class="container hero-intro"><div class="label-overline">Simple, developer-first pricing</div><h1 id="pricing-title">Free to build. <span>Ready for production.</span></h1><p class="hero-description">Start with the full local MongoDB workspace for $0. When you're ready to ship, add secure access for yourself or your team. Same Mongoose-native experience, no unnecessary overhead.</p><div class="hero-highlights"><span><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg> Free local development</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg> 14-day paid-plan trials</span><span><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg> Deploy with your app</span></div></div></section>
+<section class="pricing-zone" id="plans" aria-label="Available plans" data-track-pricing-section><div class="container"><div class="plan-grid"><article class="price-plan free" aria-labelledby="plan-free"><div class="cap"><span class="segment">FOR LOCAL DEVELOPMENT</span></div><h2 id="plan-free">Free</h2><p class="purpose">Everything you need to explore, build, and iterate locally.</p><div class="moneyline"><span class="amount">$0</span><span class="unit">/month</span></div><div class="previous"><span>Always free for local development</span></div><a class="btn outline" href="/start/" data-track-buy-button data-plan="free">Start building free <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a><div class="plan-trial">Free forever · no account required</div><div class="plan-rule"></div><h3>Included at no cost</h3><ul class="inclusions"><li class=""><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>MongoDB Data Explorer</span></li><li class=""><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>Dashboards as Code</span></li><li class=""><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>AI agents and chat</span></li><li class=""><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>Community support on GitHub</span></li></ul></article><article class="price-plan solo" aria-labelledby="plan-solo"><div class="cap"><span class="segment">FOR INDIVIDUAL DEVELOPERS</span></div><h2 id="plan-solo">Solo</h2><p class="purpose">Take Mongoose Studio into production with secure sign-in.</p><div class="moneyline"><span class="amount">$5</span><span class="unit">/month</span></div><div class="previous"><s>$9/month</s><span class="offer">Save 44%</span></div><a class="btn outline" href="/buy.html?plan=solo" data-track-buy-button data-plan="solo">Try Solo free <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a><div class="plan-trial">14-day free trial</div><div class="plan-rule"></div><h3>Everything in Free, plus</h3><ul class="inclusions"><li class="upgrade"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>GitHub and Gmail OAuth</span></li><li class="upgrade"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>Production authentication</span></li><li class=""><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>One licensed seat</span></li><li class=""><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>No team invitations</span></li></ul></article><article class="price-plan pro" aria-labelledby="plan-pro"><div class="cap"><span class="segment">FOR TEAMS</span><span class="plan-badge">Team access</span></div><h2 id="plan-pro">Pro</h2><p class="purpose">Give your team access to live data with more control.</p><div class="moneyline"><span class="amount">$19</span><span class="unit">/user/month</span></div><div class="previous"><s>$29/user/month</s><span class="offer">Save 34%</span></div><a class="btn primary" href="/buy.html?plan=pro" data-track-buy-button data-plan="pro">Try Pro free <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a><div class="plan-trial">14-day free trial</div><div class="plan-rule"></div><h3>Everything in Solo, plus</h3><ul class="inclusions"><li class="upgrade"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>Role-based access control</span></li><li class="upgrade"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>Access for multiple team members</span></li><li class=""><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>Shared, permission-controlled workflows</span></li><li class=""><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg><span>Production access governance</span></li></ul></article></div><p class="pricing-footnote">Prices in USD. Applicable taxes are calculated at checkout.</p></div></section>
+<section class="section-pad" id="compare"><div class="container"><div class="section-kicker">PLAN DETAILS</div><h2 class="section-title">One workspace. <span>Three ways to use it.</span></h2><p class="section-sub">Core data tools are included from day one. Upgrades are about securely sharing and managing access in production, not unlocking the basics.</p><div class="compare-price-wrap" role="region" aria-label="Plan features comparison, scroll horizontally on small screens" tabindex="0"><table class="compare-price-table"><thead><tr><th scope="col">Features</th><th scope="col">Free</th><th scope="col">Solo<br><span style="font-weight:500;color:#7D92A3">$5 / month</span></th><th scope="col">Pro<br><span style="font-weight:500;color:#526C86">$19 / user / month</span></th></tr></thead><tbody><tr class="group-row"><td colspan="4">CAPABILITIES</td></tr><tr><td>Data Explorer</td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr><tr><td>Dashboards as Code</td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr><tr><td>AI agents and chat</td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr><tr><td>GitHub-based support</td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr><tr class="group-row"><td colspan="4">ACCESS & LICENSING</td></tr><tr><td>Free local development</td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr><tr><td>Secure production OAuth</td><td><span class="no" aria-label="Not included">—</span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr><tr><td>GitHub + Gmail OAuth</td><td><span class="no" aria-label="Not included">—</span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr><tr><td>User seats</td><td><span class="limited">Local only</span></td><td><span class="limited">1 seat</span></td><td><span class="limited">Per user</span></td></tr><tr><td>Invite team members</td><td><span class="no" aria-label="Not included">—</span></td><td><span class="no" aria-label="Not included">—</span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr><tr><td>Role-based access control</td><td><span class="no" aria-label="Not included">—</span></td><td><span class="no" aria-label="Not included">—</span></td><td><span class="yes" aria-label="Included"><svg class="icon sm" aria-hidden="true"><use href="#i-check"></use></svg></span></td></tr></tbody></table></div><p class="compare-note">AI integrations may require separately billed API keys from your AI provider.</p>
+<div class="mcp-mini"><div><div class="bubble">Included in the developer workflow</div><h3>AI agents belong in your stack, too.</h3><p>Use AI-powered exploration and MCP alongside your Mongoose models. As you move to production, Solo and Pro add the access controls that help keep the right people—and agents—within defined boundaries.</p></div><a class="btn outline" href="/#mcp">Explore MCP <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+</div></section>
+<section class="section-pad seats-zone" id="estimate"><div class="container seats-grid"><div><div class="section-kicker">PRO PRICING</div><h2>Budget for the team you're building.</h2><p>Pro is priced per user, so your costs can grow with your team. Estimate your monthly subscription at $19 per user.</p><p style="font-size:12px;color:#8798A6">For solo production projects, the $5/month Solo plan may be enough.</p></div><div class="seat-panel"><div class="seat-top"><label for="seatSlider">Pro team size</label><span class="seat-count"><output id="seatNum" for="seatSlider">5</output> seats</span></div><input id="seatSlider" type="range" min="1" max="25" value="5" step="1" aria-label="Number of Pro seats"><div class="range-labels"><span>1 seat</span><span>25 seats</span></div><div class="seat-total"><div><span>Estimated monthly total</span><strong id="totalPrice" aria-live="polite">$95</strong></div><small id="calculation">5 × $19</small></div><a class="btn primary" href="/buy.html?plan=pro" data-track-buy-button data-plan="pro">Start a Pro trial <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a><p class="fine">Illustrative estimate only. Final charges and taxes, if any, are confirmed at checkout.</p></div></div></section>
+<section class="section-pad" id="faq"><div class="container faq-layout"><div><div class="section-kicker">QUESTIONS, ANSWERED</div><h2 class="section-title">Frequently asked questions.</h2><p class="section-sub">Everything you need to choose the right way to use Mongoose Studio.</p><a href="/start/" style="display:inline-flex;gap:8px;align-items:center;color:#7F1D2B;font-size:13px;font-weight:750;margin-top:10px">See the quick start guide <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div><div class="faq-list"><details class="faq"><summary>Is Mongoose Studio really free?<svg class="icon sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Yes. The core product is free for local development, with no account, expiration date, or paywall. Install the package and run it with your Mongoose application.</p></details><details class="faq"><summary>What changes when I move to production?<svg class="icon sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Solo adds GitHub and Gmail OAuth authentication for a single developer. Pro adds role-based access control for teams. Choose the plan that fits who needs access.</p></details><details class="faq"><summary>Does the free plan include AI features?<svg class="icon sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Yes. AI agents and chat are included on all three plans. For external AI providers, you may need your own API key, and those providers may charge separately.</p></details><details class="faq"><summary>What about the MCP server?<svg class="icon sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Mongoose Studio includes an MCP server for agent workflows. Local experimentation can start with the free product; production authentication and permission controls depend on the Solo or Pro configuration.</p></details><details class="faq"><summary>Where is my data stored?<svg class="icon sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>By default, dashboards, dashboard results, and chat history are stored in your MongoDB instance. When you opt into external AI services, review the service provider’s data-handling terms.</p></details><details class="faq"><summary>Can I try a paid plan first?<svg class="icon sm" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p>Yes. Solo and Pro both include a 14-day free trial.</p></details></div></div></section>
+<section class="pricing-last"><div class="container"><div class="end-price-cta"><div><h2>Start with the free version.</h2><p>No signup. No trial clock. Just your Mongoose app and your data.</p></div><a class="btn white" href="/start/">Get started free <svg class="icon sm" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div></div></section>
+</main>
+<footer><div class="container"><div class="footer-inner"><div><a class="brand" href="/"><img alt="" class="brandmark" height="46" src="/mongoose-studio-logo.png" width="46"/><span class="brandname">Mongoose <span>Studio</span></span></a><p class="footer-copy">A MongoDB GUI that runs with your Mongoose application. Built by the maintainers of Mongoose.</p></div><div class="footer-col"><h4>Product</h4><a href="/#features">Features</a><a href="/#mcp">MCP Server</a><a href="/#pro">Studio Pro</a><a href="/pricing.html">Pricing</a></div><div class="footer-col"><h4>Explore</h4><a href="/#comparison">Why Mongoose Studio</a><a href="/demo/">Live demo</a><a href="/start/">Quick start</a><a href="/docs/">Documentation</a><a href="/changelog/">Changelog</a></div><div class="footer-col"><h4>Community</h4><a href="https://github.com/mongoosejs/studio" rel="noopener" target="_blank">GitHub</a><a href="https://github.com/mongoosejs/studio/releases" rel="noopener" target="_blank">Releases</a><a id="footer-login-link" href="/login.html">Log in</a><a id="footer-account-link" href="/my-account.html" hidden>My account</a><button id="footer-logout-button" type="button" hidden style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left">Sign out</button></div></div><div class="copyright"><span>© 2026 Mongoose Studio · MeanIT Software, Inc.</span><span>All rights reserved.</span></div></div></footer>
+<script>
+(function(){
+  const mobile=document.getElementById('mobileToggle'), links=document.getElementById('navLinks');
+  if(mobile&&links){mobile.addEventListener('click',()=>{const open=links.classList.toggle('open');mobile.setAttribute('aria-expanded',String(open));document.body.classList.toggle('menu-open',open);});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');mobile.setAttribute('aria-expanded','false');document.body.classList.remove('menu-open');}));}
+  const slider=document.getElementById('seatSlider'),n=document.getElementById('seatNum'),total=document.getElementById('totalPrice'),calc=document.getElementById('calculation');
+  const update=()=>{const seats=Number(slider.value);n.textContent=seats;total.textContent='$'+(seats*19).toLocaleString('en-US');calc.textContent=seats+' × $19';};
+  slider.addEventListener('input',update);update();
+})();
+</script>
+</body></html>
