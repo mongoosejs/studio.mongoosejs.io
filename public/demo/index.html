@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fafbfd" />
+  <meta name="description" content="Explore Mongoose Studio with interactive walkthroughs and the live IMDb and World Cup MongoDB demos." />
+  <title>Live Demos | Mongoose Studio</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18030382842"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18030382842');
+</script>
+<link rel="apple-touch-icon" href="/mongoose-studio-logo.png">
+<meta property="og:image" content="https://res.cloudinary.com/drfhhq8wu/image/upload/v1762288188/68af798b31f5a1432aaec547_lvw406.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://res.cloudinary.com/drfhhq8wu/image/upload/v1762288188/68af798b31f5a1432aaec547_lvw406.png">
+<style>[hidden]{display:none !important}</style>
+<script>
+  window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments) }
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/tracking.js"></script>
+<script defer src="/site.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="/mongoose-studio-logo.png" />
+  <style>
+    :root {
+      --maroon: #7f1d2b; --maroon-deep:#651421; --maroon-tint:#faedef;
+      --slate:#526c86; --navy:#202a3b; --teal:#287f77;
+      --teal-tint:#e9f6f3; --ink:#1a2433; --muted:#647287;
+      --line:#e5eaf0; --canvas:#fbfcfe; --surface:#fff; --soft:#f3f6f9;
+      --radius:18px; --shadow:0 20px 52px rgba(25,43,70,.085);
+    }
+    *,*:before,*:after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;color:var(--ink);background:var(--canvas);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none} button{font:inherit;cursor:pointer} button, a{ -webkit-tap-highlight-color:transparent}
+    :focus-visible{outline:3px solid #47938d; outline-offset:3px}
+    .wrap{width:min(1200px,calc(100% - 64px));margin:auto}
+    .ico{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;flex:none}
+    .ico.lg{width:23px;height:23px}.ico.xl{width:27px;height:27px}
+    .announcement{background:#edf5f5;color:#245e60;border-bottom:1px solid #dbeaea}
+    .announcement .wrap{display:flex;gap:8px;align-items:center;justify-content:center;font-size:12px;font-weight:650;padding:9px 0;text-align:center}
+    .announcement a{text-decoration:underline;text-underline-offset:3px}
+    .header{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+    .head-inner{height:74px;display:flex;align-items:center;justify-content:space-between;gap:26px}
+    .brand{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+    .brand img{width:41px;height:41px;object-fit:contain}
+    .brand-text{font-size:22px;font-weight:800;letter-spacing:-.85px;color:#192231}
+    .brand-text span{font-weight:425;color:#3d4b61}
+    .desktop-nav{display:flex;align-items:center;gap:30px;margin-left:auto}
+    .desktop-nav a{font-size:13.5px;color:#56667b;font-weight:600}
+    .desktop-nav a:hover,.desktop-nav a.active{color:var(--maroon)}
+    .header-cta{background:var(--maroon);border:1px solid var(--maroon);border-radius:10px;color:white;padding:11px 17px;font-weight:700;font-size:13px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;transition:.2s}
+    .header-cta:hover,.btn-primary:hover{background:var(--maroon-deep);transform:translateY(-1px)}
+    .menu-btn{display:none;border:1px solid var(--line);background:white;padding:10px;border-radius:10px}
+    .mobile-menu{display:none;background:white;padding:6px 0 18px;border-top:1px solid var(--line)}
+    .mobile-menu a{display:block;padding:12px 8px;font-weight:650;color:#3f4e62}
+    .mobile-menu .header-cta{justify-content:center;color:white;padding:13px;margin-top:9px}
+    .hero{position:relative;overflow:hidden;padding:76px 0 52px;background:linear-gradient(151deg,#fff 0%,#fbfcfe 58%,#f3f8f9 100%)}
+    .hero:before{content:"";position:absolute;border-radius:50%;width:560px;height:560px;background:radial-gradient(circle,#e9f1f8 0,rgba(233,241,248,0) 70%);right:-140px;top:-175px;pointer-events:none}
+    .hero:after{content:"";position:absolute;width:340px;height:220px;border-radius:50%;background:radial-gradient(circle,#faeaef 0,rgba(250,234,239,0) 73%);left:-170px;bottom:-140px;pointer-events:none}
+    .hero-layout{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:68px;align-items:center;z-index:1}
+    .eyebrow{font-size:11px;text-transform:uppercase;font-weight:800;letter-spacing:2.1px;color:var(--teal);display:flex;align-items:center;gap:9px;margin-bottom:22px}
+    .eyebrow:before{content:"";width:22px;height:2px;background:var(--teal)}
+    h1,h2,h3,h4,p{margin-top:0}
+    h1{font-size:clamp(43px,5.15vw,72px);line-height:1.055;letter-spacing:-.058em;color:#192332;margin-bottom:23px;font-weight:800}
+    h1 span{color:var(--slate)}
+    .lead{font-size:18px;line-height:1.75;color:#5d6d81;max-width:680px;margin-bottom:28px}
+    .hero-actions,.row-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--line);border-radius:11px;padding:14px 18px;font-weight:750;font-size:13.5px;transition:transform .18s,background .18s,color .18s;min-height:48px}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{color:#fff;background:var(--maroon);border-color:var(--maroon)}
+    .btn-secondary{color:#31475c;background:#fff;border-color:#dae1e9}
+    .btn-secondary:hover{border-color:#b8c7d6;background:#f8fafc}
+    .btn-teal{color:#fff;background:var(--teal);border-color:var(--teal)}
+    .btn-teal:hover{background:#1e6b64}
+    .hero-proof{display:flex;align-items:center;gap:19px;flex-wrap:wrap;color:#69768a;font-size:12px;margin-top:28px}
+    .hero-proof span{display:flex;align-items:center;gap:7px}
+    .hero-proof svg{color:var(--teal)}
+    .hero-side{border:1px solid #e6eaf0;border-radius:22px;background:#fff;box-shadow:var(--shadow);padding:26px;position:relative}
+    .hero-side:before{content:"";position:absolute;z-index:-1;width:80%;height:80%;border-radius:32px;right:-18px;top:17px;background:#e7eef5;transform:rotate(5deg)}
+    .aside-top{display:flex;gap:13px;align-items:center;border-bottom:1px solid #edf0f4;padding-bottom:20px;margin-bottom:17px}
+    .aside-top .icon-block{width:45px;height:45px;display:grid;place-items:center;background:var(--maroon-tint);color:var(--maroon);border-radius:14px}
+    .aside-top strong{display:block;font-size:16px;letter-spacing:-.25px}
+    .aside-top p{margin:4px 0 0;color:var(--muted);font-size:12px}
+    .aside-step{display:grid;grid-template-columns:33px 1fr;gap:13px;align-items:start;padding:13px 0}
+    .step-num{width:30px;height:30px;background:#f0f4f8;color:#526c86;border-radius:10px;font-weight:800;font-size:12px;display:grid;place-items:center}
+    .aside-step strong{display:block;font-size:13.5px;margin:2px 0 4px}
+    .aside-step p{font-size:12.3px;color:#6b7889;line-height:1.6;margin:0}
+    .aside-foot{margin-top:10px;background:#edf7f4;border:1px solid #d9eeea;border-radius:10px;padding:11px 13px;color:#286a63;font-size:11.5px;font-weight:650;display:flex;align-items:center;gap:9px}
+    section{scroll-margin-top:100px}
+    .section{padding:75px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:25px}
+    .section-kicker{font-size:11px;font-weight:800;letter-spacing:1.8px;color:var(--teal);text-transform:uppercase;margin-bottom:10px}
+    h2{font-size:clamp(30px,3vw,43px);font-weight:800;letter-spacing:-1.75px;line-height:1.17;margin-bottom:13px}
+    .section-desc{font-size:15px;line-height:1.7;color:#677589;margin-bottom:0;max-width:690px}
+    .demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .demo-card{border:1px solid #e4e9f0;background:white;border-radius:20px;padding:26px;position:relative;overflow:hidden;box-shadow:0 9px 25px rgba(43,57,79,.035);transition:transform .18s,border-color .18s,box-shadow .18s}
+    .demo-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#bdcbd9}
+    .demo-card .cover{position:absolute;width:260px;height:260px;right:-110px;top:-148px;pointer-events:none;border-radius:50%;background:var(--maroon-tint)}
+    .demo-card.world .cover{background:#eaf3f7}
+    .demo-top{display:flex;justify-content:space-between;align-items:start;position:relative}
+    .demo-icon{width:54px;height:54px;display:grid;place-items:center;border-radius:16px;background:var(--maroon-tint);color:var(--maroon)}
+    .demo-icon.slate{background:#ebf1f7;color:var(--slate)}
+    .demo-tag{font-size:10.5px;padding:7px 10px;border-radius:30px;background:#edf6f3;color:#2e736a;font-weight:800;display:inline-flex;gap:5px;align-items:center}
+    .demo-card h3{font-size:23px;letter-spacing:-.75px;margin:17px 0 7px}
+    .demo-card p{font-size:14px;line-height:1.65;color:var(--muted);max-width:440px;margin-bottom:15px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:22px}
+    .chip{background:#f3f5f8;border:1px solid #edf0f3;border-radius:6px;color:#6b788b;padding:6px 9px;font-size:11px;font-weight:650}
+    .card-actions{display:flex;align-items:center;gap:15px}
+    .subtle-link{color:var(--slate);font-size:12px;font-weight:700;background:transparent;border:0;padding:10px 0;display:inline-flex;gap:7px;align-items:center}
+    .subtle-link:hover{color:var(--maroon)}
+    .small-note{font-size:12px;color:#7a8797;margin-top:16px}
+    .preview-section{background:linear-gradient(180deg,#f3f6fa,#f8fafc);border-top:1px solid #eef1f4;border-bottom:1px solid #e9eef3;padding:75px 0 82px}
+    .preview-head{margin-bottom:25px}
+    .preview-top{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .segmented{display:inline-flex;gap:3px;background:#e7edf4;padding:5px;border-radius:11px;border:1px solid #dfe6ef}
+    .segmented button{background:transparent;border:0;color:#6a7b8d;padding:10px 16px;border-radius:8px;font-size:12.5px;font-weight:800;display:inline-flex;align-items:center;gap:7px}
+    .segmented button.active{background:white;color:#273c51;box-shadow:0 1px 6px rgba(24,42,62,.09)}
+    .app-window{margin-top:25px;display:grid;grid-template-columns:222px minmax(0,1fr);min-height:515px;background:white;border:1px solid #d7e0e9;border-radius:17px;overflow:hidden;box-shadow:0 24px 70px rgba(35,60,86,.12)}
+    .app-sidebar{background:#f9fafc;border-right:1px solid #e5eaf0;padding:19px 13px;display:flex;flex-direction:column}
+    .app-brand{display:flex;align-items:center;gap:9px;padding:3px 8px 17px;border-bottom:1px solid #e8edf2;font-weight:800;font-size:13px;letter-spacing:-.3px}
+    .app-brand img{width:27px;height:27px;object-fit:contain}
+    .app-env{padding:12px 9px;color:#728196;font-size:10px;letter-spacing:.6px;text-transform:uppercase;font-weight:700}
+    .app-side-link{display:flex;align-items:center;gap:10px;color:#69788b;padding:11px 12px;border-radius:8px;font-size:12.5px;font-weight:650;border:0;background:transparent;text-align:left;width:100%;transition:.15s}
+    .app-side-link:hover{background:#edf1f5}
+    .app-side-link.active{color:var(--maroon);background:#f9e9ee}
+    .app-spacer{flex:1}
+    .app-profile{display:flex;gap:8px;align-items:center;padding:13px 9px;border-top:1px solid #e8edf2;font-size:10px;color:#62718a}
+    .app-avatar{width:27px;height:27px;border-radius:50%;background:#e6edf4;color:#536981;display:grid;place-items:center;font-weight:800}
+    .app-main{padding:0;min-width:0}
+    .app-toolbar{padding:16px 25px;border-bottom:1px solid #e5eaf0;display:flex;align-items:center;justify-content:space-between;gap:15px;color:#7c8998;font-size:11px}
+    .app-toolbar .crumb{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+    .app-toolbar .crumb b{color:#3a4c62}
+    .app-toolbar .ready{color:#28816e;background:#eaf8f3;padding:6px 10px;border-radius:8px;font-weight:750}
+    .app-content{padding:24px 28px 27px}
+    .app-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:19px}
+    .app-title h3{font-size:22px;letter-spacing:-.6px;margin:0}
+    .app-title p{font-size:11px;color:#8290a1;margin:6px 0 0}
+    .app-badge{padding:5px 9px;color:var(--teal);background:var(--teal-tint);font-size:10px;font-weight:700;border-radius:6px}
+    .app-tabs{display:flex;gap:4px;border-bottom:1px solid #e4e9ef;margin-bottom:17px;overflow:auto}
+    .app-tabs button{color:#738196;background:transparent;border:0;padding:11px 17px 12px;white-space:nowrap;font-size:12px;font-weight:700;border-bottom:2px solid transparent;flex:none}
+    .app-tabs button[aria-selected="true"]{color:var(--maroon);border-bottom-color:var(--maroon)}
+    .app-panel{display:none;min-width:0}.app-panel.active{display:block}
+    .filter{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#8793a1;border:1px solid #e0e6ed;border-radius:9px;padding:11px 13px;font-size:12px;margin-bottom:15px}
+    .filter .search{display:flex;gap:7px;align-items:center}
+    .table-wrap{width:100%;overflow:auto;border:1px solid #e4e9f0;border-radius:9px}
+    .data-table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:11px;text-align:left}
+    .data-table th{padding:12px 13px;background:#f8fafc;color:#728196;border-bottom:1px solid #e5eaf0;font-weight:700}
+    .data-table td{padding:13px;border-bottom:1px solid #eef2f5;color:#516176}
+    .data-table tr:last-child td{border-bottom:0}
+    .table-result{font-size:10px;color:#8a96a5;margin-top:11px}
+    .status-pill{display:inline-flex;padding:4px 7px;border-radius:5px;font-size:10px;background:#eaf5ed;color:#298566;font-weight:700}
+    .panel-prompt{background:#f4f7fa;border:1px solid #e2e8ef;border-radius:10px;padding:15px 18px;font-size:12px;line-height:1.55;margin-bottom:14px;color:#4d6078}
+    .panel-prompt strong{color:#26394b}
+    .query-editor{background:#1f2a3c;border-radius:11px;padding:21px;color:#f1f5f9;min-height:150px;white-space:pre-wrap;overflow:auto;font:12px/1.8 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+    .query-bar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:13px;color:#728398;font-size:11px}
+    .mini-btn{border:1px solid #dae3ec;padding:9px 12px;background:white;color:#3e5368;font-size:11px;font-weight:700;border-radius:8px;display:inline-flex;gap:7px;align-items:center}
+    .mini-btn:hover{background:#f4f7fa}
+    .chart-shell{border:1px solid #e5eaf0;border-radius:10px;padding:19px;background:white}
+    .chart-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px;font-size:12px}
+    .chart-top strong{color:#26394e}.chart-top span{font-size:10px;color:#8a97a5}
+    .bars{display:flex;align-items:end;height:166px;gap:14px;border-bottom:1px solid #e0e6ed;padding:0 10px}
+    .bar{flex:1;position:relative;border-radius:5px 5px 0 0;background:#b2c6d6;min-width:14px;max-width:72px}
+    .bar:nth-child(3n){background:#7c9bb1}.bar:last-child{background:#287f77}
+    .axis{display:flex;gap:14px;padding:10px 10px 0;color:#8e9ba9;font-size:10px}
+    .axis span{flex:1;text-align:center}
+    .ai-demo{border:1px solid #dce8e5;background:#f3fbf8;border-radius:12px;padding:17px}
+    .ai-user{margin:0 0 12px auto;background:#fff;border:1px solid #e3e9ed;border-radius:11px;padding:12px 14px;font-size:12px;max-width:85%;color:#455b70}
+    .ai-answer{display:flex;gap:11px;align-items:flex-start;color:#4c6473;font-size:12px;line-height:1.65}
+    .ai-answer .ai-symbol{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#dcefeb;color:var(--teal);flex:none}
+    .ai-answer strong{color:#254a46}
+    .preview-caption{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;color:#728195;font-size:12px;margin-top:16px}
+    .preview-caption .note{display:flex;align-items:center;gap:8px}
+    .tour-section{padding:75px 0 82px}
+    .tour-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px;margin-top:25px}
+    .tour-card{padding:25px;border-radius:16px;border:1px solid #e4e9ef;background:white;box-shadow:0 8px 27px rgba(30,52,72,.03);display:flex;flex-direction:column;gap:8px}
+    .tour-card .num{font-size:11px;font-weight:800;color:var(--slate);letter-spacing:1px}
+    .tour-card .tour-icon{width:44px;height:44px;border-radius:13px;background:#eaf0f5;color:var(--slate);display:grid;place-items:center;margin-bottom:4px}
+    .tour-card:nth-child(2) .tour-icon{background:var(--maroon-tint);color:var(--maroon)}
+    .tour-card:nth-child(3) .tour-icon{background:var(--teal-tint);color:var(--teal)}
+    .tour-card h3{font-size:18px;margin-bottom:1px;letter-spacing:-.5px}
+    .tour-card p{font-size:13px;color:#718094;line-height:1.7;margin:0 0 6px;flex:1}
+    .tour-card button{border:0;background:none;color:var(--teal);font-size:12px;font-weight:800;padding:8px 0;display:inline-flex;align-items:center;gap:8px;align-self:start}
+    .bottom-cta{padding:30px 0 85px}
+    .cta-inner{background:#202a3b;color:white;border-radius:20px;padding:38px 44px;display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;overflow:hidden}
+    .cta-inner:after{content:"";position:absolute;right:-80px;bottom:-260px;width:400px;height:400px;border:55px solid rgba(70,150,142,.16);border-radius:50%;pointer-events:none}
+    .cta-inner h2{font-size:31px;letter-spacing:-1px;margin-bottom:8px;color:white}
+    .cta-inner p{color:#bcc9d5;font-size:13.5px;margin:0;max-width:530px;line-height:1.7}
+    .cta-inner .btn{z-index:1;white-space:nowrap}
+    .footer{border-top:1px solid #e7ebf0;background:white;padding:33px 0}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}
+    .footer .brand img{height:30px;width:30px}.footer .brand-text{font-size:18px}
+    .footer-links{display:flex;gap:23px;flex-wrap:wrap;font-size:12px;color:#6b7a8e;font-weight:650}
+    .copyright{color:#95a0ad;font-size:11px}
+    @media(max-width:960px){.hero-layout{gap:26px;grid-template-columns:1fr 0.85fr}h1{font-size:52px}.desktop-nav{gap:15px}.head-inner{gap:16px}.app-window{grid-template-columns:172px minmax(0,1fr)}.app-content{padding:20px}.app-toolbar{padding:13px 17px}}
+    @media(max-width:760px){.wrap{width:min(100% - 36px,620px)}.head-inner{height:64px}.brand img{width:35px;height:35px}.brand-text{font-size:19px}.desktop-nav,.head-inner >.header-cta{display:none}.menu-btn{display:inline-flex}.mobile-menu.open{display:block}.hero{padding:52px 0 48px}.hero-layout{grid-template-columns:1fr;gap:40px}h1{font-size:clamp(43px,9.8vw,62px)}.lead{font-size:16px}.hero-side{max-width:520px}.section{padding:55px 0}.section-head{display:block}.demo-grid,.tour-grid{grid-template-columns:1fr}.preview-section{padding:55px 0}.preview-top{align-items:stretch}.app-window{grid-template-columns:1fr;min-height:0}.app-sidebar{display:none}.app-toolbar{padding:13px 15px}.app-content{padding:18px 14px}.app-title h3{font-size:19px}.app-tabs button{padding:11px 12px}.table-wrap{width:100%}.preview-caption{align-items:start}.tour-section{padding:55px 0}.bottom-cta{padding:8px 0 50px}.cta-inner{padding:30px 25px;display:block}.cta-inner h2{font-size:28px}.cta-inner .btn{margin-top:20px}.footer-inner{align-items:start}.footer-links{gap:16px}}
+    @media(max-width:480px){.wrap{width:calc(100% - 32px)}.announcement .wrap{font-size:11px}.hero-actions .btn{flex:1}.hero-side{padding:21px}.demo-card{padding:22px}.card-actions{align-items:start;flex-direction:column;gap:5px}.segmented{width:100%}.segmented button{flex:1;justify-content:center;padding:10px 6px}.app-toolbar .crumb{font-size:10px}.app-toolbar .ready{display:none}.query-editor{font-size:11px;padding:13px}.bars{gap:7px}.axis{gap:7px}.app-panel .app-badge{display:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body data-page-type="demo">
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7V5Z"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 5-6 7 6 7m8-14 6 7-6 7m-3-16-2 18"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V9h4v11M10 20V4h4v16M16 20v-9h4v9M2 20h20"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M12 3v4M9 3h6M7 13h.01M17 13h.01M9 17h6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M9 9h12"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3Z"/></symbol>
+  </svg>
+
+  <div class="announcement"><div class="wrap"><svg class="ico"><use href="#i-spark"/></svg> Two live datasets. One application-aware workspace. <a href="#choose-demo">Explore the demos <svg class="ico" style="width:12px;height:12px"><use href="#i-arrow"/></svg></a></div></div>
+  <header class="header">
+    <div class="wrap head-inner">
+      <a class="brand" href="/" aria-label="Mongoose Studio home"><img src="/mongoose-studio-logo.png" alt="" /><span class="brand-text">Mongoose <span>Studio</span></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="/">Product</a><a href="#choose-demo" class="active">Live demo</a><a href="#guided-tour">What to try</a><a href="/pricing.html">Pricing</a><a href="/docs/">Docs</a></nav>
+      <a class="header-cta" href="/start/">Get started free <svg class="ico" style="width:15px;height:15px"><use href="#i-arrow-up"/></svg></a>
+      <button class="menu-btn" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-nav"><svg class="ico lg"><use href="#i-menu"/></svg></button>
+    </div>
+    <div class="mobile-menu" id="mobile-nav"><div class="wrap"><a href="/">Product</a><a href="#choose-demo">Live demo</a><a href="#guided-tour">What to try</a><a href="/pricing.html">Pricing</a><a href="/docs/">Docs</a><a class="header-cta" href="/start/">Get started free <svg class="ico"><use href="#i-arrow"/></svg></a></div></div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="wrap hero-layout">
+        <div>
+          <div class="eyebrow">Explore Mongoose Studio</div>
+          <h1>See your data<br />in a <span>new light.</span></h1>
+          <p class="lead">Experience Mongoose Studio with familiar datasets. Browse MongoDB documents, explore Mongoose models, build queries, and see how data becomes shareable insights.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="/imdb/">Launch IMDb demo <svg class="ico"><use href="#i-arrow-up"/></svg></a><a class="btn btn-secondary" href="#preview">Explore guided preview <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+          <div class="hero-proof"><span><svg class="ico"><use href="#i-check"/></svg> Real running application</span><span><svg class="ico"><use href="#i-check"/></svg> IMDb + World Cup</span><span><svg class="ico"><use href="#i-check"/></svg> No installation to browse*</span></div>
+        </div>
+        <aside class="hero-side" aria-label="Demo quick guide">
+          <div class="aside-top"><div class="icon-block"><svg class="ico xl"><use href="#i-layout"/></svg></div><div><strong>A guided first look</strong><p>From documents to insights in three steps</p></div></div>
+          <div class="aside-step"><span class="step-num">01</span><div><strong>Choose a dataset</strong><p>Open IMDb movies or World Cup data in the existing live demo.</p></div></div>
+          <div class="aside-step"><span class="step-num">02</span><div><strong>Explore the workspace</strong><p>Browse records and see how model context supports exploration.</p></div></div>
+          <div class="aside-step"><span class="step-num">03</span><div><strong>Build something useful</strong><p>Try a query, inspect a dashboard, or explore AI-assisted workflows where enabled.</p></div></div>
+          <div class="aside-foot"><svg class="ico"><use href="#i-info"/></svg> *The hosted demo may ask you to sign in.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="choose-demo"><div class="wrap">
+      <div class="section-head"><div><div class="section-kicker">Choose your demo</div><h2>Pick a dataset. Start exploring.</h2><p class="section-desc">Both links open the existing Mongoose Studio application. The examples below help you decide what to explore first.</p></div></div>
+      <div class="demo-grid">
+        <article class="demo-card"><div class="cover"></div><div class="demo-top"><div class="demo-icon"><svg class="ico xl"><use href="#i-film"/></svg></div><span class="demo-tag"><svg class="ico" style="width:12px;height:12px"><use href="#i-play"/></svg> Live demo</span></div><h3>IMDb Explorer</h3><p>Explore a movie-oriented dataset. Start by inspecting documents, filtering records, and creating queries or visualizations.</p><div class="chips"><span class="chip">Document explorer</span><span class="chip">Query building</span><span class="chip">Dashboards</span></div><div class="card-actions"><a class="btn btn-primary" href="/imdb/">Open IMDb demo <svg class="ico"><use href="#i-arrow-up"/></svg></a><button class="subtle-link dataset-link" data-dataset="imdb">Preview the experience <svg class="ico"><use href="#i-arrow"/></svg></button></div></article>
+        <article class="demo-card world"><div class="cover"></div><div class="demo-top"><div class="demo-icon slate"><svg class="ico xl"><use href="#i-trophy"/></svg></div><span class="demo-tag"><svg class="ico" style="width:12px;height:12px"><use href="#i-play"/></svg> Live demo</span></div><h3>World Cup Explorer</h3><p>Try the same application-aware workflow with a second dataset, moving from records to comparisons and shared insights.</p><div class="chips"><span class="chip">Explore collections</span><span class="chip">Filtering</span><span class="chip">Visual insights</span></div><div class="card-actions"><a class="btn btn-secondary" href="/worldcup/">Open World Cup demo <svg class="ico"><use href="#i-arrow-up"/></svg></a><button class="subtle-link dataset-link" data-dataset="world">Preview the experience <svg class="ico"><use href="#i-arrow"/></svg></button></div></article>
+      </div><div class="small-note">These are public demo entry URLs. Authentication and the available actions are managed by the live applications.</div>
+    </div></section>
+
+    <section class="preview-section" id="preview"><div class="wrap">
+      <div class="preview-head"><div class="section-kicker">Explore the interface</div><div class="preview-top"><div><h2>A familiar MongoDB workflow.<br />With your application in mind.</h2><p class="section-desc">Click through this preview to get a feel for the experience before opening the live demo.</p></div><div class="segmented" role="group" aria-label="Select preview dataset"><button class="active" id="dataset-imdb" data-dataset="imdb" aria-pressed="true"><svg class="ico"><use href="#i-film"/></svg> IMDb</button><button id="dataset-world" data-dataset="world" aria-pressed="false"><svg class="ico"><use href="#i-trophy"/></svg> World Cup</button></div></div></div>
+      <div class="app-window" aria-label="Interactive illustrative preview of Mongoose Studio">
+        <aside class="app-sidebar"><div class="app-brand"><img src="/mongoose-studio-logo.png" alt="" /> Mongoose Studio</div><div class="app-env">Demo workspace</div><button class="app-side-link active" data-view="documents"><svg class="ico"><use href="#i-database"/></svg> Documents</button><button class="app-side-link" data-view="query"><svg class="ico"><use href="#i-code"/></svg> Queries</button><button class="app-side-link" data-view="dashboard"><svg class="ico"><use href="#i-chart"/></svg> Dashboards</button><button class="app-side-link" data-view="ai"><svg class="ico"><use href="#i-bot"/></svg> AI assistance</button><div class="app-spacer"></div><div class="app-profile"><span class="app-avatar">MS</span><span>Illustrative workspace</span></div></aside>
+        <div class="app-main"><div class="app-toolbar"><div class="crumb"><span id="app-dataset">IMDb Demo</span><span>›</span><b id="app-model-crumb">Movie</b><span>›</span><span id="app-crumb">Documents</span></div><span class="ready">● Preview only</span></div>
+          <div class="app-content"><div class="app-title"><div><h3 id="app-title">Movies <span style="color:#a0abb8;font-size:12px;font-weight:650">/ Documents</span></h3><p id="app-subtitle">Explore records with model-aware context</p></div><span class="app-badge">Mongoose model</span></div>
+            <div class="app-tabs" role="tablist" aria-label="Product preview sections"><button role="tab" id="tab-documents" data-view="documents" aria-selected="true" aria-controls="panel-documents">Documents</button><button role="tab" id="tab-query" data-view="query" aria-selected="false" aria-controls="panel-query">Query</button><button role="tab" id="tab-dashboard" data-view="dashboard" aria-selected="false" aria-controls="panel-dashboard">Dashboard</button><button role="tab" id="tab-ai" data-view="ai" aria-selected="false" aria-controls="panel-ai">AI assistance</button></div>
+            <div id="panel-documents" class="app-panel active" role="tabpanel" aria-labelledby="tab-documents"><div class="filter"><span class="search"><svg class="ico" style="width:15px;height:15px"><use href="#i-search"/></svg> Filter documents…</span><span>⌘ K</span></div><div class="table-wrap"><table class="data-table"><thead id="table-head"></thead><tbody id="table-body"></tbody></table></div><div class="table-result">Illustrative sample records for layout preview, not a live database query.</div></div>
+            <div id="panel-query" class="app-panel" role="tabpanel" aria-labelledby="tab-query"><div class="panel-prompt"><strong>Build queries with context.</strong> The sample below illustrates the type of exploration you can try in the live demo.</div><pre class="query-editor" id="query-code"></pre><div class="query-bar"><span>Example query — not executed</span><button class="mini-btn" id="copy-query"><svg class="ico"><use href="#i-copy"/></svg><span id="copy-text">Copy example</span></button></div></div>
+            <div id="panel-dashboard" class="app-panel" role="tabpanel" aria-labelledby="tab-dashboard"><div class="panel-prompt"><strong>Make findings visible.</strong> Create visualizations from queries, then organize them into a shareable dashboard.</div><div class="chart-shell"><div class="chart-top"><strong id="chart-title">Example: Titles by decade</strong><span>Illustrative data</span></div><div class="bars" id="chart-bars"></div><div class="axis" id="chart-axis"></div></div></div>
+            <div id="panel-ai" class="app-panel" role="tabpanel" aria-labelledby="tab-ai"><div class="panel-prompt"><strong>AI-powered workflows.</strong> Mongoose Studio supports AI-assisted queries and an MCP server for compatible agents. Actual availability depends on your configuration and permissions.</div><div class="ai-demo"><div class="ai-user" id="ai-user">Show the count of movies by genre.</div><div class="ai-answer"><div class="ai-symbol"><svg class="ico"><use href="#i-spark"/></svg></div><div><strong>Illustrative assistant response</strong><br/>I can help draft a model-aware aggregation for this question. Review the generated query and execute it in the running application when authorized.</div></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="preview-caption"><span class="note"><svg class="ico" style="color:var(--teal)"><use href="#i-info"/></svg> Preview with sample data. Open the live demo to explore real data.</span><a class="btn btn-secondary" id="preview-open" href="/imdb/">Open the real IMDb demo <svg class="ico"><use href="#i-arrow-up"/></svg></a></div>
+    </div></section>
+
+    <section class="tour-section" id="guided-tour"><div class="wrap"><div class="section-kicker">Suggested first moves</div><h2>Three things to try in the demo.</h2><p class="section-desc">Not sure where to start? Each card below opens the matching section of the preview above, then try it for real in the live demo.</p><div class="tour-grid">
+      <article class="tour-card"><div class="num">01 / EXPLORE</div><div class="tour-icon"><svg class="ico lg"><use href="#i-database"/></svg></div><h3>Understand your documents</h3><p>Open a model, scan its fields, and filter records. See how your data is organized before writing a query.</p><button class="tour-jump" data-view="documents">Preview document explorer <svg class="ico"><use href="#i-arrow"/></svg></button></article>
+      <article class="tour-card"><div class="num">02 / QUERY</div><div class="tour-icon"><svg class="ico lg"><use href="#i-code"/></svg></div><h3>Go from question to query</h3><p>Try a filter or aggregation with field names informed by your Mongoose application models.</p><button class="tour-jump" data-view="query">Preview query workflow <svg class="ico"><use href="#i-arrow"/></svg></button></article>
+      <article class="tour-card"><div class="num">03 / VISUALIZE</div><div class="tour-icon"><svg class="ico lg"><use href="#i-chart"/></svg></div><h3>Turn results into insights</h3><p>Build a chart or dashboard, then explore how teams can share findings from live data.</p><button class="tour-jump" data-view="dashboard">Preview dashboard <svg class="ico"><use href="#i-arrow"/></svg></button></article>
+    </div></div></section>
+
+    <section class="bottom-cta"><div class="wrap"><div class="cta-inner"><div><div style="color:#89c8c0;text-transform:uppercase;letter-spacing:1.5px;font-size:10px;font-weight:800;margin-bottom:10px">Make it yours</div><h2>Ready to try it with your data?</h2><p>Install Mongoose Studio inside your existing Mongoose application. Start free for local development and add production access controls as needed.</p></div><a href="/start/" class="btn btn-teal">Get started free <svg class="ico"><use href="#i-arrow"/></svg></a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/"><img src="/mongoose-studio-logo.png" alt=""/><span class="brand-text">Mongoose <span>Studio</span></span></a><nav class="footer-links"><a href="/">Product</a><a href="/pricing.html">Pricing</a><a href="/start/">Get started</a><a href="/docs/">Docs</a><a href="/changelog/">Changelog</a><a id="footer-login-link" href="/login.html">Log in</a><a id="footer-account-link" href="/my-account.html" hidden>My account</a><button id="footer-logout-button" type="button" hidden style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left">Sign out</button></nav><span class="copyright">© 2026 MeanIT Software, Inc.</span></div></footer>
+
+  <script>
+    (function(){
+      const data = {
+        imdb: {
+          label:'IMDb Demo', model:'Movie', plural:'Movies', link:'/imdb/',
+          head:['title','year','genre','language'],
+          rows:[['Arrival','2016','Sci-Fi','English'],['Inception','2010','Sci-Fi','English'],['Spirited Away','2001','Animation','Japanese'],['The Grand Budapest Hotel','2014','Comedy','English']],
+          query:'// Illustrative MongoDB query\ndb.movies.aggregate([\n  { $match: { year: { $gte: 2000 } } },\n  { $group: { _id: "$genre", titles: { $sum: 1 } } },\n  { $sort: { titles: -1 } }\n]);',
+          chart:'Example: Titles by decade', axis:['1980s','1990s','2000s','2010s','2020s'],bars:[36,66,88,124,107],
+          prompt:'Show the count of movies by genre.'
+        },
+        world: {
+          label:'World Cup Demo',model:'Match',plural:'Matches',link:'/worldcup/',
+          head:['year','homeTeam','awayTeam','stage'],
+          rows:[['2022','Argentina','France','Final'],['2018','France','Croatia','Final'],['2014','Germany','Argentina','Final'],['2010','Netherlands','Spain','Final']],
+          query:'// Illustrative MongoDB query\ndb.matches.aggregate([\n  { $match: { stage: "Final" } },\n  { $group: { _id: "$year", matches: { $sum: 1 } } },\n  { $sort: { _id: -1 } }\n]);',
+          chart:'Example: Matches by tournament year', axis:['2006','2010','2014','2018','2022'], bars:[70,102,85,128,109],
+          prompt:'Show World Cup matches grouped by tournament year.'
+        }
+      };
+      const labels = {documents:'Documents',query:'Query',dashboard:'Dashboard',ai:'AI assistance'};
+      let dataset='imdb',view='documents';
+      const $=id=>document.getElementById(id);
+      const icon='<svg class="ico" style="width:12px;height:12px"><use href="#i-arrow-up"></use></svg>';
+      const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      function render(){
+        const d=data[dataset];
+        $('app-dataset').textContent=d.label;$('app-model-crumb').textContent=d.model;
+        $('app-crumb').textContent=labels[view];$('app-title').innerHTML=escapeHTML(d.plural)+' <span style="color:#a0abb8;font-size:12px;font-weight:650">/ '+escapeHTML(labels[view])+'</span>';
+        $('app-subtitle').textContent=view==='documents'?'Explore records with model-aware context':view==='query'?'Build a query using familiar data fields':view==='dashboard'?'Visualize results in a shareable workspace':'Explore AI-assisted workflows and MCP';
+        $('table-head').innerHTML='<tr><th style="width:35px">#</th>'+d.head.map(h=>'<th>'+escapeHTML(h)+'</th>').join('')+'</tr>';
+        $('table-body').innerHTML=d.rows.map((r,i)=>'<tr><td>'+(i+1)+'</td>'+r.map((v,k)=>'<td>'+(k===2?'<span class="status-pill">'+escapeHTML(v)+'</span>':escapeHTML(v))+'</td>').join('')+'</tr>').join('');
+        $('query-code').textContent=d.query;$('chart-title').textContent=d.chart;
+        $('chart-bars').innerHTML=d.bars.map(v=>'<div class="bar" style="height:'+v+'px"></div>').join('');
+        $('chart-axis').innerHTML=d.axis.map(v=>'<span>'+escapeHTML(v)+'</span>').join('');
+        $('ai-user').textContent=d.prompt;$('preview-open').href=d.link;
+        $('preview-open').innerHTML='Open the real '+(dataset==='imdb'?'IMDb':'World Cup')+' demo '+icon;
+        document.querySelectorAll('[data-dataset]').forEach(el=>{if(el.classList.contains('segmented')||el.closest('.segmented')){const selected=el.dataset.dataset===dataset;el.classList.toggle('active',selected);el.setAttribute('aria-pressed',String(selected));}});
+        document.querySelectorAll('[data-view]').forEach(el=>{let active=el.dataset.view===view;el.classList.toggle('active',active);if(el.getAttribute('role')==='tab')el.setAttribute('aria-selected',String(active));});
+        document.querySelectorAll('.app-panel').forEach(el=>el.classList.toggle('active',el.id==='panel-'+view));
+        $('copy-text').textContent='Copy example';
+      }
+      function selectDataset(k,go){dataset=k;view='documents';render();if(go)$('preview').scrollIntoView({behavior:'smooth'});}
+      function selectView(k,go){view=k;render();if(go)$('preview').scrollIntoView({behavior:'smooth'});}
+      document.querySelectorAll('[data-dataset]').forEach(el=>el.addEventListener('click',()=>selectDataset(el.dataset.dataset,el.classList.contains('dataset-link'))));
+      document.querySelectorAll('[data-view]').forEach(el=>el.addEventListener('click',()=>selectView(el.dataset.view,el.classList.contains('tour-jump'))));
+      $('copy-query').addEventListener('click',async()=>{let content=data[dataset].query;try{await navigator.clipboard.writeText(content);$('copy-text').textContent='Copied';}catch(e){let ta=document.createElement('textarea');ta.value=content;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');$('copy-text').textContent='Copied';}catch(err){$('copy-text').textContent='Select text to copy';}ta.remove();}});
+      const menu=$('menu-toggle'),nav=$('mobile-nav');menu.addEventListener('click',()=>{let active=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(active));});nav.querySelectorAll('a').forEach(el=>el.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+      render();
+    })();
+  </script>
+</body>
+</html>
