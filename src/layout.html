@@ -20,8 +20,7 @@
     <title></title>
     <link rel="stylesheet" href="/tw.css" />
     <link rel="stylesheet" href="/prism-theme.css" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/logo.svg">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+    <link rel="icon" type="image/png" href="/mongoose-studio-logo.png">
     <style>
       body {
         font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -51,7 +50,7 @@
         color: #1d4ed8;
         background-color: #f7f7f7;
       }
-      a {
+      main a {
         color: rgb(190 0 0);
       }
     </style>
@@ -60,106 +59,32 @@
     </script>
     <script defer src="/_vercel/insights/script.js"></script>
     <script defer src="/tracking.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/site-chrome.css" />
+    <script defer src="/site.js"></script>
   </head>
-  <body class="min-h-screen bg-slate-50 text-slate-900 antialiased dark:bg-gray-950 dark:text-white" data-page-type="content">
-    <header>
-      <nav class="relative bg-white shadow dark:bg-gray-800/50 dark:shadow-none dark:after:pointer-events-none dark:after:absolute dark:after:inset-x-0 dark:after:bottom-0 dark:after:h-px dark:after:bg-white/10">
-        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div class="flex h-16 justify-between">
-            <div class="flex">
-              <div class="-ml-2 mr-2 flex items-center md:hidden">
-                <!-- Mobile menu button -->
-                <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-600 dark:hover:bg-white/5 dark:hover:text-white dark:focus:ring-white">
-                  <span class="absolute -inset-0.5"></span>
-                  <span class="sr-only">Open main menu</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 [[aria-expanded='true']_&]:hidden">
-                    <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 [&:not([aria-expanded='true']_*)]:hidden">
-                    <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </button>
-              </div>
-              <div class="flex shrink-0 items-center">
-                <img src="/mongoose-studio.svg" alt="Mongoose Studio" class="h-8 w-auto dark:hidden" />
-              </div>
-            </div>
-            <div class="hidden md:ml-6 md:flex md:space-x-8 items-center">
-              <!-- Current: "border-indigo-600 text-gray-900 dark:border-indigo-500 dark:text-white", Default: "border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white" -->
-              <a id="nav-start" href="/start" class="h-full inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 dark:text-white">Start</a>
-              <a id="nav-docs" href="/docs" class="h-full inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Docs</a>
-              <a id="nav-pricing" href="/pricing.html" class="h-full inline-flex items-center border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Pricing</a>
-              <div class="relative h-full" id="demo-menu">
-                <button
-                  type="button"
-                  id="nav-demo"
-                  aria-expanded="false"
-                  class="h-full inline-flex items-center gap-1 border-b-2 border-transparent px-1 pt-1 text-sm font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white"
-                >
-                  Demo
-                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-                  </svg>
-                </button>
-                <div id="demo-dropdown" class="hidden absolute right-0 top-full mt-1 w-48 rounded-lg border border-gray-200 bg-white py-1 shadow-lg z-50 dark:border-gray-700 dark:bg-gray-800">
-                  <a href="/imdb" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-100 dark:text-gray-300 dark:hover:bg-gray-700">IMDB</a>
-                  <a href="/worldcup" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-100 dark:text-gray-300 dark:hover:bg-gray-700">World Cup</a>
-                </div>
-              </div>
-              <script>
-                (function() {
-                  const path = window.location.pathname;
-                  function activateTab(tabId) {
-                    const tab = document.getElementById(tabId);
-                    if (!tab) return;
-                    tab.classList.remove("border-transparent", "text-gray-500");
-                    tab.classList.add("border-red-berry-600", "text-gray-900");
-                  }
-                  if (path.startsWith("/start")) {
-                    activateTab("nav-start");
-                  } else if (path.startsWith("/docs")) {
-                    activateTab("nav-docs");
-                  } else if (path.startsWith("/pricing") || path === "/pricing.html") {
-                    activateTab("nav-pricing");
-                  } else if (path.startsWith("/imdb") || path.startsWith("/worldcup")) {
-                    activateTab("nav-demo");
-                  } else {
-                    activateTab("nav-start");
-                  }
-                })();
-              </script>
-            </div>
-          </div>
-        </div>
-
-        <el-disclosure id="mobile-menu" hidden class="md:hidden [&:not([hidden])]:block">
-          <div class="space-y-1 pb-3 pt-2">
-            <!-- Match desktop navigation colors and elements -->
-            <a href="/start" class="block border-b-2 border-transparent px-1 pt-1 text-base font-medium text-gray-500 dark:text-white">Start</a>
-            <a href="/docs" class="block border-b-2 border-transparent px-1 pt-1 text-base font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Docs</a>
-            <a href="/pricing.html" class="block border-b-2 border-transparent px-1 pt-1 text-base font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">Pricing</a>
-            <a href="/imdb" class="block border-b-2 border-transparent px-1 pt-1 text-base font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">IMDB Demo</a>
-            <a href="/worldcup" class="block border-b-2 border-transparent px-1 pt-1 text-base font-medium text-gray-500 hover:border-gray-300 hover:text-gray-700 dark:text-gray-300 dark:hover:border-white/20 dark:hover:text-white">World Cup Demo</a>
-          </div>
-        </el-disclosure>
-      </nav>
+  <body class="flex min-h-screen flex-col bg-slate-50 text-slate-900 antialiased dark:bg-gray-950 dark:text-white" data-page-type="content">
+    <header class="sc-header">
+      <div class="sc-container sc-navbar">
+        <a class="sc-brand" href="/" aria-label="Mongoose Studio home"><img class="sc-brandmark" src="/mongoose-studio-logo.png" alt="" width="46" height="46"><span class="sc-brandname">Mongoose <span>Studio</span></span></a>
+        <nav class="sc-nav-links" id="scNavLinks" aria-label="Main navigation"><a href="/#features">Features</a><a href="/#mcp">MCP + AI</a><a href="/#comparison">Compare</a><a href="/demo/">Demo</a><a href="/pricing.html">Pricing</a><a href="/docs/">Docs</a></nav>
+        <div class="sc-nav-actions"><a class="sc-btn" href="/start/">Get started →</a><button type="button" class="sc-mobile-toggle" id="scNavToggle" aria-controls="scNavLinks" aria-expanded="false" aria-label="Toggle menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+      </div>
     </header>
     <main class="flex-1 bg-slate-50 dark:bg-gray-950">
       <div data-slot="content"></div>
     </main>
-    <footer class="bg-white border-t border-slate-200 dark:border-gray-800 dark:bg-gray-900">
-      <div class="mx-auto max-w-7xl px-6 py-10">
-        <div class="text-center">
-          <div class="text-base font-semibold text-slate-900 dark:text-white">Mongoose Studio</div>
-          <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm font-medium text-slate-500 dark:text-gray-400">
-            <a href="/changelog" class="hover:text-slate-900 dark:hover:text-white">Changelog</a>
-            <a href="https://github.com/mongoosejs/studio" target="_blank" class="hover:text-slate-900 dark:hover:text-white">GitHub</a>
-            <a href="/login.html" class="hover:text-slate-900 dark:hover:text-white">Log In</a>
-          </div>
+    <footer class="sc-footer">
+      <div class="sc-container">
+        <div class="sc-footer-inner">
+          <div><a class="sc-brand" href="/"><img class="sc-brandmark" src="/mongoose-studio-logo.png" alt="" width="46" height="46"><span class="sc-brandname">Mongoose <span>Studio</span></span></a><p class="sc-footer-copy">A MongoDB GUI that runs with your Mongoose application. Built by the maintainers of Mongoose.</p></div>
+          <div class="sc-footer-col"><h4>Product</h4><a href="/#features">Features</a><a href="/#mcp">MCP Server</a><a href="/#pro">Studio Pro</a><a href="/pricing.html">Pricing</a></div>
+          <div class="sc-footer-col"><h4>Explore</h4><a href="/#comparison">Why Mongoose Studio</a><a href="/demo/">Live demo</a><a href="/start/">Quick start</a><a href="/docs/">Documentation</a><a href="/changelog/">Changelog</a></div>
+          <div class="sc-footer-col"><h4>Community</h4><a href="https://github.com/mongoosejs/studio" rel="noopener" target="_blank">GitHub</a><a href="https://github.com/mongoosejs/studio/releases" rel="noopener" target="_blank">Releases</a><a id="footer-login-link" href="/login.html">Log in</a><a id="footer-account-link" href="/my-account.html" hidden>My account</a><button id="footer-logout-button" type="button" hidden>Sign out</button></div>
         </div>
-        <div class="mt-8 text-center text-sm text-slate-500 dark:text-gray-400">
-          &copy; 2026 MeanIT Software, Inc. All rights reserved.
-        </div>
+        <div class="sc-copyright"><span>© 2026 Mongoose Studio · MeanIT Software, Inc.</span><span>All rights reserved.</span></div>
       </div>
     </footer>
     <script>

@@ -5,103 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Purchase - Mongoose Studio</title>
     <link rel="stylesheet" href="/tw.css" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/mongoose-studio.svg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/mongoose-studio-logo.png">
     <script>
       window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments) }
     </script>
     <script defer src="/_vercel/insights/script.js"></script>
     <script defer src="/tracking.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/site-chrome.css" />
+    <script defer src="/site.js"></script>
     <script src="https://js.stripe.com/v3/"></script>
     <script src="https://www.google.com/recaptcha/api.js?render=6LdrAqcsAAAAAMFXTJd9TJN25KgwiIJl44Z6MdBh"></script>
   </head>
-  <body class="min-h-screen bg-slate-50 text-slate-900">
-    <header class="bg-white/80 backdrop-blur border-b border-slate-50">
-      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3 lg:px-8">
-        <a href="/" class="flex items-center gap-3 text-xl font-semibold text-gray-900">
-          <img class="h-16 w-auto" src="/mongoose-studio.svg" alt="Mongoose Studio">
-          <div>
-            <span class="text-red-berry-900">Mongoose</span>
-            <div>Studio</div>
-          </div>
-        </a>
-        <div class="flex items-center gap-4">
-          <button
-            id="mobile-menu-button"
-            type="button"
-            aria-expanded="false"
-            class="inline-flex items-center justify-center rounded-lg border border-gray-200 p-2 text-gray-900 hover:bg-gray-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-800 lg:hidden"
-          >
-            <svg data-icon="open" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-            </svg>
-            <svg data-icon="close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden h-6 w-6">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
-            </svg>
-            <span class="sr-only">Toggle navigation</span>
-          </button>
-          <nav class="hidden items-center gap-4 text-sm font-semibold text-gray-900 lg:flex">
-            <a href="/" data-nav="home" class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100">Home</a>
-            <a href="/docs" data-nav="docs" class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100">Docs</a>
-            <a href="/changelog" data-nav="changelog" class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100">Changelog</a>
-            <a href="https://github.com/mongoosejs/studio" target="_blank" class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100 flex items-center gap-1">
-              <svg class="h-[1.5em] mr-2" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.66 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.39 6.01 13.72C4 14.09 3.48 13.23 3.32 12.78C3.23 12.55 2.84 11.84 2.5 11.65C2.22 11.51 1.82 11.13 2.49 11.12C3.12 11.11 3.57 11.7 3.72 11.94C4.44 13.15 5.59 12.81 6.05 12.6C6.12 12.08 6.33 11.73 6.56 11.53C4.78 11.33 2.92 10.64 2.92 7.58C2.92 6.71 3.23 5.99 3.74 5.43C3.66 5.23 3.38 4.41 3.82 3.31C3.82 3.31 4.49 3.1 6.02 4.13C6.66 3.95 7.34 3.86 8.02 3.86C8.7 3.86 9.38 3.95 10.02 4.13C11.55 3.09 12.22 3.31 12.22 3.31C12.66 4.41 12.38 5.23 12.3 5.43C12.81 5.99 13.12 6.7 13.12 7.58C13.12 10.65 11.25 11.33 9.47 11.53C9.76 11.78 10.01 12.26 10.01 13.01C10.01 14.08 10 14.94 10 15.21C10 15.42 10.15 15.67 10.55 15.59C13.71 14.53 16 11.53 16 8C16 3.58 12.42 0 8 0Z" transform="scale(64)" fill="#1B1F23"/>
-              </svg>
-              GitHub
-            </a>
-            <div class="relative" id="demo-menu">
-              <button
-                type="button"
-                id="demo-menu-button"
-                data-nav="demo"
-                aria-expanded="false"
-                class="rounded-md border border-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-slate-100 flex items-center gap-1"
-              >
-                Demo
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-4 w-4">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-                </svg>
-              </button>
-              <div id="demo-dropdown" class="hidden absolute right-0 mt-2 w-48 rounded-lg border border-gray-200 bg-white py-1 shadow-lg z-50">
-                <a href="/imdb" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-100">IMDB</a>
-                <a href="/worldcup" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-100">World Cup</a>
-              </div>
-            </div>
-            <!-- Avatar dropdown (shown after login), hidden by default -->
-            <div id="avatar-menu" class="relative hidden">
-              <button id="avatar-button" type="button" class="flex items-center rounded-full focus:outline-none focus:ring-2 focus:ring-red-berry-800 focus:ring-offset-2">
-                <img id="avatar-img" class="h-9 w-9 rounded-full border-2 border-gray-200 object-cover" src="" alt="Account">
-              </button>
-              <div id="avatar-dropdown" class="hidden absolute right-0 mt-2 w-48 rounded-lg border border-gray-200 bg-white py-1 shadow-lg">
-                <a href="/my-account.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-slate-100">My Account</a>
-                <button id="nav-logout-button" type="button" class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-slate-100">Sign Out</button>
-              </div>
-            </div>
-            <!-- Log In button (shown when not logged in) -->
-            <a id="nav-login-link" href="/login.html" class="rounded-md bg-red-berry-800 px-3 py-2 text-sm font-semibold text-white hover:bg-red-berry-700">
-              Log In
-            </a>
-          </nav>
-        </div>
-      </div>
-      <div id="mobile-nav" class="hidden border-t border-gray-200 bg-white/95 px-6 pb-6 shadow-lg backdrop-blur lg:hidden">
-        <div class="mx-auto flex max-w-7xl flex-col gap-3 pt-4 text-sm font-semibold text-gray-900">
-          <a href="/" data-nav="home" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">Home</a>
-          <a href="/docs" data-nav="docs" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">Docs</a>
-          <a href="/changelog" data-nav="changelog" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">Changelog</a>
-          <a href="https://github.com/mongoosejs/studio" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">GitHub</a>
-          <a href="/imdb" data-nav="demo" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">IMDB Demo</a>
-          <a href="/worldcup" data-nav="demo" class="rounded-lg border border-gray-200 px-4 py-2 hover:bg-slate-100">World Cup Demo</a>
-          <a id="mobile-login-link" href="/login.html" class="rounded-lg bg-red-berry-800 px-4 py-2 text-white hover:bg-red-berry-700">Log In</a>
-          <button id="mobile-logout-button" type="button" class="hidden rounded-lg border border-gray-200 px-4 py-2 text-left hover:bg-slate-100">Sign Out</button>
-        </div>
+  <body class="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+    <header class="sc-header">
+      <div class="sc-container sc-navbar">
+        <a class="sc-brand" href="/" aria-label="Mongoose Studio home"><img class="sc-brandmark" src="/mongoose-studio-logo.png" alt="" width="46" height="46"><span class="sc-brandname">Mongoose <span>Studio</span></span></a>
+        <nav class="sc-nav-links" id="scNavLinks" aria-label="Main navigation"><a href="/#features">Features</a><a href="/#mcp">MCP + AI</a><a href="/#comparison">Compare</a><a href="/demo/">Demo</a><a href="/pricing.html">Pricing</a><a href="/docs/">Docs</a></nav>
+        <div class="sc-nav-actions"><a class="sc-btn" href="/start/">Get started →</a><button type="button" class="sc-mobile-toggle" id="scNavToggle" aria-controls="scNavLinks" aria-expanded="false" aria-label="Toggle menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
       </div>
     </header>
 
-    <main class="mx-auto max-w-5xl px-6 py-12 lg:px-8 border-slate-50">
+    <main class="mx-auto w-full max-w-5xl flex-1 px-6 py-12 lg:px-8">
       <div class="grid gap-10 lg:grid-cols-5">
         <!-- Left: Form + Checkout -->
         <div class="lg:col-span-3">
@@ -184,6 +111,18 @@
         </div>
       </div>
     </main>
+
+    <footer class="sc-footer">
+      <div class="sc-container">
+        <div class="sc-footer-inner">
+          <div><a class="sc-brand" href="/"><img class="sc-brandmark" src="/mongoose-studio-logo.png" alt="" width="46" height="46"><span class="sc-brandname">Mongoose <span>Studio</span></span></a><p class="sc-footer-copy">A MongoDB GUI that runs with your Mongoose application. Built by the maintainers of Mongoose.</p></div>
+          <div class="sc-footer-col"><h4>Product</h4><a href="/#features">Features</a><a href="/#mcp">MCP Server</a><a href="/#pro">Studio Pro</a><a href="/pricing.html">Pricing</a></div>
+          <div class="sc-footer-col"><h4>Explore</h4><a href="/#comparison">Why Mongoose Studio</a><a href="/demo/">Live demo</a><a href="/start/">Quick start</a><a href="/docs/">Documentation</a><a href="/changelog/">Changelog</a></div>
+          <div class="sc-footer-col"><h4>Community</h4><a href="https://github.com/mongoosejs/studio" rel="noopener" target="_blank">GitHub</a><a href="https://github.com/mongoosejs/studio/releases" rel="noopener" target="_blank">Releases</a><a id="footer-login-link" href="/login.html">Log in</a><a id="footer-account-link" href="/my-account.html" hidden>My account</a><button id="footer-logout-button" type="button" hidden>Sign out</button></div>
+        </div>
+        <div class="sc-copyright"><span>© 2026 Mongoose Studio · MeanIT Software, Inc.</span><span>All rights reserved.</span></div>
+      </div>
+    </footer>
 
     <script>
       (function() {
@@ -284,99 +223,7 @@
     </script>
 
     <!-- Mobile menu toggle -->
-    <script>
-      (function() {
-        var menu = document.getElementById('mobile-nav');
-        var button = document.getElementById('mobile-menu-button');
-        if (!menu || !button) return;
-
-        var icons = {
-          open: button.querySelector('[data-icon="open"]'),
-          close: button.querySelector('[data-icon="close"]')
-        };
-
-        function setState(open) {
-          menu.classList.toggle('hidden', !open);
-          button.setAttribute('aria-expanded', open.toString());
-          if (icons.open && icons.close) {
-            icons.open.classList.toggle('hidden', open);
-            icons.close.classList.toggle('hidden', !open);
-          }
-        }
-
-        button.addEventListener('click', function() {
-          var isOpen = menu.classList.contains('hidden');
-          setState(isOpen);
-        });
-
-        menu.querySelectorAll('a').forEach(function(link) {
-          link.addEventListener('click', function() { setState(false); });
-        });
-      })();
-    </script>
 
     <!-- Avatar navbar -->
-    <script>
-      (function() {
-        var ACCESS_TOKEN_KEY = '_mongooseStudioAccessToken';
-        var token = localStorage.getItem(ACCESS_TOKEN_KEY);
-        if (!token) return;
-
-        var avatarMenu = document.getElementById('avatar-menu');
-        var avatarButton = document.getElementById('avatar-button');
-        var avatarImg = document.getElementById('avatar-img');
-        var avatarDropdown = document.getElementById('avatar-dropdown');
-        var navLoginLink = document.getElementById('nav-login-link');
-        var mobileLoginLink = document.getElementById('mobile-login-link');
-        var mobileLogoutButton = document.getElementById('mobile-logout-button');
-
-        function logout() {
-          localStorage.removeItem(ACCESS_TOKEN_KEY);
-          window.location.href = '/login.html';
-        }
-
-        document.getElementById('nav-logout-button').addEventListener('click', logout);
-        mobileLogoutButton.addEventListener('click', logout);
-
-        avatarButton.addEventListener('click', function() {
-          avatarDropdown.classList.toggle('hidden');
-        });
-        document.addEventListener('click', function(e) {
-          if (!avatarMenu.contains(e.target)) {
-            avatarDropdown.classList.add('hidden');
-          }
-        });
-
-        var API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:7777/.netlify/functions' : 'https://mongoose-js.netlify.app/.netlify/functions';
-        fetch(API_BASE + '/getMyAccount', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', authorization: token },
-          body: '{}'
-        })
-        .then(function(res) { return res.ok ? res.json() : null; })
-        .then(function(data) {
-          if (!data || !data.user) return;
-          var user = data.user;
-          if (user.picture) {
-            avatarImg.src = user.picture;
-          } else {
-            avatarImg.src = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%236b7280"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 3a3 3 0 110 6 3 3 0 010-6zm0 14.2a7.2 7.2 0 01-6-3.22c.03-1.99 4-3.08 6-3.08s5.97 1.09 6 3.08a7.2 7.2 0 01-6 3.22z"/></svg>');
-          }
-          avatarMenu.classList.remove('hidden');
-          navLoginLink.classList.add('hidden');
-          mobileLoginLink.classList.add('hidden');
-          mobileLogoutButton.classList.remove('hidden');
-
-          // Pre-fill form with user info
-          var nameInput = document.getElementById('name');
-          var emailInput = document.getElementById('email');
-          if (user.name && !nameInput.value) nameInput.value = user.name;
-          if (user.email && !emailInput.value) emailInput.value = user.email;
-        })
-        .catch(function() {
-          localStorage.removeItem(ACCESS_TOKEN_KEY);
-        });
-      })();
-    </script>
   </body>
 </html>
