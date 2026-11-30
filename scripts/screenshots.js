@@ -8,6 +8,8 @@
 //
 // Usage: npm run screenshots [-- <name>...]
 //
+// Set STUDIO_FRONTEND_DIR to use a local Mongoose Studio build (see below).
+//
 // Set CHROME_PATH if Chrome isn't installed in a standard location.
 
 const fs = require('fs');
@@ -17,7 +19,11 @@ const puppeteer = require('puppeteer-core');
 
 const ROOT = path.join(__dirname, '..');
 const APP_DIR = path.join(__dirname, 'screenshot-app');
-const STUDIO_PUBLIC = path.join(ROOT, 'node_modules', '@mongoosejs', 'studio', 'frontend', 'public');
+// The built Mongoose Studio frontend. Set STUDIO_FRONTEND_DIR to screenshot a local
+// checkout instead, e.g. STUDIO_FRONTEND_DIR=../studio/frontend/public after building it.
+const STUDIO_PUBLIC = process.env.STUDIO_FRONTEND_DIR ?
+  path.resolve(process.env.STUDIO_FRONTEND_DIR) :
+  path.join(ROOT, 'node_modules', '@mongoosejs', 'studio', 'frontend', 'public');
 const OUTPUT_DIR = path.join(ROOT, 'public', 'images');
 
 // Each screenshot opens Studio in a `viewport`-sized window, at 2x for high-DPI
@@ -27,6 +33,8 @@ const OUTPUT_DIR = path.join(ROOT, 'public', 'images');
 // so the screenshot keeps the desktop layout but has larger text: Studio lays out
 // as if it were viewport.width / zoom pixels wide. That matters because the homepage
 // shows these images at roughly 400-650px wide.
+// `clip` (optional) crops the screenshot to the area covering those elements, plus
+// `padding` CSS pixels. Otherwise the screenshot is the whole viewport.
 const SCREENSHOTS = [
   {
     name: 'studio-documents',
@@ -44,8 +52,10 @@ const SCREENSHOTS = [
     route: '/team',
     // Shown once the team, with roles, has loaded.
     waitForText: 'Dashboards',
-    viewport: { width: 920, height: 700 },
-    zoom: 1.15
+    viewport: { width: 920, height: 1400 },
+    zoom: 1.5,
+    // The page header through the members list: skip the navbar and invitations.
+    clip: { selectors: ['.team-header', '.team-members'], padding: 24 }
   }
 ];
 
@@ -93,7 +103,7 @@ async function main() {
 }
 
 async function capture(browser, baseUrl, screenshot) {
-  const { name, route, storage, waitForText, viewport, zoom } = screenshot;
+  const { name, route, storage, waitForText, viewport, zoom, clip } = screenshot;
   const page = await browser.newPage();
   const problems = [];
   page.on('pageerror', err => problems.push(err.message));
@@ -131,11 +141,30 @@ async function capture(browser, baseUrl, screenshot) {
     }
 
     const file = path.join(OUTPUT_DIR, `${name}.png`);
-    await page.screenshot({ path: file });
+    await page.screenshot({ path: file, clip: clip ? await clipArea(page, clip, viewport) : undefined });
     return file;
   } finally {
     await page.close();
   }
+}
+
+// The smallest area covering every element in `selectors`, plus `padding`,
+// kept inside the viewport.
+async function clipArea(page, { selectors, padding = 0 }, viewport) {
+  const boxes = [];
+  for (const selector of selectors) {
+    const element = await page.$(selector);
+    const box = element && await element.boundingBox();
+    if (!box) {
+      throw new Error(`Can't clip to ${selector}: no visible element matches`);
+    }
+    boxes.push(box);
+  }
+  const left = Math.max(0, Math.min(...boxes.map(box => box.x)) - padding);
+  const top = Math.max(0, Math.min(...boxes.map(box => box.y)) - padding);
+  const right = Math.min(viewport.width, Math.max(...boxes.map(box => box.x + box.width)) + padding);
+  const bottom = Math.min(viewport.height, Math.max(...boxes.map(box => box.y + box.height)) + padding);
+  return { x: left, y: top, width: right - left, height: bottom - top };
 }
 
 // Serves the screenshot app's index.html and mock-api.js, plus the built
@@ -177,8 +206,11 @@ async function ensureStudioFrontend() {
   if (isFile(path.join(STUDIO_PUBLIC, 'app.js'))) {
     return;
   }
+  if (process.env.STUDIO_FRONTEND_DIR) {
+    throw new Error(`No app.js in ${STUDIO_PUBLIC}. Build that Mongoose Studio frontend first.`);
+  }
   console.log('Building the Mongoose Studio frontend...');
-  await require('@mongoosejs/studio/frontend')('/api/studio', true, {});
+  await require('@mongoosejs/studio/frontend')('/api/studio', true, { __build: true });
 }
 
 function findChrome() {
